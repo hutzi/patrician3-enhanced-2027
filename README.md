@@ -182,19 +182,6 @@ the town's buying and selling price for the same goods.
 The research state of a save is the file `p3mod\research\m<kind of game>_<save name>.txt`, written whenever
 the game saves. If you move saves to another PC, take these files along.
 
-## What is tested
-
-The mod was first written for the German Patrizier II Gold and played there; most parts were seen working in
-that game. The Steam version runs the same code at the Steam exe's addresses. Seen in the Steam game so far:
-the start with every part switched on, new games at 2560x1080, 2560x1440, 3840x1600, 3840x2160 and 4608x1944, the window
-mode with and without a frame (2560x1080 scaled x2 and 3840x1620 scaled x1.333 to 5120x2160, mouse included), the skipped intro, the research
-window and the town founding window. Not yet played on Steam: a long game, a sea battle, a real alderman
-mission, Alt+Tab in the window mode. If a part misbehaves, switch it off in `p3mod.ini` and report it as an
-issue here.
-
-Known: the carrack's page in the shipyard book and its launch picture carry German words (the text is part of
-the picture).
-
 ## Remove
 
 Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the files with "karacke" in their
