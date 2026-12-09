@@ -1,0 +1,231 @@
+# Patrician III Enhanced 2027
+
+This mods & fixes compilation brings **Patrician III** (Steam version, known in German as *Patrizier II Gold*)
+into 2026: modern screen sizes, a real window mode, research at the school, a fifth ship type, better trade
+routes and many fixes. **Every single change can be switched off** in one settings file if you don't like it.
+
+Version **2026.12.7**
+
+- Works with Patrician III from Steam (app 33570, English, v1.1).
+- The mod changes the running game in memory. The game's exe, its archives and your saves are never modified,
+  and no game file is overwritten - it only adds files.
+
+## Install
+
+1. Download this repository: green **Code** button > **Download ZIP**, and unpack it.
+2. Open the game folder: in Steam right click **Patrician III** > **Manage** > **Browse local files**.
+3. Copy **everything inside the folder `Patrician III`** of the download into the game folder (keep the
+   sub-folders; Windows asks nothing, because no file of the game is replaced).
+4. Start the game from Steam as usual.
+
+If the game shows "Please run P2Setup.exe to test your video card" at the start, add `/norescheck` to the
+launch options in Steam (Properties > General > Launch options).
+
+To check that it works: after the first start `p3mod\p3mod.log` exists, its first line reads "running in the
+Steam Patrician III", and it lists every part that is switched on. A line with "NOT" means that part was left
+out because the game's code was not as expected - the game then simply behaves as the original there. On any
+other build of the game the mod stays completely passive.
+
+| File | What it is |
+|---|---|
+| `version.dll` | the mod itself |
+| `ddraw.dll` | [DDrawCompat](https://github.com/narzoul/DDrawCompat) 0.7.2 by narzoul, unchanged (free, 0BSD licence) - makes the old game run on current Windows, and it is what loads `version.dll`. **Without it the mod is not loaded.** |
+| `DDrawCompat.ini` | settings of DDrawCompat |
+| `p3mod\p3mod.ini` | all settings of the mod |
+| `p3mod\karacke\lcr_files.lst`, `images\...`, `iso\lcr\...`, `Videos\Karacke.sks` | sprites, pictures and launch video of the carrack (new files only) |
+
+The mod creates `p3mod\p3mod.log`, `p3mod\display\` (screen files for your size) and `p3mod\research\`
+(research state per save) itself.
+
+## Settings
+
+Open `p3mod\p3mod.ini`. The section `[mods]` at the top has one line per part: `1` = on, `0` = off. A part that
+is off is not touched at all. `All=0` switches the whole mod off. Changes take effect at the next game start.
+The sections further down hold the fine settings (numbers, limits, logging).
+
+### Screen size (render resolution)
+
+`[display] Width` and `Height` (default 1920 x 1080) replace both large screen modes of the game, 1024x768 and
+1280x1024: choose either of them in the game's options. The mod makes the screen files for that size itself -
+the top bar, the side panel and the full map fit the new size. `Width=0` / `Height=0` keeps the game's own
+sizes.
+
+The engine sets the upper limit: the town map is 4352 pixels wide, and the town view (`Width` minus the 284
+pixels of the side panel) must not be wider, or the game crashes in the town view. So the largest width is
+**4636** (4608 works, 4672 and 5120 crash - tested). Heights up to 2160 are tested. Tested working (new game,
+town view of Luebeck): 2560x1080, 2560x1440, 3840x1600, 3840x2160, 4608x1944, and 3840x1620 with `WindowScale=fit`. Larger render sizes show more of
+the map, with smaller buttons and text; for a larger monitor use the window mode's scaling (below).
+
+The sea map has a smaller limit: its picture is about 2440 pixels wide, so with a `Width` above about 2720 the
+map is shown a second time on the right (without towns and ships). This is a limit of the game; the town view
+and everything else work at the larger sizes.
+
+In full screen the size must also be listed in `DDrawCompat.ini` under `SupportedResolutions` (the file lists
+the usual sizes; add yours if it is missing). With `DisplayResolution = desktop` the monitor keeps its own
+resolution and DDrawCompat scales the game's picture onto it. For exact scaling by whole factors (e.g.
+2560x1080 on a 5120x2160 monitor) use `DisplayFilter = integer`. All options:
+https://github.com/narzoul/DDrawCompat/wiki/Configuration
+
+This replaces the older resolution tools and guides for Patrician III; do not use them together with the mod.
+
+### Window mode and scaling
+
+`[display] Window=1` runs the game in a real window instead of full screen. The game's graphics engine has a
+hidden window mode of its own; the mod switches it on. It is meant for switching to other programs (Alt+Tab)
+without a black screen.
+
+- `WindowFrame=1` (default): a normal window with a title bar inside the desktop's work area.
+  `WindowFrame=0`: no title bar, centred on the whole monitor - as large as the monitor it looks like full
+  screen.
+- `WindowMouseLock`: `1` (default) keeps the mouse on the game's window while it is the active one, which helps
+  with more than one monitor; after Alt+Tab, minimising or closing the mouse is free again. `0` = off.
+- `WindowScale`: the window is this many times the render resolution; the picture is enlarged into it and the
+  mouse works as usual.
+  - `0` (default) = automatic whole factor: without a frame the largest that fits on the monitor, with a frame 1.
+    Sharpest picture.
+  - `fit` = the largest factor that fits, decimals too, keeping the picture's shape (on the monitor without a
+    frame, in the work area with one). A render size with the monitor's shape then fills it completely and you
+    see more of the map; the picture is a little softer.
+  - a number such as `1.5` = exactly that factor (0.25 to 8). `1` = no scaling.
+- `WindowX` / `WindowY`: the window's top left corner, `-1` = centred. A window you moved stays where you put it.
+
+Examples for a 5120x2160 monitor with `Window=1`, `WindowFrame=0`:
+- `Width=2560`, `Height=1080`, `WindowScale=0` - drawn at 2560x1080 and shown at exactly twice the size: sharp,
+  large text.
+- `Width=3840`, `Height=1620`, `WindowScale=fit` - drawn at 3840x1620 and shown at 1.333 times: covers the
+  monitor too and shows more of the map, smaller text.
+Nothing in `DDrawCompat.ini` has to change for the window mode.
+
+## What the mod changes
+
+Building in towns
+- **NoAutoStreets** - the game no longer builds streets on its own when a building is placed (no access roads,
+  no cross streets at row ends). Only the layout's own roads exist.
+- **NoReservedPlots** - a new business no longer reserves the plot beside it.
+- **NoOverflow** - very large groups of one business in one town (about 158 sawmills, 211 hemp farms,
+  237 vineyards) no longer lose their production and stock to an overflow.
+
+Ships and sea
+- **Pirates** - pirates do not attack a target that is stronger than they are (original: up to 43% stronger,
+  and hired pirates attack anything). `[pirates] MaxTargetStrength`.
+- **Karacke** (the carrack) - a fifth ship type after the hulk in the shipyard: 800-1000 cargo depending on
+  the yard, own crew and upgrade figures, own pictures, sprites and launch video (made for this mod from a 3D
+  model - no original art reused). Offered by yards that build good hulks, never in river towns. `[karacke]`.
+- **Captains** - every tavern always has one captain who waits for you.
+- **SeaMap** - the sea map shows every foreign ship in sight of your ships (the original shows two "contacts"
+  per ship), and a right click can attack them.
+- **HarbourShips** - the sea map counts up to 99 ships at a town (the original stops at 9).
+- **Weapons** - weaponsmiths make ship weapons and cutlasses 3 times as fast. `[weapons] Speed`. With research
+  on they start at the game's own speed and the research "Weaponsmiths" raises it.
+- **WeaponPlaces** - other numbers of weapon places per ship type and upgrade level (large+small: snaikka
+  0 / 0+2 / 0+4, crayer 0 / 0+2 / 2+2, cog 2+2 / 4 / 6+2, hulk 4 / 6 / 8+2, carrack 6 / 8 / 12). `[battle]`.
+- **WeaponDamage** - all ship weapons do 150 % damage, so fights with fewer weapons do not last longer.
+  `[battle] DamagePercent`.
+
+Trade routes
+- **RepairEveryStop** - a route ship below 90% hull is repaired at every stop with a shipyard.
+- **RepairDetour** - a damaged ship also calls at a stop where it has nothing to trade, to be repaired.
+- **IceKeepRoutes** - a frozen harbour no longer cancels trade routes; ships trade on in their town or wait
+  for the thaw.
+- **FillShip / FillOffice** (off by default) - "load N" means until N are on board; "unload N" means until
+  the trading office holds N. They change how all routes behave, so switch them on deliberately.
+- **RouteManager** - for supply routes from one central hub: on routes whose ship name starts with `#`, fixed
+  load amounts are recomputed every game day from the receiving town's need. With `[routes] Apply=0` it only
+  writes `p3mod\report.txt` and changes nothing.
+
+Towns and Hanse
+- **TownLimit** - the alderman's "found a settlement" mission is offered up to 40 towns (original 26).
+- **TownWareFix** - a new town gets the businesses for the wares the Hanse lacks (the original is one
+  business off).
+- **TownPicker** - when you accept the mission, a window in the game's style lets you choose the town's wares
+  and its imports (skins, salt, wine, spices). Limits: `[towns] Effective`, `Normal`, `Imports`. The X keeps
+  the game's own choice.
+- **NoRivalTowns** - the other merchants no longer take the "found a settlement" mission (they never build
+  such a town up).
+- **NoAccusations** - no more charges out of nowhere (indecent behaviour, heresy). Charges you earn stay.
+- **SameDayAuctions** - a ship or building you put up for auction in the guild is auctioned the same day,
+  `[auctions] StartHours` game hours later (the game waits 14 to 20 days).
+- **Messages** - `p3mod\letters.log` lists every letter you receive with its kind as a number;
+  `[messages] Hide=` takes the kinds you do not want delivered (e.g. 77 = "Captain has gained experience").
+- **JoinRichtfest** - the "Completion" letters of one game day become one letter ("12 Half-timbered Houses
+  and 3 Merchant's Houses were completed today in Luebeck.").
+- **Workers** - businesses get their workers faster: up to 24 workers a day instead of 12
+  (`[workers] HireFactor`).
+
+Screen and start
+- **Display** - the screen size and the window mode, see above.
+- **NoIntro** - the start-up videos are skipped.
+
+## Research
+
+A click on a school you donated opens the research window. There are 24 researches in four groups; each has
+levels, costs gold when you start it and takes game days. One research runs at a time. More schools make it
+faster: 1 school 100 %, 4 schools 200 %, 9 schools 300 %. When a level is finished, a letter "Research
+completed" arrives. The game's own school window does not open after it; to see it, click the school again
+within half a second after closing the research window. The game goes on while the window is open, like with
+the game's own windows; Esc or X closes it. In a scaled window (`WindowScale`) the mod's windows are enlarged
+like the game's picture.
+
+| Group | Researches |
+|---|---|
+| Seafaring | Gun founding (damage), Gun drill (reload time), Sailing (speed on the sea map), Manoeuvres (turning and speed changes in sea battles), Reinforced hull (less damage taken), Ballistics (range), Boarding, Lookout (sight) |
+| Shipbuilding | Shipwrighting (ship price), Carpenters (build and repair time), Stowage (cargo space), Seamanship (crew needed), Carrack building |
+| Economy | Agriculture, Raw materials, Crafts (production), Bookkeeping (wages), Architecture (building costs), Warehousing (trading office storage), Merchant training (trade prices) |
+| Hanse | Weaponsmiths (up to 3 times as fast), Town planning (imports and normal wares when you found a town), Hanse Day (up to 30 / 34 / 37 / 40 towns), Migration (more beggars where businesses look for workers) |
+
+With research on (`[mods] Research=1`), every game starts with the original limits and research unlocks the
+rest: carracks, towns beyond 26, the faster weaponsmiths, imports in the town picker.
+
+Merchant training: you buy 2 % cheaper and sell 2 % dearer per level - but never beyond the middle between
+the town's buying and selling price for the same goods.
+
+The research state of a save is the file `p3mod\research\m<kind of game>_<save name>.txt`, written whenever
+the game saves. If you move saves to another PC, take these files along.
+
+## What is tested
+
+The mod was first written for the German Patrizier II Gold and played there; most parts were seen working in
+that game. The Steam version runs the same code at the Steam exe's addresses. Seen in the Steam game so far:
+the start with every part switched on, new games at 2560x1080, 2560x1440, 3840x1600, 3840x2160 and 4608x1944, the window
+mode with and without a frame (2560x1080 scaled x2 and 3840x1620 scaled x1.333 to 5120x2160, mouse included), the skipped intro, the research
+window and the town founding window. Not yet played on Steam: a long game, a sea battle, a real alderman
+mission, Alt+Tab in the window mode. If a part misbehaves, switch it off in `p3mod.ini` and report it as an
+issue here.
+
+Known: the carrack's page in the shipyard book and its launch picture carry German words (the text is part of
+the picture).
+
+## Remove
+
+Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the files with "karacke" in their
+name under `images`, `iso\lcr` and `Videos`. Saves stay loadable; carracks already built remain as very large
+hulks, founded towns stay.
+
+## Changes
+
+**2026.12.7** - first version for the Steam Patrician III
+- Runs with the Steam Patrician III (English). No exe is shipped or changed.
+- Screen size (switch `Display`): the large screen modes become `[display] Width x Height`; top bar, side
+  panel and full map are made for that size by the mod. No resolution tool is needed any more.
+- Window mode (`[display] Window=1`), with or without a frame, scaled by whole or decimal factors (`WindowScale`, `fit`);
+  scaled windows no longer leave old picture pieces in the town view and keep their size after the game's menu.
+- No intro (switch `NoIntro`): the start-up videos are skipped.
+- All texts of the mod in English.
+
+Earlier versions (German Patrizier II Gold only)
+- 2026.12.6 - Research "Migration", faster hiring of workers, the "Research completed" letter, one letter
+  for all buildings completed in a day.
+- 2026.12.5 - Your auctions take place the same day.
+- 2026.12.4 - Research "Manoeuvres"; the sea map counts up to 99 ships at a town; clicks next to the mod's
+  windows no longer reach the game behind them.
+- 2026.12.3 - Research "Merchant training"; the shipyard shows cargo space with the Stowage bonus.
+- 2026.12.2 - Research at the school; weapon places and 150 % damage; rivals no longer take the "found a
+  settlement" mission; the letter log and hidden letter kinds.
+- 2026.12.1 - First version: building, the carrack, pirates, captains, sea map, weaponsmiths, trade routes,
+  towns.
+
+## Credits
+
+- [DDrawCompat](https://github.com/narzoul/DDrawCompat) by narzoul (0BSD) - shipped unchanged as `ddraw.dll`.
+- Patrician III / Patrizier II is a game by Ascaron Entertainment. This is an unofficial fan mod; it contains
+  no files of the original game.
