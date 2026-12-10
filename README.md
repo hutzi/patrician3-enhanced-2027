@@ -181,6 +181,8 @@ Towns and Hanse
   "Spouse gives the same every 30 days". Ticked, your spouse repeats your last feeding there every
   `[church] FeedDays` days, with the goods of your office and your ships in town. The box and the feeding are
   kept after loading.
+- **DowryCarrack** (off) - the dowry of a wedding is always a carrack, instead of a smaller ship by the size of
+  your fleet (needs `Karacke=1`).
 - **SpouseStanding** (off) - when married you gain a little standing in your home town every day, and in its
   mayor election you count a tenth more.
 - **SiegeWarning** (off) - when the sovereign's mood towards a town with your office falls into its last band
@@ -282,6 +284,7 @@ hulks, founded towns stay.
 - New: **SpouseSteward** - the spouse runs the home town's office, its administrator costs nothing (off by default).
 - New: **AutoBid** - a box in the auction hall bids for you (off by default).
 - New: **SpouseFeeding** - the spouse repeats your feeding of the poor every 30 days (off by default).
+- New: **DowryCarrack** - the dowry of a wedding is always a carrack (off by default).
 - New: **SpouseStanding** - married, more standing and weight in the mayor election (off by default).
 - New: **SiegeWarning** - a letter before the sovereign besieges a town with your office (off by default).
 - New: **CreditHint** - the goods credit letter names the expected repayment.
