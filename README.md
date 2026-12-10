@@ -289,6 +289,8 @@ hulks, founded towns stay.
 - New: **SiegeWarning** - a letter before the sovereign besieges a town with your office (off by default).
 - New: **CreditHint** - the goods credit letter names the expected repayment.
 - New: `[money] MaxCash` - cash may grow to 2,000,000,000 (game: 999,999,999).
+- New: in the options the row "Game resolution" shows the size from `[display]` (e.g. 2560 x 1080) and its buttons
+  are greyed out - the mod turns both game sizes into that one anyway.
 - Fix: with **SameDayAuctions** the auction hall said the auction was over for your own auctions instead of showing
   the running one.
 - Fix: in window mode (`Window=1`) a click into the game window did not bring the game back after Alt+Tab (the
