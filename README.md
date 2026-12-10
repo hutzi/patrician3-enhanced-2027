@@ -291,6 +291,9 @@ hulks, founded towns stay.
 - New: `[money] MaxCash` - cash may grow to 2,000,000,000 (game: 999,999,999).
 - Fix: with **SameDayAuctions** the auction hall said the auction was over for your own auctions instead of showing
   the running one.
+- Fix: in window mode (`Window=1`) a click into the game window did not bring the game back after Alt+Tab (the
+  game holds the mouse, so Windows does not activate it); now the click brings it to the front and the mouse is
+  kept on the window again.
 - Bugs of the original game fixed: weapon places in sea battles (**FixArtillery**), beggars after a siege
   (**FixSiegeBeggars**), unpacked route files (**FixRouteFiles**), the letters list crash after the patrol
   mission (**FixPatrolLetter**), bath house bribes (**FixBathHouse**), the market hall's weekly production
