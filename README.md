@@ -1,3 +1,5 @@
+![Patrician III Enhanced 2027](docs/banner.png)
+
 # Patrician III Enhanced 2027
 
 This mods & fixes compilation brings **Patrician III** (Steam version, known in German as *Patrizier II Gold*)
