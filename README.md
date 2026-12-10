@@ -238,3 +238,8 @@ Earlier versions (German Patrizier II Gold only)
 - [DDrawCompat](https://github.com/narzoul/DDrawCompat) by narzoul (0BSD) - shipped unchanged as `ddraw.dll`.
 - Patrician III / Patrizier II is a game by Ascaron Entertainment. This is an unofficial fan mod; it contains
   no files of the original game.
+
+## License
+
+The mod is released under the [MIT License](LICENSE). DDrawCompat keeps its own 0BSD licence, and the game's
+logo and art shown in the pictures stay with their owners - see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
