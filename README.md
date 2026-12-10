@@ -49,7 +49,9 @@ other build of the game the mod stays completely passive.
 | `p3mod\karacke\lcr_files.lst`, `images\...`, `iso\lcr\...`, `Videos\Karacke.sks` | sprites, pictures and launch video of the carrack (new files only) |
 
 The mod creates `p3mod\p3mod.log`, `p3mod\display\` (screen files for your size) and `p3mod\research\`
-(research state per save) itself.
+(research state per save) itself. If the game may not write into its folder, the mod puts these files into
+`%LOCALAPPDATA%\p3mod\` (the log's first line says so); it always reads `p3mod.ini` in the game folder. If there
+is no `p3mod.log` at all, the mod was not loaded: are `version.dll` and `ddraw.dll` next to `Patrician3.exe`?
 
 ## Settings
 
@@ -132,6 +134,10 @@ Ships and sea
 - **Karacke** (the carrack) - a fifth ship type after the hulk in the shipyard: 800-1000 cargo depending on
   the yard, own crew and upgrade figures, own pictures, sprites and launch video (made for this mod from a 3D
   model - no original art reused). Offered by yards that build good hulks, never in river towns. `[karacke]`.
+- **AutoNames** (off) - new ships get the name the game offers ("Cog", "Cog 2", ...) without the naming window
+  that stops the game after a launch. Renaming works as always.
+- **PirateBands** (off) - at most as many pirate bands as `[pirates] Bands` says (0 to 5; the game has 1, 3 or 5,
+  depending on its setting). Others break up in the next days. Pirates of missions and hired pirates still exist.
 - **Captains** - every tavern always has one captain who waits for you.
 - **SeaMap** - the sea map shows every foreign ship in sight of your ships (the original shows two "contacts"
   per ship), and a right click can attack them.
@@ -153,6 +159,9 @@ Trade routes
 - **RouteManager** - for supply routes from one central hub: on routes whose ship name starts with `#`, fixed
   load amounts are recomputed every game day from the receiving town's need. With `[routes] Apply=0` it only
   writes `p3mod\report.txt` and changes nothing.
+- **TripTime** - a ship's route page shows how long a round trip takes: "Route: 6.5 days" instead of "Trade
+  route". It is measured from loading on; the value appears once the ship has sailed its whole round (a round
+  only counts when the ship called at another town on it).
 
 Towns and Hanse
 - **TownLimit** - the alderman's "found a settlement" mission is offered up to 40 towns (original 26).
@@ -170,6 +179,8 @@ Towns and Hanse
   `[messages] Hide=` takes the kinds you do not want delivered (e.g. 77 = "Captain has gained experience").
 - **JoinRichtfest** - the "Completion" letters of one game day become one letter ("12 Half-timbered Houses
   and 3 Merchant's Houses were completed today in Luebeck.").
+- **JoinLaunches** (off) - the same for the launch letters of a day ("3 Cogs and 1 Hulk were launched today in
+  Luebeck.").
 - **Workers** - businesses get their workers faster: up to 24 workers a day instead of 12
   (`[workers] HireFactor`).
 
@@ -210,6 +221,15 @@ name under `images`, `iso\lcr` and `Videos`. Saves stay loadable; carracks alrea
 hulks, founded towns stay.
 
 ## Changes
+
+**2026.12.12**
+- New: **TripTime** - the route page shows how long a round trip takes ("Route: 6.5 days").
+- New: **PirateBands** - the number of pirate bands can be set (`[pirates] Bands`, off by default).
+- New: **AutoNames** - new ships are named without the naming window (off by default).
+- New: **JoinLaunches** - the launch letters of a day become one letter (off by default).
+- If the game cannot write into its folder, the mod writes its log, research states and screen files to
+  `%LOCALAPPDATA%\p3mod\`; an unknown build of the game is named in the log instead of the mod staying silent.
+- Fix: "1 kinds are not delivered to you" now reads "1 kind is ...".
 
 **2026.12.11**
 - `p3mod.log` has no German words any more (hulk, catapult, Completion letters, Migration ...); the German
