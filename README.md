@@ -206,6 +206,10 @@ Towns and Hanse
   stays ticked until you untick it, also after loading (`[auctions] AutoBidOn`).
 - **Messages** - `p3mod\letters.log` lists every letter you receive with its kind as a number;
   `[messages] Hide=` takes the kinds you do not want delivered (e.g. 77 = "Captain has gained experience").
+  In the game, a slip below a letter in the letter book has a box "Do not deliver letters of this kind" and the
+  list of the kinds switched off, to switch them on again; the picture window of an event (e.g. "Cog finished")
+  has a box "Do not show this message again" (`[messages] Box`, `HidePopups`). Letters and windows that ask
+  for an answer have no box.
 - **JoinRichtfest** - the "Completion" letters of one game day become one letter ("12 Half-timbered Houses
   and 3 Merchant's Houses were completed today in Luebeck.").
 - **JoinLaunches** (off) - the same for the launch letters of a day ("3 Cogs and 1 Hulk were launched today in
@@ -288,6 +292,9 @@ hulks, founded towns stay.
 - New: **SpouseStanding** - married, more standing and weight in the mayor election (off by default).
 - New: **SiegeWarning** - a letter before the sovereign besieges a town with your office (off by default).
 - New: **CreditHint** - the goods credit letter names the expected repayment.
+- New: a box in the letter book switches a kind of letter off ("Do not deliver letters of this kind"), a list on
+  the same slip switches it on again; the picture windows of events get a box "Do not show this message again"
+  (`[messages] Box`, `HidePopups`).
 - New: `[money] MaxCash` - cash may grow to 2,000,000,000 (game: 999,999,999).
 - New: in the options the row "Game resolution" shows the size from `[display]` (e.g. 2560 x 1080) and its buttons
   are greyed out - the mod turns both game sizes into that one anyway.
