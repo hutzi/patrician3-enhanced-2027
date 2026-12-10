@@ -194,6 +194,8 @@ Towns and Hanse
   the week.
 - **ThousandsSep** - the balance window and the weekly letter of costs show their numbers with thousands separators
   (2,011,756,416).
+- **WASD** - W, A, S and D move the view of the town and of the sea map like the arrow keys (off by default). The
+  letters still reach text fields; while you type them there the view behind may move.
 - **TownLimit** - the alderman's "found a settlement" mission is offered up to 40 towns (original 26).
 - **TownWareFix** - a new town gets the businesses for the wares the Hanse lacks (the original is one
   business off).
@@ -284,6 +286,7 @@ hulks, founded towns stay.
 **2026.12.13**
 - New: **ThousandsSep** - thousands separators in the balance window and in the weekly letter of costs (2,011,756,416).
 - New: **WeekSummary** - the weekly letter of costs ends with a line of the total costs, the income and the balance.
+- New: **WASD** - W, A, S and D move the view of the town and of the sea map like the arrow keys (off by default).
 - New: the mod's siege warning and research letters each get the box "Do not deliver letters of this kind".
 - Fix (**FixMoneyOverflow**): the balance window showed amounts above 2,147,483,647 as negative numbers; the sums and
   the total are now added up right, also above 4 billion.
