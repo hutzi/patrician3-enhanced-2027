@@ -2,14 +2,16 @@
 
 # Patrician III Enhanced 2027
 
+> **German CD version *Patrizier II Gold*?** The same mod in German:
+> [patrizier2-gold-enhanced-2027](https://github.com/hutzi/patrizier2-gold-enhanced-2027)
+
 This mods & fixes compilation brings **Patrician III** (Steam version, known in German as *Patrizier II Gold*)
 into 2026: modern screen sizes, a real window mode, research at the school, a fifth ship type, better trade
 routes and many fixes. **Every single change can be switched off** in one settings file if you don't like it.
 
-Version **2026.12.10**
+Version **2026.12.11**
 
-- Works with Patrician III from Steam (app 33570, English, v1.1). For the German CD version *Patrizier II Gold*
-  the same mod is available in German: [patrizier2-gold-enhanced-2027](https://github.com/hutzi/patrizier2-gold-enhanced-2027).
+- Works with Patrician III from Steam (app 33570, English, v1.1).
 - The mod changes the running game in memory. The game's exe, its archives and your saves are never modified,
   and no game file is overwritten - it only adds files.
 
@@ -66,9 +68,9 @@ The engine sets the upper limit: the town map is 4352 pixels wide, and the town 
 pixels of the side panel) must not be wider, or the game crashes in the town view. So the largest width is
 **4636** (4608 works, 4672 and 5120 crash - tested); a larger `Width` is taken as 4636 (`p3mod.log` says so).
 Heights up to 2160 are tested; in window mode the engine draws no higher than the monitor, so keep `Height`
-at or below your monitor's height. Tested working (new game,
-town view of Luebeck): 2560x1080, 2560x1440, 3840x1600, 3840x2160, 4608x1944, and 3840x1620 with `WindowScale=fit`. Larger render sizes show more of
-the map, with smaller buttons and text; for a larger monitor use the window mode's scaling (below).
+at or below your monitor's height. Tested working (new game, town view of Luebeck): 2560x1080, 2560x1440,
+3840x1600, 3840x2160, 4608x1944, and 3840x1620 with `WindowScale=fit`. Larger render sizes show more of the
+map, with smaller buttons and text; for a larger monitor use the window mode's scaling (below).
 
 **Sea map at high resolutions:** the sea map's picture is only 2400 x 1800 pixels. With a render resolution
 higher than **2684 wide or 1842 high** (4K for example) the sea map must be zoomed - and it will be: the mod
@@ -209,12 +211,16 @@ hulks, founded towns stay.
 
 ## Changes
 
+**2026.12.11**
+- `p3mod.log` has no German words any more (hulk, catapult, Completion letters, Migration ...); the German
+  CD version writes it in German.
+
 **2026.12.10**
 - Bugfix: a `Width` above 4636 no longer crashes the town view; it is taken as 4636 (the town map's limit).
 - Bugfix: layout files a resolution tool left in the game folder (`scripts\accelMap.ini`, `screenGame.ini`,
   `textures.ini`) no longer override `[display] Width/Height`; the mod adapts them too.
-- The same `version.dll` now also runs the German CD version *Patrizier II Gold* (in German, with window
-  mode, display and sea map zoom); in the Steam game nothing else changes.
+- The same `version.dll` now also runs the German CD version *Patrizier II Gold* again (in German, with window
+  mode, screen size and sea map zoom), in its own repository; in the Steam game nothing else changes.
 
 **2026.12.9**
 - Bugfix: with the sea map zoom on (`SeaMapZoom=1`), the town view at large resolutions (for example
