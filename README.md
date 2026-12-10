@@ -172,6 +172,11 @@ Towns and Hanse
 - **FeedThePoor** (off) - a very generous feeding of the poor in the church draws 50 % more beggars for 30 days
   (`[church] FeedDays`, `FeedFactor`; the game itself gives one push on the next day only). The church's
   "Feeding the poor" page shows how long it still works. With Research on it is kept through save and load.
+- **BuyFreeHint** - in a siege the "buy freedom" page shows under the leader's words how good the chance of
+  the typed offer is: none, low, fair, good or certain. It does not tell the exact price; the game asks between 10
+  and 15 times the number of inhabitants (at most 10,000 inhabitants counted).
+- **SpouseSteward** (off) - after the wedding the spouse runs the trading office in the home town: the
+  administrator there costs no wage.
 - **TownLimit** - the alderman's "found a settlement" mission is offered up to 40 towns (original 26).
 - **TownWareFix** - a new town gets the businesses for the wares the Hanse lacks (the original is one
   business off).
@@ -255,6 +260,8 @@ hulks, founded towns stay.
 - New: **AutoSaves** - the last three autosaves are kept (AUTO, AUTO 2, AUTO 3).
 - New: `[display] Width=auto` / `Height=auto` (now the default) - the monitor's resolution is detected.
 - New: **FeedThePoor** - a large feeding of the poor works for weeks, the church shows it (off by default).
+- New: **BuyFreeHint** - the buy-freedom page of a siege shows the chance of the offer.
+- New: **SpouseSteward** - the spouse runs the home town's office, its administrator costs nothing (off by default).
 - Bugs of the original game fixed: weapon places in sea battles (**FixArtillery**), beggars after a siege
   (**FixSiegeBeggars**), unpacked route files (**FixRouteFiles**), the letters list crash after the patrol
   mission (**FixPatrolLetter**), bath house bribes (**FixBathHouse**), the market hall's weekly production
