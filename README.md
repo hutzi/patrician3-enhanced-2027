@@ -9,7 +9,7 @@ This mods & fixes compilation brings **Patrician III** (Steam version, known in 
 into 2026: modern screen sizes, a real window mode, research at the school, a fifth ship type, better trade
 routes and many fixes. **Every single change can be switched off** in one settings file if you don't like it.
 
-Version **2026.12.11**
+Version **2026.12.12**
 
 - Works with Patrician III from Steam (app 33570, English, v1.1).
 - The mod changes the running game in memory. The game's exe, its archives and your saves are never modified,
