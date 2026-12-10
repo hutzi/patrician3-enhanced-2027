@@ -6,11 +6,19 @@ This mods & fixes compilation brings **Patrician III** (Steam version, known in 
 into 2026: modern screen sizes, a real window mode, research at the school, a fifth ship type, better trade
 routes and many fixes. **Every single change can be switched off** in one settings file if you don't like it.
 
-Version **2026.12.7**
+Version **2026.12.9**
 
 - Works with Patrician III from Steam (app 33570, English, v1.1).
 - The mod changes the running game in memory. The game's exe, its archives and your saves are never modified,
   and no game file is overwritten - it only adds files.
+
+<p align="center">
+  <img src="docs/screens/1_carrack.jpg" width="49%" alt="The carrack in the shipyard book">
+  <img src="docs/screens/2_research.jpg" width="49%" alt="The research window">
+  <img src="docs/screens/3_new_town.jpg" width="49%" alt="Choosing the wares of a new town">
+  <img src="docs/screens/4_widescreen.jpg" width="49%" alt="The town view at 3840 pixels wide">
+  <img src="docs/screens/5_seamap.jpg" width="49%" alt="The sea map filling a wide screen">
+</p>
 
 ## Install
 
@@ -194,6 +202,10 @@ name under `images`, `iso\lcr` and `Videos`. Saves stay loadable; carracks alrea
 hulks, founded towns stay.
 
 ## Changes
+
+**2026.12.9**
+- Bugfix: with the sea map zoom on (`SeaMapZoom=1`), the town view at large resolutions (for example
+  3840 wide) stayed black or kept showing the sea map. 2026.12.8 had this fault; please update.
 
 **2026.12.8**
 - Bugfix: at render resolutions above 2684 wide or 1842 high (4K included) the sea map is zoomed to fill the
