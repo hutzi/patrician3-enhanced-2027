@@ -187,6 +187,18 @@ Towns and Hanse
 Screen and start
 - **Display** - the screen size and the window mode, see above.
 - **NoIntro** - the start-up videos are skipped.
+- **AutoSaves** - the last three autosaves are kept: the newest is called AUTO as always, the older ones AUTO 2
+  and AUTO 3 (`[autosave] Slots`, 2 to 9).
+
+Bugs of the original game
+- **FixArtillery** - in a sea battle every weapon place of a ship can be hit, and a hit damages the weapons of
+  the side that was hit (in the original some places were never hit, and hits often struck the weapons of the
+  other side).
+- **FixSiegeBeggars** - a beaten-off siege raises the satisfaction of the rich, wealthy and poor, but no longer
+  that of the beggars for good.
+- **FixRouteFiles** - trade route files stored unpacked load again.
+- **FixPatrolLetter** - a letter of the patrol mission carries a nonsense town; once it was in the letters list,
+  the game crashed every time the list was opened, also after loading. Now only its town name is missing there.
 
 ## Research
 
@@ -227,6 +239,10 @@ hulks, founded towns stay.
 - New: **PirateBands** - the number of pirate bands can be set (`[pirates] Bands`, off by default).
 - New: **AutoNames** - new ships are named without the naming window (off by default).
 - New: **JoinLaunches** - the launch letters of a day become one letter (off by default).
+- New: **AutoSaves** - the last three autosaves are kept (AUTO, AUTO 2, AUTO 3).
+- Bugs of the original game fixed: weapon places in sea battles (**FixArtillery**), beggars after a siege
+  (**FixSiegeBeggars**), unpacked route files (**FixRouteFiles**), the letters list crash after the patrol
+  mission (**FixPatrolLetter**).
 - If the game cannot write into its folder, the mod writes its log, research states and screen files to
   `%LOCALAPPDATA%\p3mod\`; an unknown build of the game is named in the log instead of the mod staying silent.
 - Fix: "1 kinds are not delivered to you" now reads "1 kind is ...".
@@ -275,6 +291,8 @@ Earlier versions (German Patrizier II Gold only)
 ## Credits
 
 - [DDrawCompat](https://github.com/narzoul/DDrawCompat) by narzoul (0BSD) - shipped unchanged as `ddraw.dll`.
+- The causes of the fixed bugs of the original game were found and described by the
+  [P3Modding](https://github.com/P3Modding) community.
 - Patrician III / Patrizier II is a game by Ascaron Entertainment. This is an unofficial fan mod; it contains
   no files of the original game.
 
