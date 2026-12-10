@@ -9,7 +9,7 @@ This mods & fixes compilation brings **Patrician III** (Steam version, known in 
 into 2026: modern screen sizes, a real window mode, research at the school, a fifth ship type, better trade
 routes and many fixes. **Every single change can be switched off** in one settings file if you don't like it.
 
-Version **2026.12.12**
+Version **2026.12.13**
 
 - Works with Patrician III from Steam (app 33570, English, v1.1).
 - The mod changes the running game in memory. The game's exe, its archives and your saves are never modified,
@@ -190,6 +190,10 @@ Towns and Hanse
   loading at most once more.
 - **CreditHint** - the letter in which you accept a request of the sovereign (goods credit) names the expected
   repayment. The game pays on the due day and says nothing before.
+- **WeekSummary** - the weekly letter of costs ends with a line of the total costs, the income and the balance of
+  the week.
+- **ThousandsSep** - the balance window and the weekly letter of costs show their numbers with thousands separators
+  (2,011,756,416).
 - **TownLimit** - the alderman's "found a settlement" mission is offered up to 40 towns (original 26).
 - **TownWareFix** - a new town gets the businesses for the wares the Hanse lacks (the original is one
   business off).
@@ -240,7 +244,8 @@ Bugs of the original game
 
 - **FixMoneyOverflow** - a company value above 2,147,483,647 gold no longer turns negative, and a burglary of a
   very rich merchant no longer steals a negative sum. Cash may grow to `[money] MaxCash` (default 2,000,000,000;
-  the game stopped at 999,999,999; more than 2,147,483,647 is not possible).
+  the game stopped at 999,999,999; more than 2,147,483,647 is not possible). The balance window shows its amounts
+  above 2,147,483,647 without turning negative and adds up its sums and total itself.
 
 ## Research
 
@@ -275,6 +280,19 @@ name under `images`, `iso\lcr` and `Videos`. Saves stay loadable; carracks alrea
 hulks, founded towns stay.
 
 ## Changes
+
+**2026.12.13**
+- New: **ThousandsSep** - thousands separators in the balance window and in the weekly letter of costs (2,011,756,416).
+- New: **WeekSummary** - the weekly letter of costs ends with a line of the total costs, the income and the balance.
+- New: the mod's siege warning and research letters each get the box "Do not deliver letters of this kind".
+- Fix (**FixMoneyOverflow**): the balance window showed amounts above 2,147,483,647 as negative numbers; the sums and
+  the total are now added up right, also above 4 billion.
+- Fix: a picture message of a kind switched off (`HidePopups`) could leave an empty, invisible window that caught
+  every click and could crash the game.
+- Fix: the mod's official letters (siege warning) are one longer scroll with a single roller at the bottom; their
+  short headings ("Sovereign", "Research") fit into the letter book's list.
+- Fix: on the sea map a single-digit number in a town banner stands next to the ship.
+- Fix: the research window no longer loses the mouse pointer to the game.
 
 **2026.12.12**
 - New: **TripTime** - the route page shows how long a round trip takes ("Route: 6.5 days").
