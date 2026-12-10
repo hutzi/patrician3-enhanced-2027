@@ -177,6 +177,17 @@ Towns and Hanse
   and 15 times the number of inhabitants (at most 10,000 inhabitants counted).
 - **SpouseSteward** (off) - after the wedding the spouse runs the trading office in the home town: the
   administrator there costs no wage.
+- **SpouseFeeding** (off) - when married, the church's "Feeding the poor" page in your home town has a box
+  "Spouse gives the same every 30 days". Ticked, your spouse repeats your last feeding there every
+  `[church] FeedDays` days, with the goods of your office and your ships in town. The box and the feeding are
+  kept after loading.
+- **SpouseStanding** (off) - when married you gain a little standing in your home town every day, and in its
+  mayor election you count a tenth more.
+- **SiegeWarning** (off) - when the sovereign's mood towards a town with your office falls into its last band
+  (the siege comes next), your factor writes you a letter with a rough count of days. One letter per fall; after
+  loading at most once more.
+- **CreditHint** - the letter in which you accept a request of the sovereign (goods credit) names the expected
+  repayment. The game pays on the due day and says nothing before.
 - **TownLimit** - the alderman's "found a settlement" mission is offered up to 40 towns (original 26).
 - **TownWareFix** - a new town gets the businesses for the wares the Hanse lacks (the original is one
   business off).
@@ -188,6 +199,9 @@ Towns and Hanse
 - **NoAccusations** - no more charges out of nowhere (indecent behaviour, heresy). Charges you earn stay.
 - **SameDayAuctions** - a ship or building you put up for auction in the guild is auctioned the same day,
   `[auctions] StartHours` game hours later (the game waits 14 to 20 days).
+- **AutoBid** (off) - the guild's auction hall has a box "Bid automatically". Ticked, the mod bids the next step
+  for you in every auction of a guild you belong to, whenever somebody else leads and your cash covers it. It
+  stays ticked until you untick it, also after loading (`[auctions] AutoBidOn`).
 - **Messages** - `p3mod\letters.log` lists every letter you receive with its kind as a number;
   `[messages] Hide=` takes the kinds you do not want delivered (e.g. 77 = "Captain has gained experience").
 - **JoinRichtfest** - the "Completion" letters of one game day become one letter ("12 Half-timbered Houses
@@ -217,6 +231,10 @@ Bugs of the original game
   2 councillors of a town can be bribed - that limit was meant but never worked.
 - **FixMarketHall** - the market hall's weekly production shows a week's production of the town (the original
   showed one day's under "weekly", a seventh).
+
+- **FixMoneyOverflow** - a company value above 2,147,483,647 gold no longer turns negative, and a burglary of a
+  very rich merchant no longer steals a negative sum. Cash may grow to `[money] MaxCash` (default 2,000,000,000;
+  the game stopped at 999,999,999; more than 2,147,483,647 is not possible).
 
 ## Research
 
@@ -262,10 +280,19 @@ hulks, founded towns stay.
 - New: **FeedThePoor** - a large feeding of the poor works for weeks, the church shows it (off by default).
 - New: **BuyFreeHint** - the buy-freedom page of a siege shows the chance of the offer.
 - New: **SpouseSteward** - the spouse runs the home town's office, its administrator costs nothing (off by default).
+- New: **AutoBid** - a box in the auction hall bids for you (off by default).
+- New: **SpouseFeeding** - the spouse repeats your feeding of the poor every 30 days (off by default).
+- New: **SpouseStanding** - married, more standing and weight in the mayor election (off by default).
+- New: **SiegeWarning** - a letter before the sovereign besieges a town with your office (off by default).
+- New: **CreditHint** - the goods credit letter names the expected repayment.
+- New: `[money] MaxCash` - cash may grow to 2,000,000,000 (game: 999,999,999).
+- Fix: with **SameDayAuctions** the auction hall said the auction was over for your own auctions instead of showing
+  the running one.
 - Bugs of the original game fixed: weapon places in sea battles (**FixArtillery**), beggars after a siege
   (**FixSiegeBeggars**), unpacked route files (**FixRouteFiles**), the letters list crash after the patrol
   mission (**FixPatrolLetter**), bath house bribes (**FixBathHouse**), the market hall's weekly production
-  (**FixMarketHall**).
+  (**FixMarketHall**), a negative company value and negative thefts with very large fortunes
+  (**FixMoneyOverflow**).
 - If the game cannot write into its folder, the mod writes its log, research states and screen files to
   `%LOCALAPPDATA%\p3mod\`; an unknown build of the game is named in the log instead of the mod staying silent.
 - Fix: "1 kinds are not delivered to you" now reads "1 kind is ...".
