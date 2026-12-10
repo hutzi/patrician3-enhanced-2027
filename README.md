@@ -61,10 +61,15 @@ The sections further down hold the fine settings (numbers, limits, logging).
 
 ### Screen size (render resolution)
 
-`[display] Width` and `Height` (default 1920 x 1080) replace both large screen modes of the game, 1024x768 and
+`[display] Width` and `Height` (default `auto`) replace both large screen modes of the game, 1024x768 and
 1280x1024: choose either of them in the game's options. The mod makes the screen files for that size itself -
 the top bar, the side panel and the full map fit the new size. `Width=0` / `Height=0` keeps the game's own
 sizes.
+
+`auto` takes the size your monitor is set to (read at every start). On a monitor wider than 4636 (e.g.
+5120x1440) the mod takes the largest fitting size from `SupportedResolutions` in `DDrawCompat.ini`. On a 4K
+monitor letters and windows come out small with `auto` - then set a fixed smaller size (e.g. `Width=1920`,
+`Height=1080`), which is scaled up to the screen.
 
 The engine sets the upper limit: the town map is 4352 pixels wide, and the town view (`Width` minus the 284
 pixels of the side panel) must not be wider, or the game crashes in the town view. So the largest width is
@@ -164,6 +169,9 @@ Trade routes
   only counts when the ship called at another town on it).
 
 Towns and Hanse
+- **FeedThePoor** (off) - a very generous feeding of the poor in the church draws 50 % more beggars for 30 days
+  (`[church] FeedDays`, `FeedFactor`; the game itself gives one push on the next day only). The church's
+  "Feeding the poor" page shows how long it still works. With Research on it is kept through save and load.
 - **TownLimit** - the alderman's "found a settlement" mission is offered up to 40 towns (original 26).
 - **TownWareFix** - a new town gets the businesses for the wares the Hanse lacks (the original is one
   business off).
@@ -199,6 +207,11 @@ Bugs of the original game
 - **FixRouteFiles** - trade route files stored unpacked load again.
 - **FixPatrolLetter** - a letter of the patrol mission carries a nonsense town; once it was in the letters list,
   the game crashed every time the list was opened, also after loading. Now only its town name is missing there.
+- **FixBathHouse** - in the bath house a failed bribe no longer counts for another merchant, an annoyed
+  councillor no longer keeps silent in every town (his annoyance is forgotten on your next visit), and at most
+  2 councillors of a town can be bribed - that limit was meant but never worked.
+- **FixMarketHall** - the market hall's weekly production shows a week's production of the town (the original
+  showed one day's under "weekly", a seventh).
 
 ## Research
 
@@ -240,9 +253,12 @@ hulks, founded towns stay.
 - New: **AutoNames** - new ships are named without the naming window (off by default).
 - New: **JoinLaunches** - the launch letters of a day become one letter (off by default).
 - New: **AutoSaves** - the last three autosaves are kept (AUTO, AUTO 2, AUTO 3).
+- New: `[display] Width=auto` / `Height=auto` (now the default) - the monitor's resolution is detected.
+- New: **FeedThePoor** - a large feeding of the poor works for weeks, the church shows it (off by default).
 - Bugs of the original game fixed: weapon places in sea battles (**FixArtillery**), beggars after a siege
   (**FixSiegeBeggars**), unpacked route files (**FixRouteFiles**), the letters list crash after the patrol
-  mission (**FixPatrolLetter**).
+  mission (**FixPatrolLetter**), bath house bribes (**FixBathHouse**), the market hall's weekly production
+  (**FixMarketHall**).
 - If the game cannot write into its folder, the mod writes its log, research states and screen files to
   `%LOCALAPPDATA%\p3mod\`; an unknown build of the game is named in the log instead of the mod staying silent.
 - Fix: "1 kinds are not delivered to you" now reads "1 kind is ...".
