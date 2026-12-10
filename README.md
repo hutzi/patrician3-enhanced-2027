@@ -22,7 +22,8 @@ Version **2026.12.9**
 
 ## Install
 
-1. Download this repository: green **Code** button > **Download ZIP**, and unpack it.
+1. Download the zip of the [latest release](https://github.com/hutzi/patrician3-enhanced-2027/releases/latest)
+   (`Patrician3-Enhanced-2027-v<version>.zip` under **Assets**) and unpack it.
 2. Open the game folder: in Steam right click **Patrician III** > **Manage** > **Browse local files**.
 3. Copy **everything inside the folder `Patrician III`** of the download into the game folder (keep the
    sub-folders; Windows asks nothing, because no file of the game is replaced).
