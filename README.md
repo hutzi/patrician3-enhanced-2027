@@ -58,9 +58,12 @@ pixels of the side panel) must not be wider, or the game crashes in the town vie
 town view of Luebeck): 2560x1080, 2560x1440, 3840x1600, 3840x2160, 4608x1944, and 3840x1620 with `WindowScale=fit`. Larger render sizes show more of
 the map, with smaller buttons and text; for a larger monitor use the window mode's scaling (below).
 
-The sea map has a smaller limit: its picture is about 2440 pixels wide, so with a `Width` above about 2720 the
-map is shown a second time on the right (without towns and ships). This is a limit of the game; the town view
-and everything else work at the larger sizes.
+**Sea map at high resolutions:** the sea map's picture is only 2400 x 1800 pixels. With a render resolution
+higher than **2684 wide or 1842 high** (4K for example) the sea map must be zoomed - and it will be: the mod
+enlarges it so that it fills the view (at 3840 wide by 1.48). Letters, windows and the side panel keep their
+size; clicks and ship orders land where you click. Below that size nothing changes. This is a bugfix: the
+original game showed a second copy of the map on the right and its lower rows could not be reached.
+(`[display] SeaMapZoom=0` brings the old behaviour back.)
 
 In full screen the size must also be listed in `DDrawCompat.ini` under `SupportedResolutions` (the file lists
 the usual sizes; add yours if it is missing). With `DisplayResolution = desktop` the monitor keeps its own
@@ -191,6 +194,11 @@ name under `images`, `iso\lcr` and `Videos`. Saves stay loadable; carracks alrea
 hulks, founded towns stay.
 
 ## Changes
+
+**2026.12.8**
+- Bugfix: at render resolutions above 2684 wide or 1842 high (4K included) the sea map is zoomed to fill the
+  view instead of repeating on the right with unreachable lower rows (`[display] SeaMapZoom`, on); letters and
+  windows on top keep their size.
 
 **2026.12.7** - first version for the Steam Patrician III
 - Runs with the Steam Patrician III (English). No exe is shipped or changed.
