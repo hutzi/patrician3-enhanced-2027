@@ -6,9 +6,10 @@ This mods & fixes compilation brings **Patrician III** (Steam version, known in 
 into 2026: modern screen sizes, a real window mode, research at the school, a fifth ship type, better trade
 routes and many fixes. **Every single change can be switched off** in one settings file if you don't like it.
 
-Version **2026.12.9**
+Version **2026.12.10**
 
-- Works with Patrician III from Steam (app 33570, English, v1.1).
+- Works with Patrician III from Steam (app 33570, English, v1.1). For the German CD version *Patrizier II Gold*
+  the same mod is available in German: [patrizier2-gold-enhanced-2027](https://github.com/hutzi/patrizier2-gold-enhanced-2027).
 - The mod changes the running game in memory. The game's exe, its archives and your saves are never modified,
   and no game file is overwritten - it only adds files.
 
@@ -63,7 +64,9 @@ sizes.
 
 The engine sets the upper limit: the town map is 4352 pixels wide, and the town view (`Width` minus the 284
 pixels of the side panel) must not be wider, or the game crashes in the town view. So the largest width is
-**4636** (4608 works, 4672 and 5120 crash - tested). Heights up to 2160 are tested. Tested working (new game,
+**4636** (4608 works, 4672 and 5120 crash - tested); a larger `Width` is taken as 4636 (`p3mod.log` says so).
+Heights up to 2160 are tested; in window mode the engine draws no higher than the monitor, so keep `Height`
+at or below your monitor's height. Tested working (new game,
 town view of Luebeck): 2560x1080, 2560x1440, 3840x1600, 3840x2160, 4608x1944, and 3840x1620 with `WindowScale=fit`. Larger render sizes show more of
 the map, with smaller buttons and text; for a larger monitor use the window mode's scaling (below).
 
@@ -80,7 +83,9 @@ resolution and DDrawCompat scales the game's picture onto it. For exact scaling 
 2560x1080 on a 5120x2160 monitor) use `DisplayFilter = integer`. All options:
 https://github.com/narzoul/DDrawCompat/wiki/Configuration
 
-This replaces the older resolution tools and guides for Patrician III; do not use them together with the mod.
+This replaces the older resolution tools and guides for Patrician III. Files such a tool left in the game
+folder (`scripts\accelMap.ini`, `screenGame.ini`, `textures.ini`, `images\...`) may stay: the mod adapts them
+to its own size. Do not start a game exe changed by such a tool.
 
 ### Window mode and scaling
 
@@ -203,6 +208,13 @@ name under `images`, `iso\lcr` and `Videos`. Saves stay loadable; carracks alrea
 hulks, founded towns stay.
 
 ## Changes
+
+**2026.12.10**
+- Bugfix: a `Width` above 4636 no longer crashes the town view; it is taken as 4636 (the town map's limit).
+- Bugfix: layout files a resolution tool left in the game folder (`scripts\accelMap.ini`, `screenGame.ini`,
+  `textures.ini`) no longer override `[display] Width/Height`; the mod adapts them too.
+- The same `version.dll` now also runs the German CD version *Patrizier II Gold* (in German, with window
+  mode, display and sea map zoom); in the Steam game nothing else changes.
 
 **2026.12.9**
 - Bugfix: with the sea map zoom on (`SeaMapZoom=1`), the town view at large resolutions (for example
