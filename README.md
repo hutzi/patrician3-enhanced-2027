@@ -169,6 +169,8 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 - RouteManager times the round trip the same way as TripTime (its own timing could miss it) and plans at once
   when the first trip is known. With TripTime the route page heading tells: "Timing the trip" until then,
   "Not manageable" when a `+` route does not fit (two stops in two towns, office load at one, office unload at the other).
+- RouteManager: what the office administrator keeps back (a ware he sells only above an amount) no longer counts as
+  stock for the town; the office is filled up to the goal on top of it.
 
 **2026.12.16**
 - The research and town founding windows show the game's quill as the pointer instead of the Windows arrow.
