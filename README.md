@@ -9,7 +9,7 @@ This mods & fixes compilation brings **Patrician III** (Steam version, known in 
 into 2026: modern screen sizes, a real window mode, research at the school, a fifth ship type, better trade
 routes and many fixes. **Every single change can be switched off** in one settings file if you don't like it.
 
-Version **2026.12.13**
+Version **2026.12.14**
 
 - Works with Patrician III from Steam (app 33570, English, v1.1).
 - The mod changes the running game in memory. The game's exe, its archives and your saves are never modified,
@@ -282,6 +282,9 @@ name under `images`, `iso\lcr` and `Videos`. Saves stay loadable; carracks alrea
 hulks, founded towns stay.
 
 ## Changes
+
+**2026.12.14**
+- Fix: on the sea map a single-digit number pair in a town banner stands evenly around the ship (both 4 pixels further left).
 
 **2026.12.13**
 - New: **ThousandsSep** - thousands separators in the balance window and in the weekly letter of costs (2,011,756,416).
