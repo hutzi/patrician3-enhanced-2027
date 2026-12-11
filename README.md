@@ -8,7 +8,7 @@
 Mods & fixes for **Patrician III** (Steam): modern screen sizes, a real window mode, research at the school, a
 fifth ship type, better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
 
-Version **2026.12.15**
+Version **2026.12.16**
 
 - For Patrician III from Steam (app 33570, English, v1.1).
 - Works in memory only: the game's exe, archives and saves are never changed; no game file is overwritten.
@@ -160,6 +160,9 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 `images`, `iso\lcr` and `Videos`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.16**
+- The research and town founding windows show the game's quill as the pointer instead of the Windows arrow.
 
 **2026.12.15**
 - New fix: **FixFishCost** - in the office, fish from a whaling fisherman no longer looks far too dear and whale oil
