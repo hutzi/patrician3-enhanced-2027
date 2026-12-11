@@ -8,7 +8,7 @@
 Mods & fixes for **Patrician III** (Steam): modern screen sizes, a real window mode, research at the school, a
 fifth ship type, better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
 
-Version **2026.12.16**
+Version **2026.12.17**
 
 - For Patrician III from Steam (app 33570, English, v1.1).
 - Works in memory only: the game's exe, archives and saves are never changed; no game file is overwritten.
@@ -97,7 +97,7 @@ Trade routes
 - **FillShip / FillOffice** (off) - "load N" = until N on board; "unload N" = until the office holds N (the game:
   N more on every visit).
 - **RouteManager** - for ships named `+...` a daily supply plan in `p3mod\report.txt`; with `[routes] Apply=1`
-  their route amounts are rewritten every day. Ship names take letters, digits, space, `-` and `+` only.
+  their load and fixed unload amounts are rewritten every day. Ship names take letters, digits, space, `-` and `+` only.
 - **TripTime** - the route page shows the round trip time ("Route: 6.5 days").
 
 Towns, family and Hanse
@@ -162,6 +162,10 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 `images`, `iso\lcr` and `Videos`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.17**
+- RouteManager also sets a fixed unload order at the receiving stop (with **FillOffice**: the stock to reach,
+  else the amount loaded), so nothing stays on board and the office does not grow without end. "max" stays as it is.
 
 **2026.12.16**
 - The research and town founding windows show the game's quill as the pointer instead of the Windows arrow.
