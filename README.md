@@ -94,8 +94,10 @@ Trade routes
 - **RepairEveryStop** - route ships below 90 % are repaired at every stop with a shipyard.
 - **RepairDetour** - damaged ships call at a stop just for repair.
 - **IceKeepRoutes** - ice no longer cancels trade routes.
-- **FillShip / FillOffice** (off) - "load N" = until N on board; "unload N" = until the office holds N.
-- **RouteManager** - routes of ships named `+...` get their load amounts recomputed daily. `[routes]`.
+- **FillShip / FillOffice** (off) - "load N" = until N on board; "unload N" = until the office holds N (the game:
+  N more on every visit).
+- **RouteManager** - for ships named `+...` a daily supply plan in `p3mod\report.txt`; with `[routes] Apply=1`
+  their route amounts are rewritten every day. Ship names take letters, digits, space, `-` and `+` only.
 - **TripTime** - the route page shows the round trip time ("Route: 6.5 days").
 
 Towns, family and Hanse
