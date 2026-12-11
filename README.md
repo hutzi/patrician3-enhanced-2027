@@ -95,7 +95,7 @@ Trade routes
 - **RepairDetour** - damaged ships call at a stop just for repair.
 - **IceKeepRoutes** - ice no longer cancels trade routes.
 - **FillShip / FillOffice** (off) - "load N" = until N on board; "unload N" = until the office holds N.
-- **RouteManager** - routes of ships named `#...` get their load amounts recomputed daily. `[routes]`.
+- **RouteManager** - routes of ships named `+...` get their load amounts recomputed daily. `[routes]`.
 - **TripTime** - the route page shows the round trip time ("Route: 6.5 days").
 
 Towns, family and Hanse
@@ -163,6 +163,7 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 
 **2026.12.16**
 - The research and town founding windows show the game's quill as the pointer instead of the Windows arrow.
+- RouteManager: the ship name prefix is now `+` (`[routes] Prefix`); the game's name fields cannot take `#`.
 
 **2026.12.15**
 - New fix: **FixFishCost** - in the office, fish from a whaling fisherman no longer looks far too dear and whale oil
