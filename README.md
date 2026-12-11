@@ -8,7 +8,7 @@
 Mods & fixes for **Patrician III** (Steam): modern screen sizes, a real window mode, research at the school, a
 fifth ship type, better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
 
-Version **2026.12.14**
+Version **2026.12.15**
 
 - For Patrician III from Steam (app 33570, English, v1.1).
 - Works in memory only: the game's exe, archives and saves are never changed; no game file is overwritten.
@@ -137,6 +137,7 @@ Bugs of the original game
 - **FixBathHouse** - bath house bribes work as meant.
 - **FixMarketHall** - the market hall shows a week's production, not a day's.
 - **FixMoneyOverflow** - no negative values above 2,147,483,647 gold; cash up to `[money] MaxCash`.
+- **FixFishCost** - a whaling fisherman's costs are shared between fish and whale oil by their worth (game: 60 / 40).
 
 ## Research
 
@@ -159,6 +160,10 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 `images`, `iso\lcr` and `Videos`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.15**
+- New fix: **FixFishCost** - in the office, fish from a whaling fisherman no longer looks far too dear and whale oil
+  far too cheap; the costs are shared by worth (about half and half).
 
 **2026.12.14**
 - Fix: with **WeaponPlaces** a crayer could not lead a convoy any more; the bar is now 40 (`[battle] ConvoyPower`).
