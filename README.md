@@ -151,6 +151,7 @@ Ships and sea
   on they start at the game's own speed and the research "Weaponsmiths" raises it.
 - **WeaponPlaces** - other numbers of weapon places per ship type and upgrade level (large+small: snaikka
   0 / 0+2 / 0+4, crayer 0 / 0+2 / 2+2, cog 2+2 / 4 / 6+2, hulk 4 / 6 / 8+2, carrack 6 / 8 / 12). `[battle]`.
+  A convoy's leader then needs gun power 40 instead of 67, so a crayer can still lead one (`[battle] ConvoyPower`).
 - **WeaponDamage** - all ship weapons do 150 % damage, so fights with fewer weapons do not last longer.
   `[battle] DamagePercent`.
 
@@ -284,6 +285,8 @@ hulks, founded towns stay.
 ## Changes
 
 **2026.12.14**
+- Fix: with **WeaponPlaces** a crayer could no longer reach the gun power a convoy's leader needs (67); the bar is
+  now 40 (`[battle] ConvoyPower`).
 - Fix: on the sea map a single-digit number pair in a town banner stands evenly around the ship (both 4 pixels further left).
 
 **2026.12.13**
