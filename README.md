@@ -166,6 +166,9 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 **2026.12.17**
 - RouteManager also sets a fixed unload order at the receiving stop (with **FillOffice**: the stock to reach,
   else the amount loaded), so nothing stays on board and the office does not grow without end. "max" stays as it is.
+- RouteManager times the round trip the same way as TripTime (its own timing could miss it) and plans at once
+  when the first trip is known. With TripTime the route page heading tells: "Timing the trip" until then,
+  "Not manageable" when a `+` route does not fit (two stops in two towns, office load at one, office unload at the other).
 
 **2026.12.16**
 - The research and town founding windows show the game's quill as the pointer instead of the Windows arrow.
