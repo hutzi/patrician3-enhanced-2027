@@ -120,6 +120,9 @@ Towns, family and Hanse
   in your home town or as the town's mayor); the siege warning says where you can deal with him.
 - **BuyRivals** (off) - a competitor's business or house gets the gavel above its window: the competitor names a
   price and you buy or cancel. Price: `[rivalbuy] Percent` of its building costs (300). You need an office in that town.
+- **AdminCopy** (off) - two small round buttons at the end of each ware row of the office administrator: the barrel
+  gives that row's amount, the coin its price to every other administrator of yours who trades the ware the same way
+  (selling, buying, or for the amount also not trading it). Direction and the other value stay as they are.
 - **NoAccusations** - no charges out of nowhere.
 - **SameDayAuctions** - your auctions take place the same day. `[auctions] StartHours`.
 - **AutoBid** (off) - a box in the auction hall bids for you.
@@ -178,6 +181,9 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 - Change: the research **Town planning** has three levels: 1 import, 2 imports, then a fourth ware with high output
   when you found a town (instead of the usual three). It no longer unlocks wares with normal output. A game that had
   reached level 4 counts as level 3.
+- New: **AdminCopy** (off by default) - set a ware once and pass it on: two small buttons at the end of each row of
+  the administrator's page give the amount (barrel) or the price (coin) to all other administrators who sell, buy or
+  (amount) do not trade that ware too. A line at the foot of the page says what a button does and how many took it.
 
 **2026.12.19**
 - Fix: the rare crash in `ddraw_Dll.dll` (Steam). The top bar is drawn 2276 pixels wide (Width - 284) from a picture of
