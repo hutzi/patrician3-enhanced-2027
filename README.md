@@ -126,10 +126,10 @@ Letters and numbers
 - **JoinLaunches** (off) - one letter for all ships launched in a day.
 - **WeekSummary** - the weekly cost letter ends with costs, income and balance.
 - **ThousandsSep** - thousands separators in the balance and the weekly cost letter.
-- **Overview** - three buttons below the side panel's buttons: what each of your offices stores (room, how full,
+- **Overview** - four buttons below the side panel's buttons: what each of your offices stores (room, how full,
   biggest wares), the houses of each office town (half-timbered, gabled, merchant's: how many, how full, being
   built, how satisfied each class is) and your businesses (workers, a ware they lack, events such as a siege or
-  plague). Filters and a town search.
+  plague), and the wares of the whole Hanse (made, used, balance, how long the markets last). Filters and a search.
 
 Controls and start
 - **Display** - screen size and window mode, see above.
@@ -170,7 +170,7 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 ## Changes
 
 **2026.12.18**
-- New: **Overview** - three buttons in the empty row of the side panel open a list over all towns with your office:
+- New: **Overview** - four buttons in the empty row of the side panel open a list over all towns with your office:
   "Storage" (loads stored, room incl. warehouses being built, how full, the six biggest wares; sorted by what
   is stored, so you see where wares pile up) and "Housing" (half-timbered, gabled and merchant's houses per town,
   how full they are and how many are being built, and how satisfied each class is in the game's words; red =
@@ -179,8 +179,12 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
   workers; "Situation" names an event of the town in red - siege, plague, famine, pirates, blockade, boycott,
   port frozen - else the least satisfied class). Click a column to sort. A box per page shows only what needs
   you (more than the room / from 80 % full or dissatisfied / an event, below 90 % or short of a ware); typing picks
-  towns by name (Backspace, Esc clears). The buttons light up under the mouse like the game's own and give way to
-  the game's buttons for a ship or building.
+  towns by name (Backspace, Esc clears). "Hanse" adds up every ware of all towns and all offices: what the
+  businesses make and use a week, what the inhabitants eat (the game's own daily table per class), the balance,
+  the stock in the markets and how many days it lasts; where it runs out first and where it is made most. Sorted
+  by what runs out first, so you see what the Hanse lacks and which business would pay.
+  The buttons light up under the mouse like the game's own and give way to the game's buttons for a ship or
+  building.
 - A right click closes the mod's windows (overview, research, town search) like the game's own: on the window or
   anywhere over the game; that click does not reach the game.
 
