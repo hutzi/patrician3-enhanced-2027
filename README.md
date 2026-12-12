@@ -177,6 +177,9 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 
 ## Changes
 
+**2026.12.21**
+- Fix: the AdminCopy buttons and their line showed on every page of the office; now only on "Trading office".
+
 **2026.12.20**
 - Change: the research **Town planning** has three levels: 1 import, 2 imports, then a fourth ware with high output
   when you found a town (instead of the usual three). It no longer unlocks wares with normal output. A game that had
