@@ -118,8 +118,8 @@ Towns, family and Hanse
 - **NoRivalTowns** - other merchants no longer found towns.
 - **AldermanEnvoy** - as Alderman of the Hanse you deal with the sovereign's envoy at every town gate (the game: only
   in your home town or as the town's mayor); the siege warning says where you can deal with him.
-- **BuyRivals** (off) - a competitor's business gets the gavel above its window: click it, see the price and buy it
-  or cancel. Price: `[rivalbuy] Percent` of its building costs (200). You need an office in that town.
+- **BuyRivals** (off) - a competitor's business or house gets the gavel above its window: the competitor names a
+  price and you buy or cancel. Price: `[rivalbuy] Percent` of its building costs (300). You need an office in that town.
 - **NoAccusations** - no charges out of nowhere.
 - **SameDayAuctions** - your auctions take place the same day. `[auctions] StartHours`.
 - **AutoBid** (off) - a box in the auction hall bids for you.
@@ -180,10 +180,11 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
   the picture as wide as the bar (repeated, it looks the same) and gives `textures.ini` the sizes it makes.
 - New: **AldermanEnvoy** (off by default) - as Alderman of the Hanse you deal with the sovereign's envoy at every town
   gate (selling wares, delivery contracts; gifts stay the mayor's). His text there and the siege warning letter say so.
-- New: **BuyRivals** (off by default) - click a competitor's business, then the gavel above its window: a small box
-  shows the price (`[rivalbuy] Percent` of the building costs, 200 by default) with Buy and Cancel. Buying moves the
-  business, its workers and the money the way an auction does. You need an office in that town; a business still being
-  built or up for auction cannot be bought.
+- New: **BuyRivals** (off by default) - click a competitor's business or house, then the gavel above its window: a
+  small box tells you the owner is willing to sell and names the price (`[rivalbuy] Percent` of the building costs, 300 by
+  default), with Buy and Cancel. Buying hands the building and the money over the way an auction does; a house that
+  changes size while the box is open is sold at the price named. You need an office in that town; a building still
+  being built or up for auction cannot be bought.
 - Fix: **AldermanEnvoy** checks the real Alderman office (whom the Hanse elected), not a flag every merchant had.
 
 **2026.12.18**
