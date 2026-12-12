@@ -8,7 +8,7 @@
 Mods & fixes for **Patrician III** (Steam): modern screen sizes, a real window mode, research at the school, a
 fifth ship type, better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
 
-Version **2026.12.18**
+Version **2026.12.19**
 
 - For Patrician III from Steam (app 33570, English, v1.1).
 - Works in memory only: the game's exe, archives and saves are never changed; no game file is overwritten.
