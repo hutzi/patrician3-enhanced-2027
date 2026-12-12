@@ -116,6 +116,8 @@ Towns, family and Hanse
 - **TownWareFix** - a new town gets the right businesses.
 - **TownPicker** - choose a new town's wares and imports. `[towns]`.
 - **NoRivalTowns** - other merchants no longer found towns.
+- **AldermanEnvoy** - as Alderman of the Hanse you deal with the sovereign's envoy at every town gate (the game: only
+  in your home town or as the town's mayor); the siege warning says where you can deal with him.
 - **NoAccusations** - no charges out of nowhere.
 - **SameDayAuctions** - your auctions take place the same day. `[auctions] StartHours`.
 - **AutoBid** (off) - a box in the auction hall bids for you.
@@ -169,6 +171,13 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 `images`, `iso\lcr` and `Videos`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.19**
+- Fix: the rare crash in `ddraw_Dll.dll` (Steam). The top bar is drawn 2276 pixels wide (Width - 284) from a picture of
+  996; the engine read each row past the picture's end and crashed when that memory was not there. The mod now makes
+  the picture as wide as the bar (repeated, it looks the same) and gives `textures.ini` the sizes it makes.
+- New: **AldermanEnvoy** (off by default) - as Alderman of the Hanse you deal with the sovereign's envoy at every town
+  gate (selling wares, delivery contracts; gifts stay the mayor's). His text there and the siege warning letter say so.
 
 **2026.12.18**
 - New: **Overview** - four buttons in the empty row of the side panel open a list over all towns with your office:
