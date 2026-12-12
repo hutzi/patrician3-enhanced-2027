@@ -174,6 +174,11 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 
 ## Changes
 
+**2026.12.20**
+- Change: the research **Town planning** has three levels: 1 import, 2 imports, then a fourth ware with high output
+  when you found a town (instead of the usual three). It no longer unlocks wares with normal output. A game that had
+  reached level 4 counts as level 3.
+
 **2026.12.19**
 - Fix: the rare crash in `ddraw_Dll.dll` (Steam). The top bar is drawn 2276 pixels wide (Width - 284) from a picture of
   996; the engine read each row past the picture's end and crashed when that memory was not there. The mod now makes
