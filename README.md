@@ -19,8 +19,9 @@ Version **2026.12.18**
   <img src="docs/screens/3_new_town.jpg" width="49%" alt="Choosing the wares of a new town">
   <img src="docs/screens/4_widescreen.jpg" width="49%" alt="The town view at 3840 pixels wide">
   <img src="docs/screens/5_seamap.jpg" width="49%" alt="The sea map filling a wide screen">
-  <img src="docs/screens/6_storage.jpg" width="49%" alt="Overview: the storage of all your offices">
-  <img src="docs/screens/7_housing.jpg" width="49%" alt="Overview: the houses of your office towns">
+  <img src="docs/screens/6_housing.jpg" width="49%" alt="Overview: the houses of your office towns and how satisfied they are">
+  <img src="docs/screens/7_businesses.jpg" width="49%" alt="Overview: your businesses, red where a ware is missing">
+  <img src="docs/screens/8_hanse.jpg" width="49%" alt="Overview: the wares of the Hanse, what runs out first">
 </p>
 
 ## Install
