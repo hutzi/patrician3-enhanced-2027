@@ -126,9 +126,10 @@ Letters and numbers
 - **JoinLaunches** (off) - one letter for all ships launched in a day.
 - **WeekSummary** - the weekly cost letter ends with costs, income and balance.
 - **ThousandsSep** - thousands separators in the balance and the weekly cost letter.
-- **Overview** - two buttons below the side panel's buttons: what each of your offices stores (room, how full,
+- **Overview** - three buttons below the side panel's buttons: what each of your offices stores (room, how full,
   biggest wares), the houses of each office town (half-timbered, gabled, merchant's: how many, how full, being
-  built) and your businesses (workers, a ware they lack). Filters and a town search.
+  built, how satisfied each class is) and your businesses (workers, a ware they lack, events such as a siege or
+  plague). Filters and a town search.
 
 Controls and start
 - **Display** - screen size and window mode, see above.
@@ -169,15 +170,19 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 ## Changes
 
 **2026.12.18**
-- New: **Overview** - two buttons in the empty row of the side panel open a list over all towns with your office:
+- New: **Overview** - three buttons in the empty row of the side panel open a list over all towns with your office:
   "Storage" (loads stored, room incl. warehouses being built, how full, the six biggest wares; sorted by what
   is stored, so you see where wares pile up) and "Housing" (half-timbered, gabled and merchant's houses per town,
-  how full they are and how many are being built; red = full, build more) and "Businesses" (your businesses per
-  town and kind, workers of the most, being built; red = a ware the kind needs is missing in the office, e.g. a
-  cattle farm without salt or timber; orange = below 90 % workers). Click a column to sort. A box per page
-  shows only what needs you (more than the room / from 80 % full / below 90 % or short of a ware); typing picks
+  how full they are and how many are being built, and how satisfied each class is in the game's words; red =
+  full, build more) and "Businesses" (your businesses per town and kind, workers of the most, being built; red = a
+  ware the kind needs is missing in the office, e.g. a cattle farm without salt or timber; orange = below 90 %
+  workers; "Situation" names an event of the town in red - siege, plague, famine, pirates, blockade, boycott,
+  port frozen - else the least satisfied class). Click a column to sort. A box per page shows only what needs
+  you (more than the room / from 80 % full or dissatisfied / an event, below 90 % or short of a ware); typing picks
   towns by name (Backspace, Esc clears). The buttons light up under the mouse like the game's own and give way to
   the game's buttons for a ship or building.
+- A right click closes the mod's windows (overview, research, town search) like the game's own: on the window or
+  anywhere over the game; that click does not reach the game.
 
 **2026.12.17**
 - RouteManager also sets a fixed unload order at the receiving stop (with **FillOffice**: the stock to reach,
