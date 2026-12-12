@@ -58,6 +58,8 @@ Takes effect at the next start. The sections below hold the details; each key is
   pick either of them in the options. Largest width **4636** (the town map's limit).
 - 4K monitor with tiny text: set a smaller size (e.g. 1920x1080), it is scaled up.
 - Above 2684 x 1842 the sea map is zoomed to fill the view (`SeaMapZoom`).
+- The graphics engine no longer waits for the monitor's refresh before each frame (`VBlankWait=0`): smoother
+  crowded scenes such as a siege.
 - Full screen: the size must be in `DDrawCompat.ini` under `SupportedResolutions`
   ([options](https://github.com/narzoul/DDrawCompat/wiki/Configuration)).
 - Replaces the old resolution tools; their leftover files are adapted. Do not use an exe changed by such a tool.
@@ -176,6 +178,10 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 `images`, `iso\lcr` and `Videos`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.22**
+- Faster: the graphics engine waited for the monitor's refresh before every frame (up to 8 ms at 120 Hz, about
+  15 % of the game's time in a siege). New switch `[display] VBlankWait`, 0 = no longer wait (on by default).
 
 **2026.12.21**
 - Fix: the AdminCopy buttons and their line showed on every page of the office; now only on "Trading office".
