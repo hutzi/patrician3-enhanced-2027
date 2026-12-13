@@ -193,6 +193,9 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 - Fix (original game): the cargo of several of your ships added up (ship selection of the trade route and ship
   windows) crashed the game when all of them together held less than one barrel of a ware (a rest of 1-199 units).
   Such a rest now counts as one barrel for the average price.
+- Fix (original game): a convoy kept the ship type and cargo space of a ship taken out of it. After removing a hulk,
+  a convoy of crayers still counted as too big for the river, and its trade route to Cologne never sailed. Your
+  convoys are now counted again from the ships really in them before each route decision.
 
 **2026.12.22**
 - Faster: the graphics engine waited for the monitor's refresh before every frame (up to 8 ms at 120 Hz, about
