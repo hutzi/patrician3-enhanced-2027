@@ -60,7 +60,7 @@ Takes effect at the next start. The sections below hold the details; each key is
 - Above 2684 x 1842 the sea map is zoomed to fill the view (`SeaMapZoom`).
 - The graphics engine no longer waits for the monitor's refresh before each frame (`VBlankWait=0`): smoother
   crowded scenes such as a siege.
-- The graphics engine may keep up to 128 MB of unpacked pictures (`TextureCache`, the game allows 16 MB): no
+- The graphics engine may keep up to 256 MB of unpacked pictures (`TextureCache`, the game allows 16 MB): no
   more stutter from unpacking the same pictures again and again (Steam, 2560x1080: 47 instead of 29 frames a second).
 - Full screen: the size must be in `DDrawCompat.ini` under `SupportedResolutions`
   ([options](https://github.com/narzoul/DDrawCompat/wiki/Configuration)).
@@ -185,7 +185,7 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 **2026.12.22**
 - Faster: the graphics engine waited for the monitor's refresh before every frame (up to 8 ms at 120 Hz, about
   15 % of the game's time in a siege). New switch `[display] VBlankWait`, 0 = no longer wait (on by default).
-- New switch `[display] TextureCache` (MB, 128 by default, 0 = the game's own limit): the graphics engine kept only
+- New switch `[display] TextureCache` (MB, 256 by default, 0 = the game's own limit): the graphics engine kept only
   16 MB of unpacked pictures (the Steam engine does not read gl.cfg's TextureCacheSize) and unpacked the same pictures
   again and again - the main cause of stutter in towns and when opening windows such as the shipyard.
 - Fix: a Carrack being built was called "hulk" in the shipyard's side panel ("Currently under construction").
