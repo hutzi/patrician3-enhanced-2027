@@ -183,9 +183,13 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 ## Changes
 
 **2026.12.23**
-- Fix: the researched storage counted for thieves as more than two warehouses: a burglary a competitor hires
-  against an office of yours succeeded about 40 % of the times (an office without a warehouse is mostly safe in the
-  game). Thieves now see the storage without the research.
+- Fix: the researched storage counted for thieves as more than two warehouses. In the game, goods are stolen from
+  an office only from two warehouses on; with the research every office holding goods was at risk, several thefts
+  a week. The same went for burglaries a competitor hires. Thieves now see the
+  storage without the research.
+- Fix: with AutoSaves=1 the research state stayed with "AUTO" when the autosaves moved on (AUTO -> AUTO 2 ...):
+  loading an older autosave started the research empty, and the next save kept it empty. The state now moves with
+  its autosave.
 
 **2026.12.22**
 - Faster: the graphics engine waited for the monitor's refresh before every frame (up to 8 ms at 120 Hz, about
