@@ -190,6 +190,9 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 - Fix: with AutoSaves=1 the research state stayed with "AUTO" when the autosaves moved on (AUTO -> AUTO 2 ...):
   loading an older autosave started the research empty, and the next save kept it empty. The state now moves with
   its autosave.
+- Fix (original game): the cargo of several of your ships added up (ship selection of the trade route and ship
+  windows) crashed the game when all of them together held less than one barrel of a ware (a rest of 1-199 units).
+  Such a rest now counts as one barrel for the average price.
 
 **2026.12.22**
 - Faster: the graphics engine waited for the monitor's refresh before every frame (up to 8 ms at 120 Hz, about
