@@ -196,6 +196,10 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 - Fix (original game): a convoy kept the ship type and cargo space of a ship taken out of it. After removing a hulk,
   a convoy of crayers still counted as too big for the river, and its trade route to Cologne never sailed. Your
   convoys are now counted again from the ships really in them before each route decision.
+- Supply routes: a town's own surplus of a ware no longer counts against what your workshops there use of it. The
+  surplus goes to the market, not into your office, so the route brought too little and the workshops had to buy
+  from the town (Stettin: the town makes 0.9 loads of timber a day more than it uses, your workshops use 2.1 - the
+  route counted 1.1). Your workshops' use now gets the full trip and ReserveDays.
 
 **2026.12.22**
 - Faster: the graphics engine waited for the monitor's refresh before every frame (up to 8 ms at 120 Hz, about
