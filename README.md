@@ -182,6 +182,11 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 
 ## Changes
 
+**2026.12.23**
+- Fix: the researched storage counted for thieves as more than two warehouses: a burglary a competitor hires
+  against an office of yours succeeded about 40 % of the times (an office without a warehouse is mostly safe in the
+  game). Thieves now see the storage without the research.
+
 **2026.12.22**
 - Faster: the graphics engine waited for the monitor's refresh before every frame (up to 8 ms at 120 Hz, about
   15 % of the game's time in a siege). New switch `[display] VBlankWait`, 0 = no longer wait (on by default).
