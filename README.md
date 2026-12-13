@@ -96,7 +96,8 @@ Ships and sea
 - **WeaponDamage** - weapons do 150 % damage. `[battle] DamagePercent`.
 
 Trade routes
-- **RepairEveryStop** - route ships below 90 % are repaired at every stop with a shipyard.
+- **RepairEveryStop** - route ships below 90 % are repaired at every stop with a shipyard; a route with stops
+  marked "repair" is repaired only there.
 - **RepairDetour** - damaged ships call at a stop just for repair.
 - **IceKeepRoutes** - ice no longer cancels trade routes.
 - **FillShip / FillOffice** (off) - "load N" = until N on board; "unload N" = until the office holds N (the game:
@@ -182,6 +183,9 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 **2026.12.22**
 - Faster: the graphics engine waited for the monitor's refresh before every frame (up to 8 ms at 120 Hz, about
   15 % of the game's time in a siege). New switch `[display] VBlankWait`, 0 = no longer wait (on by default).
+- Change: with RepairEveryStop a route that has stops marked "repair" is repaired only at those stops (before,
+  every stop with a shipyard repaired, and a slow yard could keep a ship for weeks). Routes without a mark repair
+  everywhere as before.
 
 **2026.12.21**
 - Fix: the AdminCopy buttons and their line showed on every page of the office; now only on "Trading office".
