@@ -206,10 +206,13 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
   (at sea / in port, or what is wrong: too full - add ships, round trip not measured yet, no fixed amount, no office
   at a goal, a ship named for the route manager that sails no route of two towns). Filter: only from 80 % or with
   a problem. No need to click through the convoys any more.
-- New: click a route there to see its wares (goal town, need a day, in the office, order now, plan) and give each
-  an extra with -10 / -1 / +1 / +10: the plan keeps that many loads or barrels more in the goal office (timber +50:
-  the route brings what the town needs plus 50 in stock, then only what is missing). The plan is made again at
-  once. Kept by the route's name in p3mod\routeplus.txt.
+- New: click a route there to see all 20 wares (goal town, need a day, in the office, order now, plan) and give
+  each an extra with -10 / -1 / +1 / +10: the plan keeps that many loads or barrels more in the goal office (timber
+  +50: the route brings what the town needs plus 50 in stock, then only what is missing). A ware the route does not
+  carry yet gets its orders with the first extra (load from the office in one town, unload into it in the other;
+  the arrow button picks which town is the goal) and loses them again at 0. Wares with an order of your own (buy,
+  sell, "max") are left alone; with Apply=0 no order is changed. The plan is made again at once. Kept by the
+  route's name in p3mod\routeplus.txt.
 - Fix: report.txt gave each convoy twice its cargo space, so "MORE THAN THE CONVOY CAN CARRY" came only at twice
   the load.
 
