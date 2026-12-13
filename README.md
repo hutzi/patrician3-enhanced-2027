@@ -139,10 +139,11 @@ Letters and numbers
 - **JoinLaunches** (off) - one letter for all ships launched in a day.
 - **WeekSummary** - the weekly cost letter ends with costs, income and balance.
 - **ThousandsSep** - thousands separators in the balance and the weekly cost letter.
-- **Overview** - four buttons below the side panel's buttons: what each of your offices stores (room, how full,
+- **Overview** - five buttons below the side panel's buttons: what each of your offices stores (room, how full,
   biggest wares), the houses of each office town (half-timbered, gabled, merchant's: how many, how full, being
   built, how satisfied each class is) and your businesses (workers, a ware they lack, events such as a siege or
-  plague), and the wares of the whole Hanse (made, used, balance, how long the markets last). Filters and a search.
+  plague), the wares of the whole Hanse (made, used, balance, how long the markets last), and your managed routes
+  (how full the day's plan makes each convoy, its cargo now, round trip, what is wrong). Filters and a search.
 
 Controls and start
 - **Display** - screen size and window mode, see above.
@@ -200,6 +201,13 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
   surplus goes to the market, not into your office, so the route brought too little and the workshops had to buy
   from the town (Stettin: the town makes 0.9 loads of timber a day more than it uses, your workshops use 2.1 - the
   route counted 1.1). Your workshops' use now gets the full trip and ReserveDays.
+- New: a fifth Overview button (a cog) lists your managed routes: towns, ships, cargo space, the fixed loads of the
+  day's plan in barrels and as a share of the convoy's room, its cargo on board now, the round trip and its state
+  (at sea / in port, or what is wrong: too full - add ships, round trip not measured yet, no fixed amount, no office
+  at a goal, a ship named for the route manager that sails no route of two towns). Filter: only from 80 % or with
+  a problem. No need to click through the convoys any more.
+- Fix: report.txt gave each convoy twice its cargo space, so "MORE THAN THE CONVOY CAN CARRY" came only at twice
+  the load.
 
 **2026.12.22**
 - Faster: the graphics engine waited for the monitor's refresh before every frame (up to 8 ms at 120 Hz, about
