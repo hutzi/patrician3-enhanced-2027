@@ -183,6 +183,7 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 **2026.12.22**
 - Faster: the graphics engine waited for the monitor's refresh before every frame (up to 8 ms at 120 Hz, about
   15 % of the game's time in a siege). New switch `[display] VBlankWait`, 0 = no longer wait (on by default).
+- Fix: a Carrack being built was called "hulk" in the shipyard's side panel ("Currently under construction").
 - Change: with RepairEveryStop a route that has stops marked "repair" is repaired only at those stops (before,
   every stop with a shipyard repaired, and a slow yard could keep a ship for weeks). Routes without a mark repair
   everywhere as before.
