@@ -226,6 +226,9 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
   the arrow button picks which town is the goal) and loses them again at 0. Wares with an order of your own (buy,
   sell, "max") are left alone; with Apply=0 no order is changed. The plan is made again at once. Kept by the
   route's name in p3mod\routeplus.txt.
+- Log: an exe the mod does not know is now always reported, whatever its name (before only under the game's own
+  name), with what to do about it. At the start the log also says which game the mod found and whether p3mod.ini
+  and DDrawCompat.ini come from the matching download.
 - Fix: report.txt gave each convoy twice its cargo space, so "MORE THAN THE CONVOY CAN CARRY" came only at twice
   the load.
 
