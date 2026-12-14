@@ -39,6 +39,9 @@ After the first start `p3mod\p3mod.log` lists every active part; "NOT" means tha
 behaves as the original there. In the game, five small picture buttons below the side panel's buttons show it runs.
 
 No log at all (or `%LOCALAPPDATA%\p3mod\p3mod.log`, see below):
+- `Patrician3.exe` must not run in a compatibility mode: right click it > Properties > Compatibility, untick
+  everything there (also under "Change settings for all users"). With a compatibility mode Windows gives the game
+  its own `version.dll` instead of the mod's.
 - `version.dll` and `ddraw.dll` must be in the same folder as `Patrician3.exe`, not in a sub-folder such as
   `Patrician III\Patrician III\`.
 - The mod needs the original `Patrician3.exe` of Steam. An exe changed or added by another mod (for example for
@@ -81,8 +84,8 @@ Takes effect at the next start. The sections below hold the details; each key is
 
 ### Window mode
 
-- `[display] Window=1` - a real window (Alt+Tab without black screen).
-- `WindowFrame` - `1` with title bar, `0` borderless on the whole monitor.
+- `[display] Window=1` (default) - a real window (Alt+Tab without black screen); `0` = the game's own full screen.
+- `WindowFrame` - `0` (default) borderless on the whole monitor, looks like full screen; `1` with title bar.
 - `WindowScale` - `0` whole factor (sharpest), `fit` largest factor that fits, or a number such as `1.5`.
 - `WindowMouseLock` - keeps the mouse in the active window. `WindowX` / `WindowY` - position, `-1` = centred.
 
@@ -195,6 +198,11 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 `images`, `iso\lcr` and `Videos`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.24**
+- Window mode is the default now: `Window=1`, `WindowFrame=0` - a window without a frame that covers the whole
+  monitor and looks like full screen. The mod's own windows did not work in the game's full screen (they
+  flickered and took no clicks). Updating: your p3mod.ini is replaced by the new one, so this applies to you too.
 
 **2026.12.23**
 - Fix: the researched storage counted for thieves as more than two warehouses. In the game, goods are stolen from
