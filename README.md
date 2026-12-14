@@ -29,13 +29,26 @@ Version **2026.12.22**
 1. Download the zip of the [latest release](https://github.com/hutzi/patrician3-enhanced-2027/releases/latest)
    and unpack it.
 2. In Steam: right click **Patrician III** > **Manage** > **Browse local files**.
-3. Copy everything inside the folder `Patrician III` of the zip into the game folder (with sub-folders).
+3. Copy everything **inside** the folder `Patrician III` of the zip into the game folder (with sub-folders) - not
+   the folder itself: `version.dll` and `ddraw.dll` must end up in the same folder as `Patrician3.exe`.
 4. Start the game from Steam.
 
 "Please run P2Setup.exe" at the start: add `/norescheck` to the launch options in Steam.
 
 After the first start `p3mod\p3mod.log` lists every active part; "NOT" means that part was left out and the game
-behaves as the original there. No log at all: `version.dll` and `ddraw.dll` must be next to `Patrician3.exe`.
+behaves as the original there. In the game, five small picture buttons below the side panel's buttons show it runs.
+
+No log at all (or `%LOCALAPPDATA%\p3mod\p3mod.log`, see below):
+- `version.dll` and `ddraw.dll` must be in the same folder as `Patrician3.exe`, not in a sub-folder such as
+  `Patrician III\Patrician III\`.
+- The mod needs the original `Patrician3.exe` of Steam. An exe changed or added by another mod (for example for
+  the resolution) does not work - the picture may change (that is DDrawCompat), but the mod stays out. Delete the
+  exe and let Steam repair the game: Properties > Installed Files > Verify integrity of game files. The log then
+  says "is not a game exe the mod knows" for any other exe.
+- A virus scanner may have taken `version.dll` away.
+
+The download for the German Patrizier II Gold has the same mod; its settings files only have German comments. The
+log says which game it found and which download the settings come from.
 
 | File | What it is |
 |---|---|
