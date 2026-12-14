@@ -201,8 +201,10 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 
 **2026.12.24**
 - Window mode is the default now: `Window=1`, `WindowFrame=0` - a window without a frame that covers the whole
-  monitor and looks like full screen. The mod's own windows did not work in the game's full screen (they
-  flickered and took no clicks). Updating: your p3mod.ini is replaced by the new one, so this applies to you too.
+  monitor and looks like full screen, with Alt+Tab without a black screen. Updating: your p3mod.ini is replaced by
+  the new one, so this applies to you too.
+- Fix: in the game's full screen (`Window=0`) the mod's own windows (Overview, research, town founding) only
+  flashed up when clicked: the game's next picture covered them. They are now drawn into every picture.
 
 **2026.12.23**
 - Fix: the researched storage counted for thieves as more than two warehouses. In the game, goods are stolen from
