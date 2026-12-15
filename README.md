@@ -204,7 +204,7 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
   "Plan <" back - since the convoy's room is free again after unloading (before, both ways were added up and
   your own orders were left out: 43 % planned while the ships came back 92 % full). Each way counts the route
   manager's amounts and your own loads: a fixed amount as it is, "max" from the office as what your workshops
-  there make more than they use in one round trip (timber, bricks ...). `+` = a "max" order at the market,
+  there make more than they use in one round trip (timber, bricks ...; shared by the routes that take it). `+` = a "max" order at the market,
   which cannot be told. The same in report.txt, one line per way.
 - New state "almost full aboard": the convoy carries 90 % or more right now.
 
