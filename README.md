@@ -204,6 +204,9 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
   with pitch +100 and a reserve of 100 the route kept 200 more than the town needs and brought far too much (what
   did not fit in stayed on board). Both are the same cushion now: the larger one counts, so the goal office holds
   what the town needs plus your reserve (pitch 100: town's need + 100).
+- Route plan: first what the towns need, then your cushions (extra or administrator's reserve) in the room that is
+  left in the convoy - the smallest first, the biggest (bricks +200, timber) take the rest. A big extra so comes
+  over several trips and no longer crowds the other wares out. report.txt says how much of a cushion a trip brings.
 - Fix: with less in the office than the administrator's reserve, the gap up to the reserve was not brought (28 pitch,
   reserve 100: only the town's 9 were loaded, now 81).
 - Fix: an extra was overlooked about half the time - which of a route's two towns came first changed while the ship
