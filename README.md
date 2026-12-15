@@ -200,11 +200,13 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 ## Changes
 
 **2026.12.25**
-- Overview, Routes: "Planned" counts each way on its own - the convoy's room is free again after unloading, so
-  both ways added up looked too full. It now also counts your own fixed loads on the route (they share the room
-  with the plan); a `+` means there are also "max" orders, which fill whatever room is left. The fuller way is
-  shown. The same in report.txt (one line per way).
-- New state "nearly full on board": the convoy carries 90 % or more right now (e.g. timber and bricks with "max").
+- Overview, Routes: the plan is shown for each way on its own - "Plan >" from the first town to the second,
+  "Plan <" back - since the convoy's room is free again after unloading (before, both ways were added up and
+  your own orders were left out: 43 % planned while the ships came back 92 % full). Each way counts the route
+  manager's amounts and your own loads: a fixed amount as it is, "max" from the office as what your workshops
+  there make more than they use in one round trip (timber, bricks ...). `+` = a "max" order at the market,
+  which cannot be told. The same in report.txt, one line per way.
+- New state "almost full aboard": the convoy carries 90 % or more right now.
 
 **2026.12.24**
 - Window mode is the default now: `Window=1`, `WindowFrame=0` - a window without a frame that covers the whole
