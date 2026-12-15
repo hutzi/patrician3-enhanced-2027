@@ -199,6 +199,11 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 
 ## Changes
 
+**2026.12.26**
+- Fix: an extra on the Overview's route page and the administrator's reserve in the goal office were added up -
+  with pitch +100 and a reserve of 100 the route kept 200 more than the town needs and brought far too much (what
+  did not fit in stayed on board). Both are the same cushion now: the larger one counts.
+
 **2026.12.25**
 - Overview, Routes: each route starts with your hub - of its two towns the one with more of your routes
   ("Luebeck -> Oslo") - and the list is grouped by hub, the busiest first. The plan is shown for each way on its
