@@ -208,6 +208,9 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
   reserve 100: only the town's 9 were loaded, now 81).
 - Fix: an extra was overlooked about half the time - which of a route's two towns came first changed while the ship
   sailed. The order is fixed now, and a ware with orders takes its extra whatever side it was set on.
+- Fix: TripTime timed the first round trip after loading a game from the moment of loading, though the ship was
+  already on its way - it came out far too short (Oslo: 4.5 instead of 9.5 days), and so did the route plan right
+  after loading (Overview: about half the load). The first round trip now starts at the ship's next call.
 
 **2026.12.25**
 - Overview, Routes: each route starts with your hub - of its two towns the one with more of your routes
