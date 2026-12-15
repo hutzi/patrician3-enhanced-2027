@@ -179,7 +179,7 @@ Bugs of the original game
 
 ## Research
 
-Click a school you donated: 24 researches in four groups, one at a time, more schools = faster. Esc or X closes
+Click a school you donated: 25 researches in four groups, one at a time, more schools = faster. Esc or X closes
 the window. With `[mods] Research=1` carracks, towns beyond 26, faster weaponsmiths and imports must be
 researched first.
 
@@ -187,7 +187,7 @@ researched first.
 |---|---|
 | Seafaring | Gun founding, Gun drill, Sailing, Manoeuvres, Reinforced hull, Ballistics, Boarding, Lookout |
 | Shipbuilding | Shipwrighting, Carpenters, Stowage, Seamanship, Carrack building |
-| Economy | Agriculture, Raw materials, Crafts, Bookkeeping, Architecture, Warehousing, Merchant training |
+| Economy | Agriculture, Raw materials, Crafts, Bookkeeping, Architecture, Warehousing, Merchant training, Masons' lodge |
 | Hanse | Weaponsmiths, Town planning, Hanse Day, Migration |
 
 The state of a save is in `p3mod\research\` - take it along when you move saves.
@@ -200,6 +200,8 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 ## Changes
 
 **2026.12.26**
+- New research "Masons' lodge" (Economy): +20 % building crews in every town per level, double at level 5 - more
+  buildings go up at the same time. The extra builders are hired from the town's beggars, like workers.
 - Fix: an extra on the Overview's route page and the administrator's reserve in the goal office were added up -
   with pitch +100 and a reserve of 100 the route kept 200 more than the town needs and brought far too much (what
   did not fit in stayed on board). Both are the same cushion now: the larger one counts, so the goal office holds
