@@ -200,8 +200,9 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 ## Changes
 
 **2026.12.25**
-- Overview, Routes: the plan is shown for each way on its own - "Plan >" from the first town to the second,
-  "Plan <" back - since the convoy's room is free again after unloading (before, both ways were added up and
+- Overview, Routes: each route starts with your hub - of its two towns the one with more of your routes
+  ("Luebeck -> Oslo") - and the list is grouped by hub, the busiest first. The plan is shown for each way on its
+  own - "Plan out" away from the hub, "Plan back" to it - since the convoy's room is free again after unloading (before, both ways were added up and
   your own orders were left out: 43 % planned while the ships came back 92 % full). Each way counts the route
   manager's amounts and your own loads: a fixed amount as it is, "max" from the office as what your workshops
   there make more than they use in one round trip (timber, bricks ...; shared by the routes that take it). `+` = a "max" order at the market,
