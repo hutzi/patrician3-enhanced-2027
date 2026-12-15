@@ -200,6 +200,12 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 ## Changes
 
 **2026.12.26**
+- Fix: Overview, route list - "Plan out" / "Plan back" added up the full orders, also of wares your loading office
+  does not have. Bricks and timber count in lasts (200 bricks = 2,000 barrels) and each cushion was counted with
+  the whole room left, so nearly every route showed 200-360 % and "add ships". A ware now counts only as far as the
+  loading office can give it, the cushion only as far as it still lacks in the goal office.
+- Research: Bookkeeping -2 % wages per level (-10 % at level 5, was -15 %), Merchant training 1 % per level (5 % at
+  level 5, was 10 %).
 - New research "Masons' lodge" (Economy): +20 % building crews in every town per level, double at level 5 - more
   buildings go up at the same time. The extra builders are hired from the town's beggars, like workers.
 - Fix: an extra on the Overview's route page and the administrator's reserve in the goal office were added up -
