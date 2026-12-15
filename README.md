@@ -209,6 +209,9 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
   over several trips and no longer crowds the other wares out. A ware takes room only as far as your office where
   it is loaded holds it, so what is missing there (early in a game: much) leaves its room to the cushions.
   report.txt says how much of a cushion a trip brings.
+- Overview, route page: a button "all" next to each ware's extra passes it to every managed route, the same way
+  (away from the hub or to it) - pitch +100 and bricks +200 once for all towns. A ware that goes the other way on a
+  route, or has orders of your own there, is left alone.
 - Fix: with less in the office than the administrator's reserve, the gap up to the reserve was not brought (28 pitch,
   reserve 100: only the town's 9 were loaded, now 81).
 - Fix: an extra was overlooked about half the time - which of a route's two towns came first changed while the ship
