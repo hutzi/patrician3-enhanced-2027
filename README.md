@@ -199,6 +199,13 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 
 ## Changes
 
+**2026.12.25**
+- Overview, Routes: "Planned" counts each way on its own - the convoy's room is free again after unloading, so
+  both ways added up looked too full. It now also counts your own fixed loads on the route (they share the room
+  with the plan); a `+` means there are also "max" orders, which fill whatever room is left. The fuller way is
+  shown. The same in report.txt (one line per way).
+- New state "nearly full on board": the convoy carries 90 % or more right now (e.g. timber and bricks with "max").
+
 **2026.12.24**
 - Window mode is the default now: `Window=1`, `WindowFrame=0` - a window without a frame that covers the whole
   monitor and looks like full screen, with Alt+Tab without a black screen. Updating: your p3mod.ini is replaced by
