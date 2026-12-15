@@ -202,7 +202,12 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 **2026.12.26**
 - Fix: an extra on the Overview's route page and the administrator's reserve in the goal office were added up -
   with pitch +100 and a reserve of 100 the route kept 200 more than the town needs and brought far too much (what
-  did not fit in stayed on board). Both are the same cushion now: the larger one counts.
+  did not fit in stayed on board). Both are the same cushion now: the larger one counts, so the goal office holds
+  what the town needs plus your reserve (pitch 100: town's need + 100).
+- Fix: with less in the office than the administrator's reserve, the gap up to the reserve was not brought (28 pitch,
+  reserve 100: only the town's 9 were loaded, now 81).
+- Fix: an extra was overlooked about half the time - which of a route's two towns came first changed while the ship
+  sailed. The order is fixed now, and a ware with orders takes its extra whatever side it was set on.
 
 **2026.12.25**
 - Overview, Routes: each route starts with your hub - of its two towns the one with more of your routes
