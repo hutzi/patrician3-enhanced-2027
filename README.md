@@ -200,6 +200,8 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 ## Changes
 
 **2026.12.26**
+- Fix: research window - longer descriptions were cut off after three lines. The parchment is taller now; every
+  text fits in both languages.
 - Fix: Overview, route list - "Plan out" / "Plan back" added up the full orders, also of wares your loading office
   does not have. Bricks and timber count in lasts (200 bricks = 2,000 barrels) and each cushion was counted with
   the whole room left, so nearly every route showed 200-360 % and "add ships". A ware now counts only as far as the
