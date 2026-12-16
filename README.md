@@ -199,6 +199,11 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 
 ## Changes
 
+**2026.12.27**
+- Fix: on the sea map only a small part of a carrack could be clicked. The game tests the pixel under the pointer
+  with the frame size of its own ship pictures built in (52 x 56); the carrack's are 64 x 64, so it looked at the
+  wrong pixels. Now the whole ship can be clicked, like every other.
+
 **2026.12.26**
 - Fix: research window - longer descriptions were cut off after three lines. The parchment is taller now; every
   text fits in both languages.
