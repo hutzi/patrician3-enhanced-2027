@@ -24,7 +24,7 @@ Version **2026.12.28**
   <img src="docs/screens/8_hanse.jpg" width="49%" alt="Overview: the wares of the Hanse, what runs out first">
   <img src="docs/screens/9_canal.jpg" width="49%" alt="The Stecknitz canal on the sea map: two locks and the lock keepers' houses">
   <img src="docs/screens/10_trading.jpg" width="49%" alt="The trading window: large stocks as 677k instead of cut-off numbers">
-  <img src="docs/screens/11_building_sites.jpg" width="49%" alt="BuildingSites: the town's houses and what is being built, in the side panel (German version shown)">
+  <img src="docs/screens/11_building_sites.jpg" width="49%" alt="BuildingSites: the town's houses and what is being built, in the side panel">
 </p>
 
 ## Install
