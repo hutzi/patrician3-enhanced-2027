@@ -6,9 +6,9 @@
 > [patrizier2-gold-enhanced-2027](https://github.com/hutzi/patrizier2-gold-enhanced-2027)
 
 Mods & fixes for **Patrician III** (Steam): modern screen sizes, a real window mode, research at the school, a
-fifth ship type, better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
+fifth ship type, the Stecknitz canal, better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
 
-Version **2026.12.27**
+Version **2026.12.28**
 
 - For Patrician III from Steam (app 33570, English, v1.1).
 - Works in memory only: the game's exe, archives and saves are never changed; no game file is overwritten.
@@ -22,6 +22,8 @@ Version **2026.12.27**
   <img src="docs/screens/6_housing.jpg" width="49%" alt="Overview: the houses of your office towns and how satisfied they are">
   <img src="docs/screens/7_businesses.jpg" width="49%" alt="Overview: your businesses, red where a ware is missing">
   <img src="docs/screens/8_hanse.jpg" width="49%" alt="Overview: the wares of the Hanse, what runs out first">
+  <img src="docs/screens/9_canal.jpg" width="49%" alt="The Stecknitz canal on the sea map: two locks and the lock keepers' houses">
+  <img src="docs/screens/10_trading.jpg" width="49%" alt="The trading window: large stocks as 677k instead of cut-off numbers">
 </p>
 
 ## Install
@@ -139,6 +141,11 @@ Towns, family and Hanse
 - **NoRivalTowns** - other merchants no longer found towns.
 - **AldermanEnvoy** - as Alderman of the Hanse you deal with the sovereign's envoy at every town gate (the game: only
   in your home town or as the town's mayor); the siege warning says where you can deal with him.
+- **TownUpgrade** (off) - the Alderman's mission "bring a town back to prosperity" picks a Hanseatic trading station,
+  else a trading office. Once you succeed, the Hanse raises it one step (station to office, office to Hanseatic town)
+  and puts up what it lacks of shipyard, guild hall and bath house.
+- **Canal** (off) - the Stecknitz canal between Luebeck and the Elbe as a great work of the Hanse, see
+  [Stecknitz canal](#stecknitz-canal). `[canal]`.
 - **BuyRivals** (off) - a competitor's business or house gets the gavel above its window: the competitor names a
   price and you buy or cancel. Price: `[rivalbuy] Percent` of its building costs (300). You need an office in that town.
 - **AdminCopy** (off) - two small round buttons at the end of each ware row of the office administrator: the barrel
@@ -160,6 +167,9 @@ Letters and numbers
   built, how satisfied each class is) and your businesses (workers, a ware they lack, events such as a siege or
   plague), the wares of the whole Hanse (made, used, balance, how long the markets last), and your managed routes
   (how full the day's plan makes each convoy, its cargo now, round trip, what is wrong). Filters and a search.
+- **BuildingSites** (off) - in the town view a parchment fills the empty carved wood below the side panel's
+  information box: the town's half-timbered, gabled and merchant's houses (how many, how full - orange from 90 %, red
+  from 97 % - and "+N" being built) and every kind of building under construction, your own ones marked.
 
 Controls and start
 - **Display** - screen size and window mode, see above.
@@ -177,9 +187,18 @@ Bugs of the original game
 - **FixMoneyOverflow** - no negative values above 2,147,483,647 gold; cash up to `[money] MaxCash`.
 - **FixFishCost** - a whaling fisherman's costs are shared between fish and whale oil by their worth (game: 60 / 40).
 
+Always on (no switch):
+- Numbers that did not fit: the ship panel shows cargo from 10,000 as "11k" and a convoy's name without "Convoy" in
+  front; the trading window shows stocks from 100,000 as "677k"; the business window shows workers from 1,000 as
+  "4110 (max.)" or "4110/4890" and amounts from 10,000 as "37.6k"; the dwelling window's numbers no longer run into
+  their labels.
+- The expedition chart no longer keeps the old marker and the pointer's trail after a click.
+- An event picture switched off with the Messages box no longer leaves the screen blurred; in window mode the whole
+  screen is drawn anew after a video.
+
 ## Research
 
-Click a school you donated: 25 researches in four groups, one at a time, more schools = faster. Esc or X closes
+Click a school you donated: 25 researches in four groups (26 with the canal), one at a time, more schools = faster. Esc or X closes
 the window. With `[mods] Research=1` carracks, towns beyond 26, faster weaponsmiths and imports must be
 researched first.
 
@@ -188,9 +207,34 @@ researched first.
 | Seafaring | Gun founding, Gun drill, Sailing, Manoeuvres, Reinforced hull, Ballistics, Boarding, Lookout |
 | Shipbuilding | Shipwrighting, Carpenters, Stowage, Seamanship, Carrack building |
 | Economy | Agriculture, Raw materials, Crafts, Bookkeeping, Architecture, Warehousing, Merchant training, Masons' lodge |
-| Hanse | Weaponsmiths, Town planning, Hanse Day, Migration |
+| Hanse | Weaponsmiths, Town planning, Hanse Day, Migration, Hydraulic engineering (with `Canal=1`) |
 
 The state of a save is in `p3mod\research\` - take it along when you move saves.
+
+## Stecknitz canal
+
+`[mods] Canal=1` (shipped off). The canal that Luebeck and Hamburg dug from 1390 to 1398, as a great work of the
+Hanse: ships go from the Baltic to the North Sea without the long way round Jutland.
+
+<p align="center">
+  <img src="docs/screens/canal_research.jpg" width="49%" alt="The research Hydraulic engineering in the Hanse tab">
+  <img src="docs/screens/canal_locks.jpg" width="49%" alt="The lock keeper's window: your ships through the canal or round Jutland">
+  <img src="docs/screens/canal_work.jpg" width="98%" alt="The Hanse's contract and the building site: working days and materials">
+</p>
+
+1. **Research** - "Hydraulic engineering" in the Hanse tab, 5 levels. With `Canal=0` it is not shown.
+2. **Contract** - with level 1 the Hanse offers you the building (a letter). The course is staked out on the sea map;
+   a click on a building site opens the contract.
+3. **Building** - 180 working days. Each working day the site takes 15 loads of bricks, 10 loads of timber, 5 barrels
+   of iron goods and 5 barrels of pitch from your trading office in Luebeck (2,700 / 1,800 / 900 / 900 in all). If a
+   ware is missing, the work rests that day and a letter tells you. The Hanse pays the wages. The canal grows on the
+   sea map from the Elbe towards Luebeck; its window shows the days, what was delivered of each ware and what the
+   office holds.
+4. **Open** - every ship, those of other merchants too, takes the canal when it is the shorter way: Luebeck - Hamburg
+   becomes about 13 times shorter. In the canal ships sail at 25 % of their speed (`[canal] SpeedPercent`); each
+   further research level adds a quarter of that, up to 50 % at level 5.
+5. **Lock keepers** - a click on one of the two lock keepers' houses chooses for your ships: "Through the canal" or
+   "Round Jutland". It counts for every new course; ships at sea keep their way.
 
 ## Remove
 
@@ -198,6 +242,20 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the
 `images`, `iso\lcr` and `Videos`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.28**
+- New: the Stecknitz canal (`Canal`, off) - research Hydraulic engineering, the Hanse's contract, 180 working days
+  with materials from your office in Luebeck, then a short way from the Baltic to the North Sea. See
+  [Stecknitz canal](#stecknitz-canal).
+- New: TownUpgrade (off) - the Alderman's mission raises a Hanseatic trading station or office one step, with the
+  missing shipyard, guild hall and bath house.
+- New: BuildingSites (off) - a parchment in the side panel's empty wood shows the town's houses (count, how full,
+  being built) and what is under construction.
+- Fix (original game): numbers cut off in the ship panel, trading window, business window and dwelling window, and
+  "Convoy" in front of every convoy name - large numbers now read "11k", "677k", "37.6k".
+- Fix (original game): the expedition chart kept old markers and the pointer's trail.
+- Fix: an event picture switched off with the Messages box left the screen blurred; in window mode the screen is
+  drawn anew after a video.
 
 **2026.12.27**
 - Fix: on the sea map only a small part of a carrack could be clicked. The game tests the pixel under the pointer
