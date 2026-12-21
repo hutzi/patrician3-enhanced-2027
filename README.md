@@ -9,7 +9,7 @@ Mods & fixes for **Patrician III** (Steam): modern screen sizes, a real window m
 fifth ship type, the Stecknitz canal, town works with a great shipyard and a university, growing pirate fleets,
 better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
 
-Version **2026.12.33**
+Version **2026.12.34**
 
 - For Patrician III from Steam (app 33570, English, v1.1).
 - Works in memory only: the game's exe, archives and saves are never changed; no game file is overwritten.
@@ -185,6 +185,12 @@ Towns, family and Hanse
   panel of a business there reads "Production crisis (43%)" instead of "Production is running (43%)". After the mod
   [Real Events](https://github.com/Xapurri/P3---RealEvents) by Xapurri. Needs `Research=1` and `NoOverflow=1`.
   `[events]`.
+- **Language** - the game in another language: Danish, Estonian, Finnish, German, Latvian, Lithuanian, Norwegian,
+  Russian or Swedish. The main menu shows a flag at the top left; the arrows page through the languages and the check
+  button under the flag applies the shown one and starts the game anew. Texts, missions, tutorial, fonts and tool
+  tips change; with German the mod's own windows and letters are German too, with the other languages they stay
+  English. The language packs (`p3mod\lang\*.cpr`) and the method come from
+  [patrician-mods](https://github.com/bmx666/patrician-mods) by Maksim Paimushkin. `[language]`.
 - **RivalProgress** - the other merchants learn too: a level of the sea and battle researches every two years, more
   ships (your fleet no longer stands in their way), more of them armed and crewed, carracks later on, and a little
   gold for one who stays short of cash. `[rivals]`.
@@ -324,6 +330,14 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder, the "k
 `images\module_stadtkarte` (also in its `FogMaps`) and `iso\let`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.34**
+- New: the game in another language (Language) - Danish, Estonian, Finnish, German, Latvian, Lithuanian,
+  Norwegian, Russian or Swedish, chosen with a flag on the main menu. With German the mod's own windows and letters
+  are German too. The language packs ship in the download (`p3mod\lang`); packs and method from
+  [patrician-mods](https://github.com/bmx666/patrician-mods) by Maksim Paimushkin (MIT).
+- A start with a language that ends before the main menu makes the next start English again, so a language can
+  never lock you out of the game.
 
 **2026.12.33**
 - New: while the yearly fair runs in a town (YearlyFair), the market hall's "Weekly consumption" counts the guests
@@ -574,8 +588,11 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder, the "k
 - The causes of the fixed original bugs were found by the [P3Modding](https://github.com/P3Modding) community.
 - The town events (production crisis and boom, the informer's rumour) are the idea of the mod
   [Real Events](https://github.com/Xapurri/P3---RealEvents) by Xapurri (Apache-2.0), built anew here for both games.
-- Patrician III / Patrizier II is a game by Ascaron Entertainment. This is an unofficial fan mod; it contains
-  no files of the original game.
+- The language packs in `p3mod\lang` and the way the game's language is changed are the work of
+  [patrician-mods](https://github.com/bmx666/patrician-mods) by Maksim Paimushkin (MIT); the packs are shipped
+  unchanged, the code is written anew inside this mod.
+- Patrician III / Patrizier II is a game by Ascaron Entertainment. This is an unofficial fan mod. Apart from the
+  language packs, which hold the game's texts in translation, it contains no files of the original game.
 
 ## License
 
