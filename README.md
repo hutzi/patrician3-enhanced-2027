@@ -9,7 +9,7 @@ Mods & fixes for **Patrician III** (Steam): modern screen sizes, a real window m
 fifth ship type, the Stecknitz canal, town works with a great shipyard and a university, growing pirate fleets,
 better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
 
-Version **2026.12.32**
+Version **2026.12.33**
 
 - For Patrician III from Steam (app 33570, English, v1.1).
 - Works in memory only: the game's exe, archives and saves are never changed; no game file is overwritten.
@@ -161,7 +161,8 @@ Towns, family and Hanse
   and puts up what it lacks of shipyard, guild hall and bath house.
 - **Canal** - the Stecknitz canal between Luebeck and the Elbe as a great work of the Hanse, see
   [Stecknitz canal](#stecknitz-canal). While it is open, Luebeck's name, banner and ware picture on the sea map
-  stand to the lower right of the town, clear of the ships in the canal (`MoveLabels`). `[canal]`.
+  stand to the lower right of the town, clear of the ships in the canal (`MoveLabels`). Pirates are not let
+  through: their ships sail round (`NoPirates`). `[canal]`.
 - **BuyRivals** - a competitor's business or house gets the gavel above its window: the competitor names a
   price and you buy or cancel. Price: `[rivalbuy] Percent` of its building costs (300). You need an office in that town.
 - **AdminCopy** - two small round buttons at the end of each ware row of the office administrator: the barrel
@@ -174,7 +175,9 @@ Towns, family and Hanse
 - **TownWorks** - great works you pay for in a town with your office: winter harbour, waterworks, great shipyard
   and the university, see [Town works](#town-works). `[works]`.
 - **YearlyFair** - once a year one town of the Hanse holds the great fair, another one every year: for 14 days it
-  uses twice as much of every ware. A letter comes 30 days before. `[fair]`.
+  uses twice as much of every ware (its citizens with their guests; the businesses use what they always do). A
+  letter comes 30 days before. While the fair runs, the market hall's "Weekly consumption" counts the guests in the
+  citizens' column and says so in its title. `[fair]`.
 - **TownEvents** - a few towns at a time (1 to 5) live through a production crisis (their businesses yield 40-60 %)
   or a production boom (140-160 %) for 1 to 12 months - the town's businesses, yours and your rivals'. Your factor
   writes when it hits a town with your office; the tavern's informer tells of the others. On the sea map such a
@@ -321,6 +324,14 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder, the "k
 `images\module_stadtkarte` (also in its `FogMaps`) and `iso\let`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.33**
+- New: while the yearly fair runs in a town (YearlyFair), the market hall's "Weekly consumption" counts the guests
+  in the citizens' column and says so in its title - before, the window showed the usual figures although the
+  market emptied twice as fast. The fair's letters now say whose use rises: the citizens' with their guests, not
+  the businesses'.
+- New: pirates are not let through the Stecknitz canal any more - their ships sail round (`NoPirates` in
+  `[canal]`).
 
 **2026.12.32**
 - New: as Alderman of the Hanse (AldermanEnvoy) the "Presents" button at the gate of a town where you are not the
