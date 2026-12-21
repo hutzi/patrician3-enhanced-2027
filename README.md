@@ -9,7 +9,7 @@ Mods & fixes for **Patrician III** (Steam): modern screen sizes, a real window m
 fifth ship type, the Stecknitz canal, town works with a great shipyard and a university, growing pirate fleets,
 better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
 
-Version **2026.12.30**
+Version **2026.12.31**
 
 - For Patrician III from Steam (app 33570, English, v1.1).
 - Works in memory only: the game's exe, archives and saves are never changed; no game file is overwritten.
@@ -174,7 +174,9 @@ Towns, family and Hanse
   uses twice as much of every ware. A letter comes 30 days before. `[fair]`.
 - **TownEvents** - a few towns at a time (1 to 5) live through a production crisis (their businesses yield 40-60 %)
   or a production boom (140-160 %) for 1 to 12 months - the town's businesses, yours and your rivals'. Your factor
-  writes when it hits a town with your office; the tavern's informer tells of the others. After the mod
+  writes when it hits a town with your office; the tavern's informer tells of the others. On the sea map such a
+  town carries a round mark right at its ring (red with an arrow down: crisis; green with an arrow up: boom), and the
+  panel of a business there reads "Production crisis (43%)" instead of "Production is running (43%)". After the mod
   [Real Events](https://github.com/Xapurri/P3---RealEvents) by Xapurri. Needs `Research=1` and `NoOverflow=1`.
   `[events]`.
 - **RivalProgress** - the other merchants learn too: a level of the sea and battle researches every two years, more
@@ -316,6 +318,13 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder, the "k
 `images\module_stadtkarte` (also in its `FogMaps`) and `iso\let`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.31**
+- New: a town in a production crisis or boom (TownEvents) carries a round mark right at its ring on the sea map -
+  red with an arrow down for a crisis, green with an arrow up for a boom (`MapMark` in `[events]`).
+- New: the panel of a business in such a town says why it yields less or more: "Production crisis (43%)" or
+  "Production boom (152%)" instead of "Production is running", with the event's figure from the first day
+  (`PanelHint` in `[events]`).
 
 **2026.12.30**
 - New: TownEvents - 1 to 5 towns at a time live through a production crisis (their businesses yield 40-60 %) or a
