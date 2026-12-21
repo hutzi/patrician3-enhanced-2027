@@ -6,9 +6,10 @@
 > [patrizier2-gold-enhanced-2027](https://github.com/hutzi/patrizier2-gold-enhanced-2027)
 
 Mods & fixes for **Patrician III** (Steam): modern screen sizes, a real window mode, research at the school, a
-fifth ship type, the Stecknitz canal, better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
+fifth ship type, the Stecknitz canal, town works with a great shipyard and a university, growing pirate fleets,
+better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
 
-Version **2026.12.28**
+Version **2026.12.29**
 
 - For Patrician III from Steam (app 33570, English, v1.1).
 - Works in memory only: the game's exe, archives and saves are never changed; no game file is overwritten.
@@ -25,6 +26,8 @@ Version **2026.12.28**
   <img src="docs/screens/9_canal.jpg" width="49%" alt="The Stecknitz canal on the sea map: two locks and the lock keepers' houses">
   <img src="docs/screens/10_trading.jpg" width="49%" alt="The trading window: large stocks as 677k instead of cut-off numbers">
   <img src="docs/screens/11_building_sites.jpg" width="49%" alt="BuildingSites: the town's houses and what is being built, in the side panel">
+  <img src="docs/screens/12_town_works.jpg" width="49%" alt="Town works: winter harbour, waterworks, great shipyard and university">
+  <img src="docs/screens/13_university.jpg" width="49%" alt="The university's study commissions in the research window">
 </p>
 
 ## Install
@@ -63,6 +66,7 @@ log says which game it found and which download the settings come from.
 | `DDrawCompat.ini` | settings of DDrawCompat |
 | `p3mod\p3mod.ini` | all settings of the mod |
 | `p3mod\karacke\...`, `images\...`, `iso\lcr\...`, `Videos\Karacke.sks` | pictures and video of the carrack |
+| `images\module_stadtkarte\_X_...`, `iso\let\_X_...` | pictures of the great shipyard and the university |
 
 If the game folder is not writable, the mod writes its files to `%LOCALAPPDATA%\p3mod\`.
 
@@ -96,7 +100,7 @@ Example for 5120x2160: `Width=2560`, `Height=1080`, `Window=1`, `WindowFrame=0`,
 
 ## What the mod changes
 
-(off) = shipped switched off.
+Every part is shipped switched on; set its line in `[mods]` to `0` to switch it off.
 
 Building
 - **NoAutoStreets** - no automatic streets when placing buildings.
@@ -106,8 +110,16 @@ Building
 Ships and sea
 - **Pirates** - pirates no longer attack stronger targets. `[pirates] MaxTargetStrength`.
 - **Karacke** - the carrack, a fifth ship type after the hulk (800-1000 cargo, own art). `[karacke]`.
-- **AutoNames** (off) - new ships are named without the naming window.
-- **PirateBands** (off) - number of pirate bands, `[pirates] Bands` (0-5).
+- **AutoNames** - new ships are named without the naming window.
+- **PirateBands** - number of pirate bands, `[pirates] Bands` (0-5).
+- **PirateGrowth** - a pirate fleet that loses no ship for 30 days gets one more, up to 8 (the game: 3 at most).
+  `[pirates] GrowDays`, `GrowMax`.
+- **PirateRaids** - pirate fleets of 4 ships or more attack towns, any town, near ones more often (the game: only
+  the first 16). Your office warns you by letter when a fleet sets course for its town. `[pirates] RaidShips`.
+- **PirateLord** - a fleet at full size gets a leader with a name; the Hanse pays a bounty for each of his ships
+  you beat, and the towns he attacked thank you. Needs PirateGrowth. `[pirates] Bounty`.
+- **PiratePlunder** - pirates that break into a town take all wares of its market and the town treasury; the
+  offices are spared. `[pirates] PlunderPct`.
 - **Captains** - every tavern has a captain for you.
 - **SeaMap** - all foreign ships in sight are shown; right click attacks.
 - **HarbourShips** - town banners count up to 99 ships (was 9).
@@ -121,20 +133,20 @@ Trade routes
   marked "repair" is repaired only there.
 - **RepairDetour** - damaged ships call at a stop just for repair.
 - **IceKeepRoutes** - ice no longer cancels trade routes.
-- **FillShip / FillOffice** (off) - "load N" = until N on board; "unload N" = until the office holds N (the game:
+- **FillShip / FillOffice** - "load N" = until N on board; "unload N" = until the office holds N (the game:
   N more on every visit).
 - **RouteManager** - for ships named `+...` a daily supply plan in `p3mod\report.txt`; with `[routes] Apply=1`
   their load and fixed unload amounts are rewritten every day. Ship names take letters, digits, space, `-` and `+` only.
 - **TripTime** - the route page shows the round trip time ("Route: 6.5 days").
 
 Towns, family and Hanse
-- **FeedThePoor** (off) - a generous feeding of the poor works for 30 days. `[church]`.
+- **FeedThePoor** - a generous feeding of the poor works for 30 days. `[church]`.
 - **BuyFreeHint** - the siege's buy-freedom page rates your offer.
-- **SpouseSteward** (off) - the spouse runs the home office, no administrator wage.
-- **SpouseFeeding** (off) - the spouse repeats your feeding of the poor every 30 days.
-- **DowryCarrack** (off) - the dowry is always a carrack.
-- **SpouseStanding** (off) - married: more standing and weight in the mayor election.
-- **SiegeWarning** (off) - a letter before the sovereign besieges a town with your office.
+- **SpouseSteward** - the spouse runs the home office, no administrator wage.
+- **SpouseFeeding** - the spouse repeats your feeding of the poor every 30 days.
+- **DowryCarrack** - the dowry is always a carrack.
+- **SpouseStanding** - married: more standing and weight in the mayor election.
+- **SiegeWarning** - a letter before the sovereign besieges a town with your office.
 - **CreditHint** - the goods credit letter names the expected repayment.
 - **TownLimit** - towns can be founded up to 40 (was 26).
 - **TownWareFix** - a new town gets the right businesses.
@@ -142,25 +154,35 @@ Towns, family and Hanse
 - **NoRivalTowns** - other merchants no longer found towns.
 - **AldermanEnvoy** - as Alderman of the Hanse you deal with the sovereign's envoy at every town gate (the game: only
   in your home town or as the town's mayor); the siege warning says where you can deal with him.
-- **TownUpgrade** (off) - the Alderman's mission "bring a town back to prosperity" picks a Hanseatic trading station,
+- **TownUpgrade** - the Alderman's mission "bring a town back to prosperity" picks a Hanseatic trading station,
   else a trading office. Once you succeed, the Hanse raises it one step (station to office, office to Hanseatic town)
   and puts up what it lacks of shipyard, guild hall and bath house.
-- **Canal** (off) - the Stecknitz canal between Luebeck and the Elbe as a great work of the Hanse, see
+- **Canal** - the Stecknitz canal between Luebeck and the Elbe as a great work of the Hanse, see
   [Stecknitz canal](#stecknitz-canal). `[canal]`.
-- **BuyRivals** (off) - a competitor's business or house gets the gavel above its window: the competitor names a
+- **BuyRivals** - a competitor's business or house gets the gavel above its window: the competitor names a
   price and you buy or cancel. Price: `[rivalbuy] Percent` of its building costs (300). You need an office in that town.
-- **AdminCopy** (off) - two small round buttons at the end of each ware row of the office administrator: the barrel
+- **AdminCopy** - two small round buttons at the end of each ware row of the office administrator: the barrel
   gives that row's amount, the coin its price to every other administrator of yours who trades the ware the same way
   (selling, buying, or for the amount also not trading it). Direction and the other value stay as they are.
 - **NoAccusations** - no charges out of nowhere.
 - **SameDayAuctions** - your auctions take place the same day. `[auctions] StartHours`.
-- **AutoBid** (off) - a box in the auction hall bids for you.
+- **AutoBid** - a box in the auction hall bids for you.
 - **Workers** - businesses hire up to twice as fast. `[workers] HireFactor`.
+- **TownWorks** - great works you pay for in a town with your office: winter harbour, waterworks, great shipyard
+  and the university, see [Town works](#town-works). `[works]`.
+- **YearlyFair** - once a year one town of the Hanse holds the great fair, another one every year: for 14 days it
+  uses twice as much of every ware. A letter comes 30 days before. `[fair]`.
+- **RivalProgress** - the other merchants learn too: a level of the sea and battle researches every two years, more
+  ships (your fleet no longer stands in their way), more of them armed and crewed, carracks later on, and a little
+  gold for one who stays short of cash. `[rivals]`.
+- **SchoolUpkeep** - every school you donated costs 2,000 gold a week, settled with the wages. `[school] Upkeep`.
+- **PrinceBricks** - the sovereign's envoy at the town gate always buys bricks too, at the usual price of his
+  purchases (about 80 to 100 a load), on top of the wares the game picks for him every month.
 
 Letters and numbers
 - **Messages** - boxes to stop letter kinds and event pictures; `p3mod\letters.log`. `[messages] Hide`.
 - **JoinRichtfest** - one letter for all buildings completed in a day.
-- **JoinLaunches** (off) - one letter for all ships launched in a day.
+- **JoinLaunches** - one letter for all ships launched in a day.
 - **WeekSummary** - the weekly cost letter ends with costs, income and balance.
 - **ThousandsSep** - thousands separators in the balance and the weekly cost letter.
 - **Overview** - five buttons below the side panel's buttons: what each of your offices stores (room, how full,
@@ -168,13 +190,13 @@ Letters and numbers
   built, how satisfied each class is) and your businesses (workers, a ware they lack, events such as a siege or
   plague), the wares of the whole Hanse (made, used, balance, how long the markets last), and your managed routes
   (how full the day's plan makes each convoy, its cargo now, round trip, what is wrong). Filters and a search.
-- **BuildingSites** (off) - in the town view a parchment fills the empty carved wood below the side panel's
+- **BuildingSites** - in the town view a parchment fills the empty carved wood below the side panel's
   information box: the town's half-timbered, gabled and merchant's houses (how many, how full - orange from 90 %, red
   from 97 % - and "+N" being built) and every kind of building under construction, your own ones marked.
 
 Controls and start
 - **Display** - screen size and window mode, see above.
-- **WASD** (off) - W, A, S, D move the view like the arrow keys.
+- **WASD** - W, A, S, D move the view like the arrow keys.
 - **NoIntro** - no start-up videos.
 - **AutoSaves** - the last three autosaves are kept. `[autosave] Slots`.
 
@@ -199,22 +221,67 @@ Always on (no switch):
 
 ## Research
 
-Click a school you donated: 25 researches in four groups (26 with the canal), one at a time, more schools = faster. Esc or X closes
+Click a school you donated: 30 researches in four groups (31 with the canal), one at a time, more schools = faster. Esc or X closes
 the window. With `[mods] Research=1` carracks, towns beyond 26, faster weaponsmiths and imports must be
 researched first.
 
 | Group | Researches |
 |---|---|
 | Seafaring | Gun founding, Gun drill, Sailing, Manoeuvres, Reinforced hull, Ballistics, Boarding, Lookout |
-| Shipbuilding | Shipwrighting, Carpenters, Stowage, Seamanship, Carrack building |
+| Shipbuilding | Shipwrighting, Carpenters, Stowage, Seamanship, Carrack building, Sea insurance, Hiring office |
 | Economy | Agriculture, Raw materials, Crafts, Bookkeeping, Architecture, Warehousing, Merchant training, Masons' lodge |
-| Hanse | Weaponsmiths, Town planning, Hanse Day, Migration, Hydraulic engineering (with `Canal=1`) |
+| Hanse | Weaponsmiths, Town planning, Hanse Day, Migration, Fortification, Medicine, Fire watch, Hydraulic engineering (with `Canal=1`) |
+
+What the researches give at most: guns +25 % damage and 25 % shorter reloading, sailing +15 % speed, carpenters 30 %
+less yard time, stowage +25 % cargo space, bookkeeping 5 % lower wages in your businesses, hiring office 5 % lower
+pay on your ships, the three output researches +5 % each, masons' lodge +50 % building crews, migration +25 %
+newcomers, fortification +50 % tower damage, medicine half the plague time, fire watch 25 % fewer buildings burnt,
+sea insurance half a lost ship's value. The output researches need `NoOverflow=1`.
 
 The state of a save is in `p3mod\research\` - take it along when you move saves.
 
+## Town works
+
+`[mods] TownWorks=1`, needs `Research=1`. Great works you pay for in a town with an office of yours: the gold first,
+then working days, each taking building materials from your office there. A day without the materials is no working
+day. They are ordered in the town hall - its room has the button "Town works" at the bottom left.
+
+<p align="center">
+  <img src="docs/screens/14_buildings.jpg" width="49%" alt="The university and the great shipyard as they stand in a town">
+</p>
+
+| Work | Gold | Days | A working day takes | What it gives |
+|---|---|---|---|---|
+| Winter harbour | 150,000 | 30 | 2 loads of timber, 2 barrels of iron goods, 2 barrels of pitch | the harbour never freezes again (only offered where it can freeze) |
+| Waterworks | 250,000 | 60 | 3 loads of bricks, 2 loads of timber, 2 barrels of iron goods | a plague lasts half as long, a fire takes half as many buildings |
+| Great shipyard | 500,000 | 60 | 4 loads of timber, 2 barrels of iron goods, 2 barrels of pitch | two of your ships are built at a time, repairs of your ships take 50 % less time |
+| University | 1,000,000 | 90 | 3 loads of bricks, 2 loads of timber, 1 barrel of iron goods | research 50 % faster, and what is listed below |
+
+Great shipyard and university need a town of 15,000 inhabitants. Both are also in the town's build menu among the
+municipal buildings: the great shipyard is ordered there with a click and built on the yard, which goes on working;
+for the university you pick the site there, 5 x 5 fields of free building land. Both have pictures of their own
+and are built with a scaffold. The yard's window names both ships under construction and the day each is finished.
+
+The university stands once in the game. Its upkeep is that of 3 schools (with `SchoolUpkeep`), and it gives:
+- **Student town** - its town is more content (5 points, all classes) and gets 60 % more newcomers.
+- **Teachers' seminary** - your own schools in every town bring 45 % more newcomers instead of the game's 30 %.
+- **Study commissions** - a click on the university opens the tab "University" of the research window. For 500,000
+  gold the scholars work a year for you; only one commission runs at a time, and if you wish it is given again every
+  year. A running commission can be ended to give another one - its gold is lost then.
+
+| Commission | For a year |
+|---|---|
+| Three-field farming | farms +10 % output |
+| Mining lore | raw material businesses +10 % output |
+| Guild statutes | crafts +10 % output |
+| Plague doctors | no plague in your office towns |
+| Recruiters abroad | 50 % more newcomers in your office towns |
+| Geometry | building crews 50 % stronger in all towns |
+| Astronomy | your ships sail 10 % faster |
+
 ## Stecknitz canal
 
-`[mods] Canal=1` (shipped off). The canal that Luebeck and Hamburg dug from 1390 to 1398, as a great work of the
+`[mods] Canal=1`. The canal that Luebeck and Hamburg dug from 1390 to 1398, as a great work of the
 Hanse: ships go from the Baltic to the North Sea without the long way round Jutland.
 
 <p align="center">
@@ -225,7 +292,7 @@ Hanse: ships go from the Baltic to the North Sea without the long way round Jutl
 
 1. **Research** - "Hydraulic engineering" in the Hanse tab, 5 levels. With `Canal=0` it is not shown.
 2. **Contract** - with level 1 the Hanse offers you the building (a letter). The course is staked out on the sea map;
-   a click on a building site opens the contract.
+   a click on a building site opens the contract. Taking it costs 2,500,000 gold once (`[canal] StartCost`).
 3. **Building** - 180 working days. Each working day the site takes 15 loads of bricks, 10 loads of timber, 5 barrels
    of iron goods and 5 barrels of pitch from your trading office in Luebeck (2,700 / 1,800 / 900 / 900 in all). If a
    ware is missing, the work rests that day and a letter tells you. The Hanse pays the wages. The canal grows on the
@@ -239,10 +306,32 @@ Hanse: ships go from the Baltic to the North Sea without the long way round Jutl
 
 ## Remove
 
-Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder and the "karacke" files under
-`images`, `iso\lcr` and `Videos`. Saves stay loadable.
+Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder, the "karacke" files under
+`images`, `iso\lcr` and `Videos`, and the `_X_` files with "Lastadie" or "Universitaet" in their name under
+`images\module_stadtkarte` (also in its `FogMaps`) and `iso\let`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.29**
+- Every part of the mod is now shipped switched on (28 switches were off before); each can still be switched off.
+- New: TownWorks - winter harbour, waterworks, great shipyard and university as great works of a town, the last two
+  with buildings of their own. The university brings faster research, a student town, the teachers' seminary and
+  seven study commissions. See [Town works](#town-works).
+- New: PirateGrowth, PirateRaids, PirateLord, PiratePlunder - unbeaten pirate fleets grow up to 8 ships, attack any
+  town from 4 ships on, the biggest get a leader with a bounty on his ships, and pirates that break into a town empty
+  its market and treasury.
+- New: RivalProgress - the other merchants gain research levels, order and arm more ships and build carracks.
+- New: YearlyFair - one town a year holds the great fair and uses twice as much for 14 days.
+- New: SchoolUpkeep - 2,000 gold a week for every school you donated.
+- New: PrinceBricks - the sovereign's envoy always buys bricks.
+- New researches: Fortification (harbour towers, sieges), Medicine (plague), Fire watch, Sea insurance and Hiring
+  office (5 % lower pay on your ships).
+- Research rebalanced: Gun founding and Gun drill 5 levels (25 %), Sailing 1.5 % a level (15 %), Carpenters 6 % a
+  level (30 %), Stowage 5 % a level (25 %), Bookkeeping 1 % a level (5 %), Migration 5 % a level (25 %), Masons' lodge
+  10 % a level (50 %). Levels above a new maximum are cut when a save is loaded; a ship with more cargo than its new
+  space keeps the old space until it is unloaded.
+- The canal's building contract costs 2,500,000 gold once (`[canal] StartCost`).
+- Fix: a veil trailed behind carrack convoys on the sea map.
 
 **2026.12.28**
 - New: the Stecknitz canal (`Canal`, off) - research Hydraulic engineering, the Hanse's contract, 180 working days
