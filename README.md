@@ -9,7 +9,7 @@ Mods & fixes for **Patrician III** (Steam): modern screen sizes, a real window m
 fifth ship type, the Stecknitz canal, town works with a great shipyard and a university, growing pirate fleets,
 better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
 
-Version **2026.12.31**
+Version **2026.12.32**
 
 - For Patrician III from Steam (app 33570, English, v1.1).
 - Works in memory only: the game's exe, archives and saves are never changed; no game file is overwritten.
@@ -153,12 +153,15 @@ Towns, family and Hanse
 - **TownPicker** - choose a new town's wares and imports. `[towns]`.
 - **NoRivalTowns** - other merchants no longer found towns.
 - **AldermanEnvoy** - as Alderman of the Hanse you deal with the sovereign's envoy at every town gate (the game: only
-  in your home town or as the town's mayor); the siege warning says where you can deal with him.
+  in your home town or as the town's mayor); the siege warning says where you can deal with him. Where you are not
+  the mayor, "Presents" shows the sovereign's mood and you give out of your own pocket (the mayor gives out of the
+  town's coffers).
 - **TownUpgrade** - the Alderman's mission "bring a town back to prosperity" picks a Hanseatic trading station,
   else a trading office. Once you succeed, the Hanse raises it one step (station to office, office to Hanseatic town)
   and puts up what it lacks of shipyard, guild hall and bath house.
 - **Canal** - the Stecknitz canal between Luebeck and the Elbe as a great work of the Hanse, see
-  [Stecknitz canal](#stecknitz-canal). `[canal]`.
+  [Stecknitz canal](#stecknitz-canal). While it is open, Luebeck's name, banner and ware picture on the sea map
+  stand to the lower right of the town, clear of the ships in the canal (`MoveLabels`). `[canal]`.
 - **BuyRivals** - a competitor's business or house gets the gavel above its window: the competitor names a
   price and you buy or cancel. Price: `[rivalbuy] Percent` of its building costs (300). You need an office in that town.
 - **AdminCopy** - two small round buttons at the end of each ware row of the office administrator: the barrel
@@ -318,6 +321,13 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder, the "k
 `images\module_stadtkarte` (also in its `FogMaps`) and `iso\let`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.32**
+- New: as Alderman of the Hanse (AldermanEnvoy) the "Presents" button at the gate of a town where you are not the
+  mayor is no longer grey: the page shows the sovereign's mood, and you give out of your own pocket. The town's
+  coffers stay untouched; as mayor everything is as in the game.
+- New: while the Stecknitz canal is open, Luebeck's name, ship banner and ware picture on the sea map stand to the
+  lower right of the town - the row of ships crawling through the canal hid them (`MoveLabels` in `[canal]`).
 
 **2026.12.31**
 - New: a town in a production crisis or boom (TownEvents) carries a round mark right at its ring on the sea map -
