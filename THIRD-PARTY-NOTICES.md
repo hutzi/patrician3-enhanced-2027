@@ -22,6 +22,14 @@ OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 ```
 
+## Real Events (idea of the town events)
+
+The town events of the mod (`[mods] TownEvents`: production crisis and boom of a town, the rumour of the tavern's
+informer) follow the mod [Real Events](https://github.com/Xapurri/P3---RealEvents) by Xapurri, published under the
+Apache License 2.0: its idea, its figures (1 to 5 towns, 40-60 % and 140-160 %, 1 to 12 months, a check every 30 to
+90 days) and the place in the game where the informer's text is handed over, which its notes describe. No file of
+Real Events is included; the code here is written anew on the mod's own production hooks.
+
 ## Patrician III
 
 Patrician III / Patrizier II is a game by Ascaron Entertainment. This is an unofficial fan mod and contains no
