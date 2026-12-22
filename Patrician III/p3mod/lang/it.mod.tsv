@@ -1,0 +1,794 @@
+# Patrician III Enhanced: the mod's own texts in Italian. <English> TAB <Italiano>; \n = new line.
+\n\nExpected repayment: about %lld gold, once you have delivered.	\n\nRimborso previsto: circa %lld monete d'oro, una volta effettuata la consegna.
+\n\nExpected repayment: about %lld to %lld gold, once you have delivered.	\n\nRimborso previsto: circa da %lld a %lld monete d'oro, una volta effettuata la consegna.
+\nIf it is a Hanseatic station or office, the Hanse raises it one step after your success.	\nSe la città è uno scalo o un fondaco anseatico, dopo il Vostro successo la Hansa la eleva di un grado.
+\nUntil you are Alderman of the Hanse, you can deal with his envoy at the town gate only in your home town.	\nFinché non sarete Anziano della Hansa, potete trattare con il suo inviato alle porte della città solo nella Vostra città natale.
+\nYou can deal with his envoy at the town gate only in your home town.	\nPotete trattare con il suo inviato alle porte della città solo nella Vostra città natale.
+ (NOT built in)	 (NON implementato)
+ (ambush)	 (imboscata)
+ (further names are not logged)	 (gli altri nomi non vengono registrati)
+ (no more in the log)	 (gli altri non sono nel registro)
+ (no sinking pictures in the list)	 (nessuna immagine dell'affondamento nell'elenco)
+ (one of the two is missing its files)	 (a uno dei due mancano i file)
+ (plague or fire NOT built in)	 (peste o incendio NON implementati)
+ (some entries of [messages] Hide are not numbers from 0 to 133 and were skipped)	 (alcune voci di [messages] Hide non sono numeri da 0 a 133 e sono state ignorate)
+ (the attacked towns are not known: code differs)	 (le città attaccate non sono note: il codice è diverso)
+ (the school window's text could NOT be changed)	 (NON è stato possibile modificare il testo della finestra della scuola)
+ (ticked)	 (spuntato)
+ - FAILED	 - FALLITO
+ - NOT built in	 - NON implementato
+ - it is close already	 - è già vicina
+ - it is still far away	 - è ancora lontana
+ - orders added to the route	 - ordini aggiunti alla rotta
+ - orders taken off the route	 - ordini tolti dalla rotta
+ - routes with other orders for it left alone	 - rotte con altri ordini per questa merce lasciate invariate
+ - the arrival is NOT hooked	 - l'arrivo NON è agganciato
+ - the route's stops could not take the orders	 - le tappe della rotta non hanno potuto accettare gli ordini
+ - without Research the buff is lost when a save is loaded	 - senza Ricerca l'effetto si perde quando si carica un salvataggio
+ Its upkeep is that of %d schools.	 Il suo mantenimento equivale a quello di %d scuole.
+ Land and rights of way cost you %s gold once, when you take the contract.	 Terreno e diritti di passaggio Vi costano una tantum %s monete d'oro, quando accettate l'incarico.
+ The Hanse builds 	 La Hansa vi costruisce 
+ The wages hold %d\\C upkeep for your %d schools.	 I salari comprendono %d\\C di mantenimento per le Vostre %d scuole.
+ There was no room for 	 Non c'era posto per 
+ and 	 e 
+ none	 nessuno
+ salt	 sale
+ skins	 pelli
+ spices	 spezie
+ was completed today 	 : lavori conclusi oggi 
+ was launched today 	 ha preso il mare oggi 
+ were completed today 	 : lavori conclusi oggi 
+ were launched today 	 hanno preso il mare oggi 
+ wine	 vino
+%.1f d	%.1f g
+%d day	%d giorno
+%d day left	ancora %d giorno
+%d days	%d giorni
+%d days left	ancora %d gg.
+%d of %d delivered	%d su %d consegnati
+%d working days of %s each.	%d giorni di lavoro da %s ciascuno.
+%d working days, in all: %s.	%d giorni di lavoro, in tutto: %s.
+%d-%d of %d  (mouse wheel)	%d-%d di %d  (rotellina del mouse)
+%s %s|The work on the %s of %s rests for lack of %s in your trading office there. Every working day takes %s from it (%d of %d days done).	%s %s|I lavori per "%s" a %s sono fermi per mancanza di %s nel Vostro fondaco del luogo. Ogni giorno di lavoro ne preleva %s (%d giorni su %d compiuti).
+%s %s|The work on the %s of %s rests: you have no trading office there any more. Every working day takes %s from it.	%s %s|I lavori per "%s" a %s sono fermi: non avete più un fondaco lì. Ogni giorno di lavoro ne preleva %s.
+%s (%d yours)	%s (%d Vostri)
+%s (yours)	%s (Vostri)
+%s asks %s gold for the business. Your purse holds only %s gold - come back when it is fuller.	%s chiede %s monete d'oro per l'azienda. La Vostra borsa ne contiene solo %s - tornate quando sarà più piena.
+%s asks %s gold for the house. Your purse holds only %s gold - come back when it is fuller.	%s chiede %s monete d'oro per la casa. La Vostra borsa ne contiene solo %s - tornate quando sarà più piena.
+%s begun: %s gold paid.	%s: lavori iniziati, %s monete d'oro pagate.
+%s gold	%s oro
+%s has its great shipyard already.	%s ha già il suo grande cantiere navale.
+%s of %s	%s di %s
+%s raised|By resolution of the Hanse, %s is raised: it is now a Hanseatic %s.%s%s%s%s%s	%s elevata di rango|Per decisione della Hansa, %s viene elevata di rango: ora è %s della Hansa.%s%s%s%s%s
+%s sends word: for %s gold the business changes hands today. No haggling.	%s manda a dire: per %s monete d'oro l'azienda cambia di mano oggi stesso. Senza mercanteggiare.
+%s sends word: for %s gold the house changes hands today. No haggling.	%s manda a dire: per %s monete d'oro la casa cambia di mano oggi stesso. Senza mercanteggiare.
+%s would not mind selling - if the price is right. And the price is %s gold, not a penny less.	%s non sarebbe contrario a vendere - se il prezzo è giusto. E il prezzo è di %s monete d'oro, non un soldo di meno.
+%s – level %d of %d	%s – livello %d di %d
+%s – study commission	%s – incarico di studio
+%s%s %d (no %s)	%s%s %d (niente %s)
+%s%s (%d d)	%s%s (%d g)
+%sTotal: %I64u\\C costs, %I64u\\C income, balance %s%I64u\\C.	%sTotale: %I64u\\C di spese, %I64u\\C di entrate, bilancio %s%I64u\\C.
+%sTotal: %I64u\\C costs.	%sTotale: %I64u\\C di spese.
+%u %s and %u %s	%u %s e %u %s
+%u buildings	%u edifici
+(with one school %d)	(con una scuola %d)
++%u %% beggars move into the town.	+%u %% mendicanti si trasferiscono in città.
+, decisions are logged	, le decisioni vengono registrate
+, imports %d of %d	, importazioni %d di %d
+, letter sent	, lettera inviata
+, normal %d of %d	, normali %d di %d
+, one research in work	, una ricerca in corso
+, right click attacks them	, un clic destro le attacca
+, single digits stand at the ship	, i numeri a una cifra stanno accanto alla nave
+, sinking pictures too	, anche le immagini dell'affondamento
+, sums and total added up in 64 bits	, somme e totale calcolati a 64 bit
+, thanks and standing for you	, ringraziamenti e reputazione per Voi
+, waterworks	, acquedotto
+.\nIt is ready for use by your trading office.	.\nE' a disposizione del Vostro fondaco.
+.\nIt is ready in the harbour.	.\nVi attende in porto.
+.\nThey are ready for use by your trading office.	.\nSono a disposizione del Vostro fondaco.
+.\nThey are ready in the harbour.	.\nVi attendono in porto.
+... and %d more ([messages] Hide)	... e altri %d ([messages] Hide)
+1 import	1 importazione
+2 imports	2 importazioni
+2 imports + 4th ware	2 importazioni + 4a merce
+A common chest of the Hanse merchants. When pirates sink or take one of your ships in a fight, the chest pays you 10 % of the ship's value per level. Nothing is paid for a ship that flew the pirate flag itself.	Una cassa comune dei mercanti della Hansa. Quando i pirati affondano o catturano una delle Vostre navi in combattimento, la cassa Vi paga il 10 % del valore della nave per livello. Non si paga nulla per una nave che batteva essa stessa bandiera pirata.
+A crow's nest on every mast. You see foreign ships earlier on the sea map.	Una coffa su ogni albero. Vedete prima le navi straniere sulla carta nautica.
+A great shipyard needs a town of %s inhabitants or more. %s has %s.	Un grande cantiere navale richiede una città di almeno %s abitanti. %s ne ha %s.
+A great work of the Hanse between Luebeck and the Elbe	Una grande opera della Hansa tra Lubecca e l'Elba
+A plague lasts half as long, a fire is half as big.	La peste dura la metà, un incendio è grande la metà.
+A university needs a town of %s inhabitants or more. %s has %s.	Un'università richiede una città di almeno %s abitanti. %s ne ha %s.
+A very generous donation starts it anew.	Una donazione molto generosa la fa ripartire.
+ATTACK 	ATTACCO 
+Agility	Agilità
+Agriculture	Agricoltura
+All %d administrators who trade it so have it already	Tutti i %d amministratori che la trattano così ce l'hanno già
+All: this extra to every managed route, the same way (away from the hub or to it); your own orders stay.	Tutte: questo extra a ogni rotta gestita, nella stessa direzione (dal nodo o verso il nodo); i Vostri ordini restano.
+Apiaries	Apiari
+Apiary	Apiario
+Apply=0: the route manager only reports - no order on a route is changed.	Apply=0: il gestore delle rotte si limita a riferire - nessun ordine sulle rotte viene modificato.
+Architecture	Architettura
+Arithmetic, knowledge of wares and foreign tongues. You buy cheaper and sell dearer - at most up to halfway between the town's buying and selling price.	Aritmetica, conoscenza delle merci e lingue straniere. Comprate a meno e vendete a più - al massimo fino a metà strada tra il prezzo d'acquisto e quello di vendita della città.
+Armouries	Armerie
+Armoury	Armeria
+Astronomy	Astronomia
+Balance	Bilancio
+Ballistics	Balistica
+Barrel / coin: amount / price to all who trade it alike	Barile / moneta: quantità / prezzo a tutti quelli che la trattano allo stesso modo
+Barrels. Out: away from the hub (most routes). Plan in stock (all in stock) + your loads ("max": surplus; +: market max). Red: add ships.	Barili. Andata: dal nodo (quasi tutte le rotte). Piano in magazzino (tutto in magazzino) + i Vostri carichi ("max": eccedenza; +: massimo del mercato). Rosso: aggiungete navi.
+Beer	Birra
+Being researched now.	Ricerca in corso.
+Better cast barrels and more carefully built catapults. The weapons of your ships do more damage.	Canne fuse meglio e catapulte costruite con più cura. Le armi delle Vostre navi infliggono più danni.
+Better rigging and better cut sails. Your ships sail faster on the sea map.	Sartiame migliore e vele tagliate meglio. Le Vostre navi sono più veloci sulla carta nautica.
+Better tables for sun, moon and tides. For a year your ships sail faster on the sea map.	Tavole migliori per sole, luna e maree. Per un anno le Vostre navi sono più veloci sulla carta nautica.
+Better tools for woodcutters, miners, fishermen and salt boilers. Your businesses produce a little more.	Attrezzi migliori per taglialegna, minatori, pescatori e salinai. Le Vostre aziende producono un po' di più.
+Better tools, better furnaces, better nets. For a year your sawmills, iron smelters, saltworks, brickworks, pitchmakers, hunting lodges and fishermen yield more.	Attrezzi migliori, forni migliori, reti migliori. Per un anno le Vostre segherie, fonderie, saline, fornaci di mattoni, fabbriche di pece, capanni di caccia e peschiere rendono di più.
+Bid automatically	Offerta automatica
+Biggest wares	Merci principali
+Black Hinnerk	Hinnerk il Nero
+Bloody Bartel	Bartel il Sanguinario
+Boarding	Arrembaggio
+Bookkeeping	Contabilità
+Bounty|The Hanse pays you %d gold: %d ship(s) of the pirate lord %s were sunk or taken with your ships in the fight.	Taglia|La Hansa Vi paga %d monete d'oro: %d nave/i del signore dei pirati %s sono state affondate o catturate mentre le Vostre navi prendevano parte al combattimento.
+Breweries	Birrifici
+Brewery	Birrificio
+Bricks	Mattoni
+Brickworks	Mattonifici
+Build	Costruire
+Build: %s gold	Costruire: %s monete
+Building	Edificio
+Building cost	Costi di costruzione
+Building crews	Squadre di costruzione
+Building crews +%d%%	Squadre di costruzione +%d%%
+Building plans and precise cutting save timber, iron and wages. Your ships become cheaper to build.	Piani di costruzione e tagli precisi fanno risparmiare legname, ferro e salari. Le Vostre navi costano meno da costruire.
+Building: %d of %d working days	In costruzione: %d giorni di lavoro su %d
+Buildings	Edifici
+Businesses	Aziende
+Buy	Comprare
+Buy building	Comprare l'edificio
+Canal can be built (%d %% speed)	Canale costruibile (velocità %d %%)
+Canal speed %d %%	Velocità nel canale %d %%
+Cancel	Annulla
+Cargo space	Spazio di carico
+Carpenters	Carpentieri
+Carrack	Caracca
+Carrack building	Costruzione di caracche
+Carrack can be built	Caracca costruibile
+Carracks	Caracche
+Carvel building from the south. Good shipyards build you the carrack, the largest ship of the Hanse.	La costruzione a fasciame liscio venuta dal sud. I buoni cantieri navali Vi costruiscono la caracca, la nave più grande della Hansa.
+Cattle farm	Stalla
+Cattle farms	Stalle
+Chance of this offer: certain.	Probabilità di questa offerta: certa.
+Chance of this offer: fair.	Probabilità di questa offerta: discreta.
+Chance of this offer: good.	Probabilità di questa offerta: buona.
+Chance of this offer: low.	Probabilità di questa offerta: bassa.
+Chance of this offer: none - but he will likely let you bid again.	Probabilità di questa offerta: nessuna - ma probabilmente Vi lascerà offrire di nuovo.
+Chance of this offer: none.	Probabilità di questa offerta: nessuna.
+Chapel	Cappella
+Chapels	Cappelle
+Chosen: %d of %d	Scelte: %d di %d
+Chosen: %d of %d wares	Scelte: %d di %d merci
+Church	Chiesa
+Churches	Chiese
+Cloth	Stoffa
+Cog	Cocca
+Cogs	Cocche
+Commission	Commissionare
+Compensation	Risarcimento
+Completion	Festa del tetto
+Cost:	Costo:
+Counts for every new course. Ships at sea keep their way.	Vale per ogni nuova rotta. Le navi già in mare proseguono come prima.
+Crafts	Artigianato
+Crafts +%d%% output	Artigianato +%d%% produzione
+Crayers	Crayer
+Crew	Equipaggio
+Damage	Danni
+Dark Volrad	Volrad il Tetro
+Days	Giorni
+Do not deliver letters	Non consegnare lettere
+Do not show this message again	Non mostrare più questo messaggio
+Double planking and stronger frames. Your ships take less damage from hits.	Fasciame doppio e ordinate più robuste. Le Vostre navi subiscono meno danni dai colpi.
+Double-entry bookkeeping in the Italian manner. The wages in your businesses go down.	La partita doppia all'italiana. I salari nelle Vostre aziende diminuiscono.
+Each working day from your office in Luebeck:	Per ogni giorno di lavoro dal Vostro fondaco di Lubecca:
+Economy	Economia
+End commission	Terminare l'incarico
+English	inglese
+Experienced seamen. Your ships sail with fewer sailors, and each level lets 10 % more sailors come along without taking cargo space.	Marinai esperti. Le Vostre navi navigano con meno marinai, e ogni livello permette di imbarcare il 10 % di marinai in più senza togliere spazio al carico.
+Extra in the goal office	Extra nel fondaco di destinazione
+Extra: that much more in the goal office, the administrator's reserve included. New ware: orders with the first extra; ◀▶ picks the goal.	Extra: tanto in più nel fondaco di destinazione, scorta dell'amministratore inclusa. Nuova merce: ordini con il primo extra; i tasti ◀ ▶ scelgono la destinazione.
+FAILED	FALLITO
+Fair (mod)	Fiera (mod)
+Fair|The Hanse makes known: in %d days the great yearly fair opens in %s. For %d days guests from all the country fill the town, and its citizens with their guests use %d %% more of every ware than usual (the businesses use what they always do). Who brings wares then will sell them well.	Fiera|La Hansa rende noto: fra %d giorni si apre a %s la grande fiera annuale. Per %d giorni ospiti da tutto il paese riempiono la città, e i cittadini con i loro ospiti consumano il %d %% in più di ogni merce rispetto al solito (le aziende consumano come sempre). Chi porterà merci in quei giorni le venderà bene.
+Fair|The great fair in %s is open. For %d days the citizens with their guests use %d %% more of every ware than usual; the businesses use what they always do. The market hall shows it under Weekly consumption.	Fiera|La grande fiera di %s è aperta. Per %d giorni i cittadini con i loro ospiti consumano il %d %% in più di ogni merce rispetto al solito; le aziende consumano come sempre. Il mercato coperto lo mostra alla voce Consumo settimanale.
+Farms +%d%% output	Fattorie +%d%% produzione
+Fighting strength	Forza in combattimento
+Fine powder, drilled gunners and thicker walls for all towns. When pirates attack a town, its harbour towers do 10 % more damage per level and take 10 % less. In a siege by land the defenders lose 3 % fewer men per level.	Polvere fine, artiglieri esperti e mura più spesse in tutte le città. Per livello, contro i pirati le torri del porto fanno il 10 % di danni in più e ne subiscono il 10 % in meno; negli assedi via terra i difensori perdono il 3 % di uomini in meno.
+Fire damage	Danni da incendio
+Fire watch	Guardia antincendio
+First the gold, then building materials from your office here every day.	Prima l'oro, poi ogni giorno materiali da costruzione dal Vostro fondaco qui.
+Fish	Pesce
+Fisherman's house	Casa del pescatore
+Fisherman's houses	Case dei pescatori
+Fishery	Peschiera
+Fixed contracts and a muster roll for every ship. The pay of your sailors and captains falls.	Contratti fissi e un ruolo d'equipaggio per ogni nave. La paga dei Vostri marinai e capitani diminuisce.
+Fortification	Fortificazione
+Found	Fondare
+Full	Pieno
+Fully researched.	Ricerca completata.
+Gabled	A timpano
+Gabled House	Casa a timpano
+Gabled Houses	Case a timpano
+Gate Bombard	Bombarda della porta
+Gate Bombards	Bombarde della porta
+Gate Cannon	Cannone della porta
+Gate Cannons	Cannoni della porta
+Geometry	Geometria
+German	tedesco
+Given to %d administrator(s)	Trasmesso a %d amministratore/i
+Godeke the Younger	Godeke il Giovane
+Grain	Grano
+Grain farm	Fattoria
+Grain farms	Fattorie del grano
+Great shipyard	Grande cantiere navale
+Great shipyard %s|The great shipyard of %s is finished: crane gate, hall and a second slip stand. From now on two of your ships are built there at the same time, and repairs of your ships take %d%% less time there.	Grande cantiere navale %s|Il grande cantiere navale di %s è finito: porta con gru, capannone e un secondo scalo sono pronti. D'ora in poi vi si costruiscono due delle Vostre navi contemporaneamente, e le riparazioni delle Vostre navi lì richiedono il %d%% di tempo in meno.
+Great works the council builds for %s	Grandi opere che il consiglio costruisce per %s
+Grim Arnd	Arnd il Torvo
+Guild Hall	Sede della gilda
+Guild Halls	Sedi delle gilde
+Guild rules and apprenticeships. Your workshops and breweries make a little more.	Regole delle gilde e apprendistato. Le Vostre officine e birrerie producono un po' di più.
+Guild statutes	Statuti delle gilde
+Gun drill	Addestramento ai pezzi
+Gun founding	Fusione dei cannoni
+Half-timbered	A graticcio
+Half-timbered House	Casa a graticcio
+Half-timbered Houses	Case a graticcio
+Hanse	Hansa
+Hanse Day	Dieta della Hansa
+Hanse Day|The Hanse Day offers you the building of the Stecknitz canal between Luebeck and the Elbe. The Hanse pays the wages; you bring the building materials to your trading office in Luebeck. Every working day takes %s.%s\nThe way is staked out on the sea map: click one of the two building sites there to take the contract.	Dieta della Hansa|La Dieta della Hansa Vi offre la costruzione del canale di Stecknitz tra Lubecca e l'Elba. La Hansa paga i salari; Voi portate i materiali da costruzione al Vostro fondaco di Lubecca. Ogni giorno di lavoro richiede %s.%s\nIl tracciato è segnato sulla carta nautica: fate clic su uno dei due cantieri per accettare l'incarico.
+Hanseatic town	città anseatica
+Harbour Cannon	Cannone portuale
+Harbour Cannons	Cannoni portuali
+Hemp	Canapa
+Hemp farm	Canapaio
+Hemp farms	Campi di canapa
+Hiring office	Ufficio d'ingaggio
+Hit damage	Danni subiti
+Honey	Miele
+Hospital	Ospedale
+Hospitals	Ospedali
+Houses in your office towns	Case nelle città dei Vostri fondaci
+Houses of the town (how full) +being built, and how satisfied that class is. Red: full - build more.	Case della città (quanto sono piene) + in costruzione, e quanto è soddisfatta quella classe. Rosso: piene - costruitene altre.
+Housing	Abitazioni
+Hulks	Hulk
+Hunting Lodge	Capanno di caccia
+Hunting Lodges	Capanni di caccia
+Hunting lodge	Capanno di caccia
+Hydraulic engineering	Ingegneria idraulica
+Imports (come into the town without businesses):	Importazioni (arrivano in città senza aziende):
+In office	Nel fondaco
+In progress: %s, level %d	In corso: %s, livello %d
+Insurance|The chest of the Hanse merchants pays you %d gold for the '%s' that pirates sank (%d %% of the ship's value).	Assicurazione|La cassa dei mercanti della Hansa Vi paga %d monete d'oro per la '%s' affondata dai pirati (il %d %% del valore della nave).
+Insurance|The chest of the Hanse merchants pays you %d gold for the '%s' that pirates took from you (%d %% of the ship's value).	Assicurazione|La cassa dei mercanti della Hansa Vi paga %d monete d'oro per la '%s' che i pirati Vi hanno sottratto (il %d %% del valore della nave).
+Iron Tile	Tegola di Ferro
+Iron goods	Ferramenta
+Iron smelter	Fonderia
+Iron smelters	Fonderie
+It ends at once - the gold paid for it is lost.	Termina subito - l'oro pagato va perduto.
+It has no site yet: pick one in the build menu.	Non ha ancora un terreno: sceglietelo nel menu di costruzione.
+It may go on for a few months.	Potrebbe continuare per qualche mese.
+It should soon be over.	Dovrebbe finire presto.
+It will go on for quite some time.	Durerà ancora parecchio.
+It will hardly last much longer.	Difficilmente durerà ancora a lungo.
+Kinds	Tipi
+Klaus the Red	Klaus il Rosso
+Lame Marquard	Marquard lo Zoppo
+Land and rights of way cost you %s gold once.	Terreno e diritti di passaggio Vi costano una tantum %s monete d'oro.
+Lasts:	Durata:
+Launch	Varo
+Learned physicians, clean wells and pest houses outside the walls for all towns of the Hanse. A plague ends 10 % sooner per level, so fewer inhabitants die of it.	Medici dotti, pozzi puliti e lazzaretti fuori dalle mura per tutte le città della Hansa. Una peste finisce il 10 % prima per livello, così ne muoiono meno abitanti.
+Leather	Cuoio
+Lender's House	Banco dei prestiti
+Lender's Houses	Banchi dei prestiti
+Loads. Room: office 50 + 200 per warehouse (+ being built). Red: more than the room (rent). Wares in loads or barrels.	Carichi. Capienza: fondaco 50 + 200 per magazzino (+ in costruzione). Rosso: oltre la capienza (affitto). Merci in carichi o barili.
+Lock keeper between Luebeck and the Elbe	Guardiano delle chiuse tra Lubecca e l'Elba
+Locks, gates and a towpath. Only with level 1 can the Hanse give you the building of the Stecknitz canal between Luebeck and the Elbe. In the finished canal ships sail at a quarter of their speed; every further level makes them faster, up to half.	Chiuse, paratoie e un'alzaia. Solo con il livello 1 la Hansa può affidarVi la costruzione del canale di Stecknitz tra Lubecca e l'Elba. Nel canale finito le navi vanno a un quarto della loro velocità; ogni livello successivo le rende più veloci, fino alla metà.
+Lodges train masons and carpenters. Every town keeps more building crews, so more buildings go up at the same time (+50 % at the last level). The new builders are hired like workers: from the town's beggars.	Le logge formano muratori e carpentieri. Ogni città mantiene più squadre di costruzione, così più edifici sorgono contemporaneamente (+50 % all'ultimo livello). I nuovi costruttori vengono assunti come gli operai: tra i mendicanti della città.
+Long Peter	Peter il Lungo
+Lookout	Vedetta
+Mad Eler	Eler il Pazzo
+Made	Prodotto
+Made most in	Più prodotto a
+Manoeuvres	Manovre
+Market Hall	Mercato coperto
+Market Halls	Mercati coperti
+Markets	Mercati
+Masons' lodge	Loggia dei muratori
+Master builders learn to measure, to reckon and to draw. For a year the building crews of all towns are stronger: whatever is being built stands sooner.	I capomastri imparano a misurare, a calcolare e a disegnare. Per un anno le squadre di costruzione di tutte le città sono più forti: tutto ciò che è in costruzione è pronto prima.
+Master builders with plan and plumb line. Businesses and houses cost you less gold.	Capomastri con progetto e filo a piombo. Aziende e case Vi costano meno oro.
+Maximum price to all administrators who buy this ware	Prezzo massimo a tutti gli amministratori che comprano questa merce
+Meat	Carne
+Meat and leather	Carne e cuoio
+Medicine	Medicina
+Merchant training	Formazione mercantile
+Merchant's	Mercantile
+Merchant's House	Casa mercantile
+Merchant's Houses	Case mercantili
+Merchants tell of %s in %s. %s	I mercanti parlano di %s a %s. %s
+Message %u	Messaggio %u
+Message: %s	Messaggio: %s
+Migration	Migrazione
+Mine	Miniera
+Mines	Miniere
+Minimum price to all administrators who sell this ware	Prezzo minimo a tutti gli amministratori che vendono questa merce
+Mining lore	Arte mineraria
+Mint	Zecca
+Mints	Zecche
+Monument	Monumento
+Monuments	Monumenti
+NOT a carrack	NON una caracca
+NOT expected	NON previsto
+Need a day	Fabbisogno/giorno
+New settlement	Nuovo insediamento
+Newcomers	Nuovi arrivati
+Newcomers +%d%% in your office towns	Nuovi arrivati +%d%% (città con fondaco)
+Next: %s	Prossimo: %s
+Night watchmen, leather buckets and fire hooks for all towns of the Hanse. A fire in a town burns houses and businesses down completely; per level it reaches 5 % fewer buildings before it is put out.	Guardie notturne, secchi di cuoio e ganci antincendio per tutte le città della Hansa. Un incendio in città distrugge completamente case e aziende; per livello raggiunge il 5 % di edifici in meno prima di essere spento.
+No end is in sight.	Non se ne vede la fine.
+No managed route: give a ship on a route of two towns a name that starts with "%s".	Nessuna rotta gestita: date a una nave su una rotta tra due città un nome che inizia con "%s".
+No other administrator trades this ware this way	Nessun altro amministratore tratta questa merce così
+No plague in your office towns	Niente peste nelle città dei Vostri fondaci
+No route fits the filter.	Nessuna rotta corrisponde al filtro.
+No route plan yet - it is made once a game day.	Ancora nessun piano delle rotte - viene creato una volta per giorno di gioco.
+No town fits the filter.	Nessuna città corrisponde al filtro.
+Not enough gold: it costs %s, you have %s.	Oro insufficiente: costa %s, Voi avete %s.
+Not enough gold: it costs 150,000, you have 112,400.	Oro insufficiente: costa 150.000, Voi avete 112.400.
+Not manageable	Non gestibile
+Nothing is being researched at the moment.	Al momento non è in corso alcuna ricerca.
+On board	A bordo
+One-eyed Wigbold	Wigbold il Guercio
+Only for a town of %s inhabitants or more.	Solo per una città di almeno %s abitanti.
+Order in the trading office. Each of your trading offices holds this much more before you have to rent storage (a trading office holds 500 barrels, a warehouse 2,000).	Ordine nel fondaco. Ciascuno dei Vostri fondaci contiene tanto in più prima che dobbiate affittare spazio (un fondaco contiene 500 barili, un magazzino 2.000).
+Order now	Ordine attuale
+Output	Produzione
+Over a mug of ale %s hints at parting with the business. %s gold, a handshake, and it is yours.	Davanti a un boccale di birra %s lascia intendere di voler cedere l'azienda. %s monete d'oro, una stretta di mano, ed è Vostra.
+Over a mug of ale %s hints at parting with the house. %s gold, a handshake, and it is yours.	Davanti a un boccale di birra %s lascia intendere di voler cedere la casa. %s monete d'oro, una stretta di mano, ed è Vostra.
+Overland Trade Office	Ufficio via terra
+Overland Trade Offices	Uffici via terra
+Per week in loads or barrels, all towns and offices. Days: how long the markets last. Red: the Hanse lacks it.	Per settimana in carichi o barili, tutte le città e i fondaci. Giorni: quanto durano le scorte dei mercati. Rosso: manca alla Hansa.
+Physicians of the university watch over wells, markets and harbours. For a year no plague breaks out in any town in which you have a trading office.	I medici dell'università vigilano su pozzi, mercati e porti. Per un anno la peste non scoppia in nessuna città in cui avete un fondaco.
+Pick the site	Scegliere il terreno
+Pig iron	Ferro grezzo
+Pirate lord beaten|%s is beaten, his fleet is broken up. The Hanse thanks you.	Signore dei pirati sconfitto|%s è sconfitto, la sua flotta è dispersa. La Hansa Vi ringrazia.
+Pirate lord beaten|%s is beaten, his fleet is broken up. The towns he attacked thank you - your standing grows in %s.	Signore dei pirati sconfitto|%s è sconfitto, la sua flotta è dispersa. Le città che ha attaccato Vi ringraziano - la Vostra reputazione cresce a %s.
+Pirate lord|The Hanse makes known: the pirate %s has gathered a fleet of %d ships and makes the seas unsafe. For each of his ships that you sink or take the Hanse pays a bounty of %d gold.	Signore dei pirati|La Hansa rende noto: il pirata %s ha radunato una flotta di %d navi e rende i mari insicuri. Per ognuna delle sue navi che affonderete o catturerete, la Hansa paga una taglia di %d monete d'oro.
+Pirates (fleets, raids, bounty; mod)	Pirati (flotte, incursioni, taglie; mod)
+Pirates|The council of %s thanks you: the harbour towers have beaten off the attack of the pirates - also thanks to the fortification you had researched. Your standing in the town grows.	Pirati|Il consiglio di %s Vi ringrazia: le torri del porto hanno respinto l'attacco dei pirati - anche grazie alle fortificazioni che avete fatto studiare. La Vostra reputazione in città cresce.
+Pirates|Your factor in %s writes: fishermen have seen a pirate fleet of %d ships that holds course for the town%s. The harbour towers are being manned.	Pirati|Il Vostro amministratore a %s scrive: alcuni pescatori hanno avvistato una flotta pirata di %d navi che fa rotta verso la città%s. Le torri del porto vengono presidiate.
+Pirates|Your factor in %s writes: the pirates have broken through the harbour towers and looted the town. They carried off the town treasury (%d gold) and %s wares of the market, about %d barrels. Your office was spared.	Pirati|Il Vostro amministratore a %s scrive: i pirati hanno superato le torri del porto e saccheggiato la città. Hanno portato via la cassa cittadina (%d monete d'oro) e %s merci del mercato, circa %d barili. Il Vostro fondaco è stato risparmiato.
+Pitch	Pece
+Pitch shoot	Caditoia
+Pitch shoots	Caditoie
+Pitchmaker	Fabbrica di pece
+Pitchmakers	Fabbriche di pece
+Plague doctors	Medici della peste
+Plague time	Durata della peste
+Plan	Piano
+Plan back	Piano ritorno
+Plan out	Piano andata
+Port Bombard	Bombarda portuale
+Port Bombards	Bombarde portuali
+Potteries	Laboratori di ceramica
+Pottery	Laboratorio di ceramica
+Practised helmsmen. Your ships are faster and more agile in sea battles.	Timonieri esperti. Le Vostre navi sono più veloci e agili nelle battaglie navali.
+Production boom|Your factor in %s writes: the good times are over. The businesses of the town work as usual again.	Prosperità|Il Vostro amministratore a %s scrive: i tempi buoni sono finiti. Le aziende della città lavorano di nuovo come al solito.
+Production boom|Your factor in %s writes: the town is flourishing. Every business there, yours too, yields about %d %% of the usual. %s	Prosperità|Il Vostro amministratore a %s scrive: la città è fiorente. Tutte le aziende del luogo, anche le Vostre, rendono circa il %d %% del solito. %s
+Production crisis|Your factor in %s writes: hard times have come over the town. Every business there, yours too, yields only about %d %% of the usual. %s	Crisi produttiva|Il Vostro amministratore a %s scrive: sono arrivati tempi duri per la città. Tutte le aziende del luogo, anche le Vostre, rendono solo circa il %d %% del solito. %s
+Production crisis|Your factor in %s writes: the hard times are over. The businesses of the town work as usual again.	Crisi produttiva|Il Vostro amministratore a %s scrive: i tempi duri sono finiti. Le aziende della città lavorano di nuovo come al solito.
+Proposal of the Hanse	Proposta della Hansa
+Public Bath	Bagno pubblico
+Public Baths	Bagni pubblici
+Range	Gittata
+Raw materials	Materie prime
+Raw materials +%d%% output	Materie prime +%d%% produzione
+Reached: %s	Raggiunto: %s
+Really end it?	Terminarlo davvero?
+Recruiters abroad	Reclutatori all'estero
+Reinforced hull	Scafo rinforzato
+Reload time	Tempo di ricarica
+Renew yearly: no	Rinnovo annuale: no
+Renew yearly: yes	Rinnovo annuale: sì
+Repair Dock	Cantiere
+Repair Docks	Bacini di riparazione
+Requires: %s, level %d.	Requisito: %s, livello %d.
+Research	Ricerca
+Research %d%% faster. Pick its site in the build menu.	Ricerca più veloce del %d%%. Sito: menu edifici.
+Research (mod)	Ricerca (mod)
+Research|Your scholars have fully researched "%s".\nReached: %s.\nYou can start the next research in your school.	Ricerca|I Vostri studiosi hanno completato la ricerca "%s".\nRaggiunto: %s.\nPotete avviare la ricerca successiva nella Vostra scuola.
+Research|Your scholars have researched "%s", level %d of %d.\nReached: %s.\nYou can start the next research in your school.	Ricerca|I Vostri studiosi hanno studiato "%s", livello %d di %d.\nRaggiunto: %s.\nPotete avviare la ricerca successiva nella Vostra scuola.
+Road	Strada
+Roads	Strade
+Room	Capienza
+Round Jutland	Intorno allo Jutland
+Round trip	Viaggio A/R
+Route	Rotta
+Route: %u.%u days	Rotta: %u,%u giorni
+Routes	Rotte
+Runs out first in	Finisce prima a
+STOPPED	FERMATO
+Sailing	Arte della vela
+Salt	Sale
+Salt import	Importazione di sale
+Saltworks	Salina
+Sawmill	Segheria
+Sawmills	Segherie
+Scholars from all the Hanse: your research runs %d%% faster, its town is more content and draws more newcomers, your schools do more everywhere, and you can give study commissions there. There is only one in the Hanse.%s\n\nPrice: %s gold, then %d working days of %s each from your office here.\n\nPick the site now: 5 x 5 fields of free ground, shown in green.	Studiosi da tutta la Hansa: la Vostra ricerca procede più veloce del %d%%, la sua città è più contenta e attira più nuovi arrivati, le Vostre scuole rendono di più ovunque, e lì potete affidare incarichi di studio. Ce n'è una sola nella Hansa.%s\n\nPrezzo: %s monete d'oro, poi %d giorni di lavoro da %s ciascuno dal Vostro fondaco qui.\n\nScegliete ora il terreno: 5 x 5 caselle di terreno libero, mostrate in verde.
+School	Scuola
+Schools	Scuole
+Schools: %d  ·  Speed: %d%%  ·  Upkeep: %s a week	Scuole: %d  ·  Velocità: %d%%  ·  Mantenimento: %s a settimana
+Schools: %d + university · Speed %d%% · Upkeep %s/week	Scuole: %d + università · Velocità %d%% · Costi %s/sett.
+Sea insurance	Assicurazione marittima
+Seafaring	Navigazione
+Seamanship	Arte marinaresca
+Sheep farm	Ovile
+Sheep farms	Allevamenti di pecore
+Ship cost	Costo delle navi
+Shipbuilding	Cantieri
+Ships	Navi
+Ships +%d%% speed	Navi +%d%% velocità
+Ships' pay	Paga di bordo
+Shipwrighting	Carpenteria navale
+Shipyard	Cantiere
+Shipyards	Cantieri
+Sight	Visuale
+Situation	Situazione
+Situation: an event (red), else the least satisfied class. Red: a ware it needs is missing. Orange: under 90 % workers.	Situazione: un evento (rosso), altrimenti la classe meno soddisfatta. Rosso: manca una merce necessaria. Arancione: meno del 90 % di operai.
+Skins	Pelli
+Skins import	Importazione di pelli
+Sly Hasso	Hasso l'Astuto
+Snaikkas	Snaikke
+Sovereign (siege warning, mod)	Principe (avviso d'assedio, mod)
+Sovereign|Your factor in %s writes: the sovereign has almost lost his patience with the town. If nothing changes, his army will lay siege to it in about %u days.\nDeliveries he asks for and the mayor's gifts can calm him.%s	Principe|Il Vostro amministratore a %s scrive: il principe ha quasi perso la pazienza con la città. Se nulla cambia, il suo esercito la assedierà fra circa %u giorni.\nLe forniture che egli chiede e i doni del borgomastro possono placarlo.%s
+Sovereign|Your factor in %s writes: the sovereign has almost lost his patience with the town. If nothing changes, his army will soon lay siege to it.\nDeliveries he asks for and the mayor's gifts can calm him.%s	Principe|Il Vostro amministratore a %s scrive: il principe ha quasi perso la pazienza con la città. Se nulla cambia, il suo esercito la assedierà presto.\nLe forniture che egli chiede e i doni del borgomastro possono placarlo.%s
+Speed	Velocità
+Spice import	Importazione di spezie
+Spices	Spezie
+Spouse gives the same every %d days	Il coniuge dona lo stesso ogni %d giorni
+State	Stato
+Stecknitz Canal	Canale di Stecknitz
+Stecknitz canal|The Stecknitz canal is finished! Ships now sail from Luebeck through two locks to the Elbe, at %d %% of their speed, and are spared the long way round Jutland.\nClick a lock keeper's house on the sea map to decide whether your own ships take the canal.	Canale di Stecknitz|Il canale di Stecknitz è finito! Ora le navi vanno da Lubecca all'Elba attraverso due chiuse, al %d %% della loro velocità, e si risparmiano il lungo giro intorno allo Jutland.\nFate clic sulla casa di un guardiano delle chiuse sulla carta nautica per decidere se le Vostre navi devono prendere il canale.
+Stecknitz canal|The work on the Stecknitz canal rests for lack of %s in your trading office in Luebeck. Every working day takes %s from there (%d of %d days done).	Canale di Stecknitz|I lavori al canale di Stecknitz sono fermi per mancanza di %s nel Vostro fondaco di Lubecca. Ogni giorno di lavoro preleva da lì %s (%d giorni su %d compiuti).
+Stecknitz canal|The work on the Stecknitz canal rests: you have no trading office in Luebeck. Every working day takes %s from there.	Canale di Stecknitz|I lavori al canale di Stecknitz sono fermi: non avete un fondaco a Lubecca. Ogni giorno di lavoro preleva da lì %s.
+Storage	Magazzino
+Storage +10,000 barrels	Capienza +10.000 barili
+Storage +100,000 barrels	Capienza +100.000 barili
+Storage +15,000 barrels	Capienza +15.000 barili
+Storage +2,500 barrels	Capienza +2.500 barili
+Storage +20,000 barrels	Capienza +20.000 barili
+Storage +30,000 barrels	Capienza +30.000 barili
+Storage +40,000 barrels	Capienza +40.000 barili
+Storage +5,000 barrels	Capienza +5.000 barili
+Storage +55,000 barrels	Capienza +55.000 barili
+Storage +75,000 barrels	Capienza +75.000 barili
+Storage in your trading offices	Magazzini nei Vostri fondaci
+Stored	Stoccato
+Storm Cord	Cord la Tempesta
+Stowage	Stivaggio
+Sure? %s gold	Sicuri? %s monete
+Switched off: %d (hide list)	Disattivati: %d (nascondi elenco)
+Switched off: %d (show list)	Disattivati: %d (mostra elenco)
+Take the contract	Accettare l'incarico
+Tavern	Taverna
+Taverns	Taverne
+The Hanse Day gives you the building of the canal. The Hanse pays the diggers and masons; you bring the materials to your office in Luebeck. Each working day the site takes what it needs; without it the work rests.	La Dieta della Hansa Vi affida la costruzione del canale. La Hansa paga sterratori e muratori; Voi portate i materiali al Vostro fondaco di Lubecca. Ogni giorno di lavoro il cantiere preleva ciò che gli serve; se manca qualcosa, i lavori si fermano.
+The Hanse pays the wages. The canal grows from the Elbe towards Luebeck.	La Hansa paga i salari. Il canale avanza dall'Elba verso Lubecca.
+The art of stowing barrels and bales tightly. Your ships hold more cargo.	L'arte di stivare barili e balle ben stretti. Le Vostre navi portano più carico.
+The current commission has to end first - or you end it.	Prima deve finire l'incarico in corso - oppure lo terminate Voi.
+The current research has to finish first.	Prima deve concludersi la ricerca in corso.
+The great shipyard cannot be built here.	Il grande cantiere navale non può essere costruito qui.
+The great shipyard costs %s gold. Your purse holds only %s.	Il grande cantiere navale costa %s monete d'oro. La Vostra borsa ne contiene solo %s.
+The great shipyard of %s is being built already.	Il grande cantiere navale di %s è già in costruzione.
+The harbour never freezes again (so far: %s).	Il porto non gelerà mai più (finora: %s).
+The harbour of this town does not freeze.	Il porto di questa città non gela.
+The jurists put the work of the guilds in order. For a year your breweries, workshops, weaving mills and potteries yield more.	I giuristi mettono ordine nel lavoro delle gilde. Per un anno i Vostri birrifici, officine, tessiture e laboratori di ceramica rendono di più.
+The research runs %d%% faster.	La ricerca procede più veloce del %d%%.
+The route manager is off (RouteManager=1 in p3mod.ini).	Il gestore delle rotte è disattivato (RouteManager=1 in p3mod.ini).
+The scholars teach crop rotation, better manuring and breeding. For a year your grain farms, cattle farms, sheep farms, hemp farms, apiaries and vineyards yield more.	Gli studiosi insegnano la rotazione delle colture, una concimazione migliore e l'allevamento. Per un anno le Vostre fattorie del grano, allevamenti di bovini e di pecore, campi di canapa, apiari e vigneti rendono di più.
+The science of throwing and shooting. The weapons of your ships reach further.	La scienza del lancio e del tiro. Le armi delle Vostre navi colpiscono più lontano.
+The town's shipyard becomes a great one: two of your ships are built there at the same time, and repairs of your ships take %d%% less time.\n\nPrice: %s gold, then %d working days of %s each from your office here. The yard goes on working while it is rebuilt.	Il cantiere navale della città diventa un grande cantiere: vi si costruiscono due delle Vostre navi contemporaneamente, e le riparazioni delle Vostre navi richiedono il %d%% di tempo in meno.\n\nPrezzo: %s monete d'oro, poi %d giorni di lavoro da %s ciascuno dal Vostro fondaco qui. Il cantiere continua a lavorare durante la ricostruzione.
+The university cannot be built here.	L'università non può essere costruita qui.
+The university costs %s gold. Your purse holds only %s.	L'università costa %s monete d'oro. La Vostra borsa ne contiene solo %s.
+The university sends clerks with your offers through the country. For a year more beggars move into every town in which you have a trading office - and only beggars take a job.	L'università manda scrivani per il paese con le Vostre offerte. Per un anno più mendicanti si trasferiscono in ogni città in cui avete un fondaco - e solo i mendicanti accettano un lavoro.
+The wares of the Hanse	Le merci della Hansa
+The work goes on.	I lavori proseguono.
+The work rests for lack of %s.	I lavori sono fermi per mancanza di %s.
+The work rests for lack of %s. A working day takes %s.	I lavori sono fermi per mancanza di %s. Un giorno di lavoro richiede %s.
+The work rests: you have no trading office here any more.	I lavori sono fermi: non avete più un fondaco qui.
+This amount to all administrators not trading this ware	Questa quantità a tutti gli amministratori che non trattano questa merce
+This amount to all administrators who buy this ware	Questa quantità a tutti gli amministratori che comprano questa merce
+This amount to all administrators who sell this ware	Questa quantità a tutti gli amministratori che vendono questa merce
+This building cannot be bought.	Questo edificio non può essere acquistato.
+This building is still being built.	Questo edificio è ancora in costruzione.
+This building is up for auction.	Questo edificio è all'asta.
+This commission is not built in.	Questo incarico non è implementato.
+This commission runs for %d more day.	Questo incarico dura ancora %d giorno.
+This commission runs for %d more days.	Questo incarico dura ancora %d giorni.
+This research is not built in yet.	Questa ricerca non è ancora implementata.
+This town has no shipyard that could be enlarged.	Questa città non ha un cantiere navale da ampliare.
+Three-field farming	Rotazione triennale
+Three-field rotation and better seed. Your farms produce a little more.	Rotazione triennale e sementi migliori. Le Vostre fattorie producono un po' di più.
+Through the canal	Attraverso il canale
+Timber	Legname
+Time:	Tempo:
+Timing the trip	Misura il viaggio
+To	Verso
+To build the great shipyard you need a trading office in this town: the building materials come from it.	Per costruire il grande cantiere navale Vi serve un fondaco in questa città: i materiali da costruzione arrivano da lì.
+To build the university you need a trading office in this town: the building materials come from it.	Per costruire l'università Vi serve un fondaco in questa città: i materiali da costruzione arrivano da lì.
+To buy here you need a trading office in this town.	Per comprare qui Vi serve un fondaco in questa città.
+To have a work built you need a trading office in this town.	Per far costruire un'opera Vi serve un fondaco in questa città.
+Tower strength	Forza delle torri
+Town	Città
+Town Hall	Municipio
+Town Halls	Municipi
+Town events (crisis, boom; mod)	Eventi cittadini (crisi, prosperità; mod)
+Town gate	Porta cittadina
+Town gates	Porte cittadine
+Town planning	Urbanistica
+Town wall	Mura cittadine
+Town walls	Tratti di mura
+Town works	Grandi opere
+Towns	Città
+Trade advantage	Vantaggio commerciale
+Two locks and a towpath join the Baltic to the Elbe. In the canal ships sail at %d %% of their speed, but they are spared the long way round Jutland.	Due chiuse e un'alzaia uniscono il Baltico all'Elba. Nel canale le navi vanno al %d %% della loro velocità, ma si risparmiano il lungo giro intorno allo Jutland.
+Two ships built at a time, repairs %d%% shorter.	Due navi alla volta, riparazioni più brevi del %d%%.
+Two ships under construction	Due navi in costruzione
+Type a town ...	Digitare una città ...
+Type a ware ...	Digitare una merce ...
+Type route / town ...	Digitare rotta / città ...
+Under construction	In costruzione
+University	Università
+University %s|The university of %s is finished. Scholars come from all the Hanse: your research runs %d%% faster from now on. Its upkeep is that of %d schools. Its town is more content and draws more newcomers, your schools everywhere do more, and you can give study commissions there.	Università %s|L'università di %s è finita. Arrivano studiosi da tutta la Hansa: d'ora in poi la Vostra ricerca procede più veloce del %d%%. Il suo mantenimento equivale a quello di %d scuole. La sua città è più contenta e attira più nuovi arrivati, le Vostre scuole rendono di più ovunque, e lì potete affidare incarichi di studio.
+University|The study commission "%s" has run out. As you ordered, it was given again for %s gold and runs for another %d days.	Università|L'incarico di studio "%s" è scaduto. Come da Vostro ordine, è stato rinnovato per %s monete d'oro e dura altri %d giorni.
+University|The study commission "%s" has run out. In the university you can give a new commission.	Università|L'incarico di studio "%s" è scaduto. All'università potete affidare un nuovo incarico.
+University|The study commission "%s" has run out. It was to be given again, but your purse does not hold the %s gold. In the university you can give a new commission.	Università|L'incarico di studio "%s" è scaduto. Doveva essere rinnovato, ma la Vostra borsa non contiene le %s monete d'oro necessarie. All'università potete affidare un nuovo incarico.
+Used	Consumato
+Vineyard	Vigneto
+Vineyards	Vigneti
+Wages	Salari
+Ware	Merce
+Warehouse	Magazzino
+Warehouses	Magazzini
+Warehousing	Magazzinaggio
+Waterworks	Acquedotto
+Waterworks %s|The waterworks of %s are finished. Clean water runs through pipes to the wells of the town: a plague there lasts only half as long, and a fire takes at most half as many buildings.	Acquedotto %s|L'acquedotto di %s è finito. Acqua pulita scorre nelle condutture fino ai pozzi della città: lì la peste dura solo la metà, e un incendio colpisce al massimo la metà degli edifici.
+Weapons drill for the crew. Your sailors fight better when boarding.	Addestramento alle armi per l'equipaggio. I Vostri marinai combattono meglio negli arrembaggi.
+Weapons ×1.5	Armi ×1,5
+Weapons ×2	Armi ×2
+Weapons ×2.5	Armi ×2,5
+Weapons ×3	Armi ×3
+Weaponsmith	Armaiolo
+Weaponsmiths	Armaioli
+Weaving mill	Tessitura
+Weaving mills	Tessiture
+Weekly consumption (fair)	Consumo settimanale (fiera)
+Well	Pozzo
+Well-drilled gun crews. Your ships reload faster in battle.	Serventi ben addestrati. Le Vostre navi ricaricano più in fretta in battaglia.
+Well-trained ship's carpenters. Your ships are built and repaired faster.	Carpentieri navali ben addestrati. Le Vostre navi vengono costruite e riparate più in fretta.
+Wells	Pozzi
+Whale oil	Olio di balena
+Whale oil (with fish)	Olio di balena (con pesce)
+When it is done, ships sail through it at %d %% of their speed.	Una volta finito, le navi lo percorrono al %d %% della loro velocità.
+Whoever founds a town should also plan it. When you found one, you may add imports (level 1: one, level 2: two). Level 3 lets you pick a fourth ware with high output instead of the usual three.	Chi fonda una città dovrebbe anche pianificarla. Quando ne fondate una, potete aggiungere importazioni (livello 1: una, livello 2: due). Il livello 3 Vi permette di scegliere una quarta merce con resa alta invece delle solite tre.
+Wild Detlev	Detlev il Selvaggio
+Wine	Vino
+Wine import	Importazione di vino
+Winter harbour	Porto invernale
+Winter harbour %s|The winter harbour of %s is finished. A crew with ice saws keeps the fairway open from now on: the harbour does not freeze any more.	Porto invernale %s|Il porto invernale di %s è finito. D'ora in poi una squadra con seghe da ghiaccio tiene aperto il canale navigabile: il porto non gela più.
+Wolf of Gotland	Il Lupo di Gotland
+Wool	Lana
+Workers	Operai
+Workshop	Officina
+Workshops	Officine
+Yard time	Tempi di cantiere
+You are founding the settlement %s. Choose up to %d wares that will be made there with high output.	State fondando l'insediamento %s. Scegliete fino a %d merci che vi saranno prodotte con resa alta.
+You are founding the settlement %s. Choose up to %d wares with high and up to %d with normal output.	State fondando l'insediamento %s. Scegliete fino a %d merci con resa alta e fino a %d con resa normale.
+You do not have enough gold for this.	Non avete abbastanza oro per questo.
+You do not own a school yet.	Non possedete ancora una scuola.
+You have no trading office in Luebeck - the work rests.	Non avete un fondaco a Lubecca - i lavori sono fermi.
+You have no trading office in this town.	Non avete un fondaco in questa città.
+You have no trading office yet.	Non avete ancora un fondaco.
+You lack the gold: the land costs %s, you have %s.	Vi manca l'oro: il terreno costa %s, Voi avete %s.
+You need a school of your own for this.	Per questo Vi serve una scuola Vostra.
+You need the university for this.	Per questo Vi serve l'università.
+You own the university, but no school yet.	Possedete l'università, ma ancora nessuna scuola.
+You pass your knowledge on to the smiths of the Hanse. The weaponsmiths of all towns make ship weapons faster.	Trasmettete le Vostre conoscenze ai fabbri della Hansa. Gli armaioli di tutte le città producono più in fretta le armi per le navi.
+You persuade the Hanse Day to allow more settlements. The Hanse may count more towns.	Convincete la Dieta della Hansa a permettere più insediamenti. La Hansa può contare più città.
+You recruit farmhands and day labourers in the countryside. Wherever businesses look for workers, more beggars move into all towns - and only beggars take a job.	Reclutate braccianti e giornalieri nelle campagne. Ovunque le aziende cerchino operai, più mendicanti si trasferiscono in tutte le città - e solo i mendicanti accettano un lavoro.
+Your businesses	Le Vostre aziende
+Your feeding of the poor works for %u more days:	La Vostra distribuzione di cibo ai poveri agisce ancora per %u giorni:
+Your feeding of the poor works for 1 more day:	La Vostra distribuzione di cibo ai poveri agisce ancora per 1 giorno:
+Your managed routes	Le Vostre rotte gestite
+Your schools: %d   ·   Research speed: %d%%	Le Vostre scuole: %d   ·   Velocità di ricerca: %d%%
+Your schools: %d, with the university   ·   Research speed: %d%%	Le Vostre scuole: %d, con l'università   ·   Velocità di ricerca: %d%%
+Your ships:	Le Vostre navi:
+Your university in %s is paid for, but it has no site yet.\n\nPick it now: 5 x 5 fields of free ground, shown in green.	La Vostra università a %s è pagata, ma non ha ancora un terreno.\n\nSceglietelo ora: 5 x 5 caselle di terreno libero, mostrate in verde.
+Your university is being built in %s.	La Vostra università è in costruzione a %s.
+Your university stands in %s.	La Vostra università si trova a %s.
+\\c\\f1_Production boom	\\c\\f1_Prosperità
+\\c\\f1_Production crisis	\\c\\f1_Crisi produttiva
+\\f1_\n%s\n\n%s\n\nDo you strike the deal?	\\f1_\n%s\n\n%s\n\nConcludete l'affare?
+\\f1_How much would you like to give to the Prince out of your own pocket?	\\f1_Quanto desiderate donare al principe di tasca Vostra?
+\\f1_More immigration. Upkeep for the donor: %s gold a week.	\\f1_Più immigrazione. Mantenimento a carico del donatore: %s monete d'oro a settimana.
+\\f1_The emissary of the Prince speaks with you only in your hometown - as Alderman of the Hanse, everywhere.	\\f1_L'emissario del principe parla con Voi solo nella Vostra città natale - da Anziano dell'Hansa, ovunque.
+a %s	una %s
+a bath house	un bagno pubblico
+a business's panel names the crisis or boom of its town	il pannello di un'azienda indica la crisi o la prosperità della sua città
+a guild hall	una sede di gilda
+a large part of the	una gran parte delle
+a serious crisis of the businesses	una seria crisi delle aziende
+a severe crisis of the businesses	una grave crisi delle aziende
+a ship of yours was there, the bounty is paid	una Vostra nave era presente, la taglia viene pagata
+a shipyard	un cantiere navale
+a strong boom of the businesses	una forte prosperità delle aziende
+accepted	accettato
+access roads	strade d'accesso
+alderman envoy: a present of %d gold out of your own pocket in town %u	inviato del principe: un dono di %d monete d'oro di tasca propria nella città %u
+all	tutti
+all foreign ships in the picture	tutte le navi straniere visibili sullo schermo
+all foreign ships within sight of your ships	tutte le navi straniere in vista delle Vostre navi
+almost full aboard	quasi piena a bordo
+amount	quantità
+an extraordinary boom of the businesses	una straordinaria prosperità delle aziende
+an order of your own on this route - left alone	un Vostro ordine su questa rotta - lasciato invariato
+annoyed	irritato
+as soon as you hire him	non appena lo assumete
+at sea	in mare
+auto bidder: off	offerta automatica: disattivata
+auto bidder: on - bids for you in every auction of a guild you belong to, until you untick it	offerta automatica: attiva - offre per Voi in ogni asta di una gilda di cui fate parte, finché non togliete la spunta
+away from	dal nodo
+band	banda di pirati
+bands	bande di pirati
+barrel	barile
+barrels	barili
+blockade	blocco
+boom	prosperità
+boycott	boicottaggio
+bricks	mattoni
+building	edificio
+built	completato
+buy	compra
+buy/load: until N on board	compra/carica: fino a N a bordo
+canal: own ships sail round Jutland from now on	canale: d'ora in poi le Vostre navi fanno il giro dello Jutland
+canal: own ships sail through the canal from now on	canale: d'ora in poi le Vostre navi passano per il canale
+cancelled	annullato
+cannot be managed	non gestibile
+carrack	caracca
+carrack: end picture active, Videos\\Karacke.sks is missing (the hulk's video is shown)	caracca: immagine finale attiva, manca Videos\\Karacke.sks (viene mostrato il video dell'hulk)
+carrack: launch video and end picture active	caracca: video del varo e immagine finale attivi
+centred on the screen	centrata sullo schermo
+complete	completata
+crisis	crisi
+cross streets at row ends	strade trasversali a fine fila
+day %d of %d	giorno %d di %d
+display: %s NOT made (%dx%d from %s) - the game's own is used	schermo: %s NON creato (%dx%d da %s) - si usa quello del gioco
+display: %s made for %dx%d from %s	schermo: %s creato per %dx%d da %s
+display: %s made for %dx%d from the loose file %s	schermo: %s creato per %dx%d dal file separato %s
+dissatisfied	insoddisfatto
+ended	terminato
+every letter you get is listed in p3mod\\letters.log	ogni lettera che ricevete viene registrata in p3mod\\letters.log
+expected	previsto
+famine	carestia
+given again	rinnovato
+happy	felice
+house	casa
+houses	case
+imports only	solo importazione
+in %d towns	in %d città
+in another town	in un'altra città
+in port	in porto
+in progress	in corso
+in some winters	in alcuni inverni
+iron goods	ferramenta
+kind %u	tipo %u
+kind is	tipo è
+kinds are	tipi sono
+letter off or failed	lettera disattivata o fallita
+letter sent	lettera inviata
+letters: '%s' are delivered to you again	lettere: '%s' Vi vengono di nuovo consegnate
+letters: '%s' are no longer delivered to you ([messages] Hide)	lettere: '%s' non Vi vengono più consegnate ([messages] Hide)
+load	carico
+loads	carichi
+materials missing	materiali mancanti
+messages: '%s' is no longer shown ([messages] HidePopups)	messaggi: '%s' non viene più mostrato ([messages] HidePopups)
+messages: '%s' is shown again	messaggi: '%s' viene di nuovo mostrato
+missing	manca
+mission done	missione compiuta
+more	altri
+no fixed amount	nessuna quantità fissa
+no log	nessun registro
+no mark on the sea map	nessun segno sulla carta nautica
+no office	nessun fondaco
+no office at a goal	nessun fondaco in una destinazione
+no office of yours there, no letter	nessun Vostro fondaco lì, nessuna lettera
+no school of yours	nessuna Vostra scuola
+no shipyard here	qui nessun cantiere
+no town looked at yet	nessuna città ancora visitata
+none of your ships was near, no bounty	nessuna delle Vostre navi era vicina, nessuna taglia
+not given again, too little gold	non rinnovato, troppo poco oro
+not needed	non necessario
+not the player's	non del giocatore
+nothing	niente
+of the language	della lingua
+of this kind	di questo tipo
+off or failed	disattivato o fallito
+office	fondaco
+on the next day	il giorno seguente
+only events, below 90 % or short	solo eventi, sotto 90 % o carenze
+only from 80 % full or dissatisfied	solo da 80 % piene o insoddisfatti
+only from 80 % full or trouble	solo da 80 % piene o problemi
+only more than the room	solo oltre la capienza
+only what the Hanse lacks	solo ciò che manca alla Hansa
+other building	altro edificio
+other buildings	altri edifici
+p3mod loaded	p3mod caricato
+p3mod loaded (route manager off: no report.txt, no amounts rewritten)	p3mod caricato (gestore delle rotte disattivato: niente report.txt, nessuna quantità riscritta)
+piece of the town wall	tratto di mura cittadine
+pieces of the town wall	tratti di mura cittadine
+pirates	pirati
+pitch	pece
+placed at [display] WindowX / WindowY	posizionata a [display] WindowX / WindowY
+plague	peste
+pointer: the game's quill could not be made - the arrow stays	puntatore: non è stato possibile creare la penna d'oca del gioco - resta la freccia
+pointer: the mod's windows show the game's quill (%d px)	puntatore: le finestre della mod mostrano la penna d'oca del gioco (%d px)
+port frozen	porto ghiacciato
+price	prezzo
+pursue 	insegue 
+reading	in lettura
+research: state of this save read (%d levels finished%s)	ricerca: stato di questo salvataggio letto (%d livelli completati%s)
+research: this save has no research state, it starts empty	ricerca: questo salvataggio non ha uno stato di ricerca, si parte da zero
+reserved business plot	lotto riservato alle aziende
+satisfied	soddisfatto
+seldom	raramente
+sent	inviato
+settlement	insediamento
+ship	nave
+ship not found	nave non trovata
+ship orders unchanged	ordini di navi invariati
+siege	assedio
+slack times for the businesses	un periodo di stanca per le aziende
+spouse: will give your last feeding again every %d days	coniuge: ripeterà la Vostra ultima distribuzione di cibo ogni %d giorni
+spouse: will give your next feeding again every %d days	coniuge: ripeterà la Vostra prossima distribuzione di cibo ogni %d giorni
+sunk	affondata
+switched off	disattivato
+taken	catturata
+the business panel does not name the event	il pannello dell'azienda non indica l'evento
+the informer does not tell of them	l'informatore non ne parla
+the player's	del giocatore
+the sea map marks a town in crisis (red, arrow down) or boom (green, arrow up)	la carta nautica segna una città in crisi (rosso, freccia in giù) o in prosperità (verde, freccia in su)
+the tavern's informer tells of them	l'informatore della taverna ne parla
+there: %d	lì: %d
+they order more ships and yours no longer stand in their way	ordinano più navi e le Vostre non li ostacolano più
+timber	legname
+to	verso il nodo
+too full: add ships	troppo piena: aggiungete navi
+town	una città
+town events: %s in %s begins - production at %d %% for %d days	eventi cittadini: %s a %s inizia - produzione al %d %% per %d giorni
+town events: %s in %s is over	eventi cittadini: %s a %s è finita
+town too small	città troppo piccola
+town works: picture of the %s loaded (%d x %d)	opere cittadine: immagine di %s caricata (%d x %d)
+town works: the picture of the %s could NOT be loaded (%d x %d) - it stays the old one	opere cittadine: NON è stato possibile caricare l'immagine di %s (%d x %d) - resta quella vecchia
+trading office	Fondaco
+trading station	scalo anseatico
+trip not measured yet	viaggio non ancora misurato
+unchanged	invariato
+unload: until the office holds N	scarica: finché il fondaco ha N
+unusually busy businesses	aziende insolitamente operose
+up to 30 towns	fino a 30 città
+up to 34 towns	fino a 34 città
+up to 37 towns	fino a 37 città
+up to 40 towns	fino a 40 città
+very happy	molto felice
+very satisfied	molto soddisfatto
+with a title bar	con barra del titolo
+without a frame	senza cornice
+writing	in scrittura
+◀ All routes	◀ Tutte le rotte

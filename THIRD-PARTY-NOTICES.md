@@ -37,7 +37,9 @@ packs of [patrician-mods](https://github.com/bmx666/patrician-mods) by Maksim Pa
 fbefa6a of 2026-12-17), shipped unchanged. The mod's language switch (`[mods] Language`) follows the localization
 module of that project: how the files of a language are served to the game, how the texts inside the exe, the
 character set and the tool tips are replaced, the grammar helps, and the flag buttons on the main menu. That
-code is written anew inside `version.dll`. Licence of patrician-mods (MIT), also in
+code is written anew inside `version.dll`. The Italian pack `it.cpr` is this mod's own translation; it carries the
+fonts and the character set (`charset.bin`) of the German pack of patrician-mods unchanged. Licence of
+patrician-mods (MIT), also in
 `Patrician III/p3mod/lang/LICENSE-patrician-mods.txt`:
 
 ```
