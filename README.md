@@ -9,7 +9,7 @@ Mods & fixes for **Patrician III** (Steam): modern screen sizes, a real window m
 fifth ship type, the Stecknitz canal, town works with a great shipyard and a university, growing pirate fleets,
 better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
 
-Version **2026.12.35**
+Version **2026.12.36**
 
 - For Patrician III from Steam (app 33570, English, v1.1).
 - Works in memory only: the game's exe, archives and saves are never changed; no game file is overwritten.
@@ -138,6 +138,9 @@ Trade routes
 - **RouteManager** - for ships named `+...` a daily supply plan in `p3mod\report.txt`; with `[routes] Apply=1`
   their load and fixed unload amounts are rewritten every day. Ship names take letters, digits, space, `-` and `+` only.
 - **TripTime** - the route page shows the round trip time ("Route: 6.5 days").
+- **FirePower** - above five red balls the ship panel shows gold balls (one gold = five red, five gold about
+  11,000) and writes the convoy's gun power under them; the convoy list shows each of your ships' gun power next to
+  its flag (0 = unarmed).
 
 Towns, family and Hanse
 - **FeedThePoor** - a generous feeding of the poor works for 30 days. `[church]`.
@@ -328,10 +331,18 @@ Hanse: ships go from the Baltic to the North Sea without the long way round Jutl
 ## Remove
 
 Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder, the "karacke" files under
-`images`, `iso\lcr` and `Videos`, and the `_X_` files with "Lastadie" or "Universitaet" in their name under
+`images`, `iso\lcr` and `Videos`, `images\frames_listen\p3mod_kugel_gold.tga`, and the `_X_` files with "Lastadie" or "Universitaet" in their name under
 `images\module_stadtkarte` (also in its `FogMaps`) and `iso\let`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.36**
+- New: gun power you can read (FirePower). Above five red balls the ship panel shows gold balls, each worth five red
+  ones, and the convoy's gun power as a number; the convoy list shows each of your ships' gun power (0 = unarmed).
+- Fix: the shipyard named 0 days for the repair of ships in a convoy, and the faster repairs of the carpenters
+  research and the great shipyard went to the wrong ships (convoys were read with a wrong record size).
+- Fix: with German as the game's language the carrack's page in the shipyard book showed figures of the Schnigge;
+  it now has its own page in the wider style of that language pack.
 
 **2026.12.35**
 - New: Italian. The game's texts, missions, tutorial, main menu pictures and the mod's own windows and letters
