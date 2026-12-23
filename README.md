@@ -9,7 +9,7 @@ Mods & fixes for **Patrician III** (Steam): modern screen sizes, a real window m
 fifth ship type, the Stecknitz canal, town works with a great shipyard and a university, growing pirate fleets,
 better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
 
-Version **2026.12.36**
+Version **2026.12.37**
 
 - For Patrician III from Steam (app 33570, English, v1.1).
 - Works in memory only: the game's exe, archives and saves are never changed; no game file is overwritten.
@@ -335,6 +335,11 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder, the "k
 `images\module_stadtkarte` (also in its `FogMaps`) and `iso\let`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.37**
+- Fix: with the canal open, ships setting out from Luebeck or Hamburg sailed the whole trip at about 1 knot (the
+  canal's share of their speed): both harbours lie at the canal's ends, and the game works out a trip's speed in
+  the harbour. Ships in a town or near its harbour are no longer slowed by the canal.
 
 **2026.12.36**
 - New: gun power you can read (FirePower). Above five red balls the ship panel shows gold balls, each worth five red
