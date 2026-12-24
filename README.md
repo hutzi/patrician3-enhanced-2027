@@ -9,7 +9,7 @@ Mods & fixes for **Patrician III** (Steam): modern screen sizes, a real window m
 fifth ship type, the Stecknitz canal, town works with a great shipyard and a university, growing pirate fleets,
 better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
 
-Version **2026.12.37**
+Version **2026.12.38**
 
 - For Patrician III from Steam (app 33570, English, v1.1).
 - Works in memory only: the game's exe, archives and saves are never changed; no game file is overwritten.
@@ -228,6 +228,7 @@ Bugs of the original game
 - **FixArtillery** - every weapon place can be hit, and on the right side.
 - **FixSiegeBeggars** - a beaten-off siege no longer raises beggar satisfaction for good.
 - **FixRouteFiles** - unpacked route files load again.
+- **FixBuildTime** - the remaining building time in a town is right even when only part of a building crew is left for a site.
 - **FixPatrolLetter** - no more crash of the letters list after the patrol mission.
 - **FixBathHouse** - bath house bribes work as meant.
 - **FixMarketHall** - the market hall shows a week's production, not a day's.
@@ -247,7 +248,8 @@ Always on (no switch):
 
 Click a school you donated: 30 researches in four groups (31 with the canal), one at a time, more schools = faster. Esc or X closes
 the window. With `[mods] Research=1` carracks, towns beyond 26, faster weaponsmiths and imports must be
-researched first.
+researched first. Every research's levels, percent per level, gold and days can be set in `[research]`; the
+window's texts and descriptions show the figures set there.
 
 | Group | Researches |
 |---|---|
@@ -335,6 +337,15 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder, the "k
 `images\module_stadtkarte` (also in its `FogMaps`) and `iso\let`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.38**
+- New: every research can be set in `p3mod.ini` (`[research]`): its levels (up to 10), the percent per level, the
+  gold and the days of every level, plus the barrels of Warehousing, the towns of Hanse Day and the weaponsmiths'
+  speed. The shipped values are the ones the mod had; the window shows the figures set.
+- Fix (FixBuildTime): two buildings started together could show very different remaining times (e.g. 24 and 9
+  days) - the original game counted a site's time with only the crew members left over. The days shown now follow
+  the building crews' real daily work.
+- Fix: in a great shipyard building two ships, a carrack on the second slip was named "Holk" in the yard's panel.
 
 **2026.12.37**
 - Fix: with the canal open, ships setting out from Luebeck or Hamburg sailed the whole trip at about 1 knot (the
