@@ -238,10 +238,11 @@ Bugs of the original game
 - **FixFishCost** - a whaling fisherman's costs are shared between fish and whale oil by their worth (game: 60 / 40).
 
 Always on (no switch):
-- Numbers that did not fit: the ship panel shows cargo from 10,000 as "11k" and a convoy's name without "Convoy" in
-  front; the trading window shows stocks from 100,000 as "677k"; the business window shows workers from 1,000 as
-  "4110 (max.)" or "4110/4890" and amounts from 10,000 as "37.6k"; the dwelling window's numbers no longer run into
-  their labels.
+- Numbers that did not fit are shortened: the ship panel shows cargo of 10,000 or more in thousands (10,000 as "10k")
+  and a convoy's name without "Convoy" in front; the trading window shows stocks of 100,000 or more in thousands
+  (100,000 as "100k"); in the business window, with 1,000 workplaces or more, the workers read "1000 (max.)" when all
+  places are taken and "900/1000" otherwise, amounts from 1,000 lose the decimal ("1000") and from 10,000 are shown in
+  thousands (10,000 as "10.0k"); the dwelling window's numbers no longer run into their labels.
 - The expedition chart no longer keeps the old marker and the pointer's trail after a click.
 - An event picture switched off with the Messages box no longer leaves the screen blurred; in window mode the whole
   screen is drawn anew after a video.
