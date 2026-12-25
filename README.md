@@ -9,7 +9,7 @@ Mods & fixes for **Patrician III** (Steam): modern screen sizes, a real window m
 fifth ship type, the Stecknitz canal, town works with a great shipyard and a university, growing pirate fleets,
 better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
 
-Version **2026.12.39**
+Version **2026.12.40**
 
 - For Patrician III from Steam (app 33570, English, v1.1).
 - Works in memory only: the game's exe, archives and saves are never changed; no game file is overwritten.
@@ -229,6 +229,8 @@ Bugs of the original game
 - **FixSiegeBeggars** - a beaten-off siege no longer raises beggar satisfaction for good.
 - **FixRouteFiles** - unpacked route files load again.
 - **FixBuildTime** - the remaining building time in a town is right even when only part of a building crew is left for a site.
+- **FixWallTowers** - while a town builds its new wall, the old wall's gate towers no longer count against the six towers, so all
+  of the new wall's towers can be built at once. Until the new wall is done only the old wall's towers fire.
 - **FixPatrolLetter** - no more crash of the letters list after the patrol mission.
 - **FixBathHouse** - bath house bribes work as meant.
 - **FixMarketHall** - the market hall shows a week's production, not a day's.
@@ -337,6 +339,13 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder, the "k
 `images\module_stadtkarte` (also in its `FogMaps`) and `iso\let`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.40**
+- Fix: since 2026.12.39 the sea map could leave trails of ships and marks, show blurred blocks, or load a wrong strip
+  after scrolling; the town event marks and their box now have the map drawn anew only where they changed, as the
+  game does for its own boxes.
+- Fix (FixWallTowers): while a new town wall was being built, the old wall's gate towers counted against the six
+  towers, so the rest could only be built after the old wall was gone.
 
 **2026.12.39**
 - New: the pointer over a town event's mark on the sea map shows a small box: the town, crisis or boom, about how much
