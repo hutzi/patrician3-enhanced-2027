@@ -9,7 +9,7 @@ Mods & fixes for **Patrician III** (Steam): modern screen sizes, a real window m
 fifth ship type, the Stecknitz canal, town works with a great shipyard and a university, growing pirate fleets,
 better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
 
-Version **2026.12.40**
+Version **2026.12.41**
 
 - For Patrician III from Steam (app 33570, English, v1.1).
 - Works in memory only: the game's exe, archives and saves are never changed; no game file is overwritten.
@@ -339,6 +339,15 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder, the "k
 `images\module_stadtkarte` (also in its `FogMaps`) and `iso\let`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.41**
+- Fix: right after loading a save the canal was shut for a moment, and ships given a way then went round it; it is
+  now open from the start of the load when the save has it built.
+- Fix: the managed routes' measured round trips are kept with each save, so after loading the same save they no
+  longer read "round trip not measured" until every route has sailed a full round.
+- Fix: with the research Seamanship, a ship with the lowered smallest crew could not set sail from the sea map
+  ("crew too small"); a new ship's first crew uses the lowered value too.
+- Fix: pirates waiting off Luebeck or Hamburg counted as already in the canal and sailed through it.
 
 **2026.12.40**
 - Fix: since 2026.12.39 the sea map could leave trails of ships and marks, show blurred blocks, or load a wrong strip
