@@ -9,7 +9,7 @@ Mods & fixes for **Patrician III** (Steam): modern screen sizes, a real window m
 fifth ship type, the Stecknitz canal, town works with a great shipyard and a university, growing pirate fleets,
 better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
 
-Version **2026.12.38**
+Version **2026.12.39**
 
 - For Patrician III from Steam (app 33570, English, v1.1).
 - Works in memory only: the game's exe, archives and saves are never changed; no game file is overwritten.
@@ -337,6 +337,16 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder, the "k
 `images\module_stadtkarte` (also in its `FogMaps`) and `iso\let`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.39**
+- New: the pointer over a town event's mark on the sea map shows a small box: the town, crisis or boom, about how much
+  the businesses yield and for how many more days (`MapTip` in `[events]`).
+- Fix: a town event's mark was sometimes missing after scrolling the sea map until the pointer passed over it; marks
+  at the edge of the map are now drawn in part.
+- Fix: research starts only with a finished school; a school still being built neither researches nor costs upkeep.
+  A click on your school still being built shows its remaining construction time.
+- Fix: in a new game (or a save without a single trade route) the Overview's offices, businesses and storage stayed
+  empty and its route list kept a managed route of the save played before.
 
 **2026.12.38**
 - New: every research can be set in `p3mod.ini` (`[research]`): its levels (up to 10), the percent per level, the
