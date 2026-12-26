@@ -9,7 +9,7 @@ Mods & fixes for **Patrician III** (Steam): modern screen sizes, a real window m
 fifth ship type, the Stecknitz canal, town works with a great shipyard and a university, growing pirate fleets,
 better trade routes and many fixes. **Every change can be switched off** in `p3mod\p3mod.ini`.
 
-Version **2026.12.41**
+Version **2026.12.42**
 
 - For Patrician III from Steam (app 33570, English, v1.1).
 - Works in memory only: the game's exe, archives and saves are never changed; no game file is overwritten.
@@ -123,7 +123,8 @@ Ships and sea
 - **Captains** - every tavern has a captain for you.
 - **SeaMap** - all foreign ships in sight are shown; right click attacks.
 - **HarbourShips** - town banners count up to 99 ships (was 9).
-- **Weapons** - weaponsmiths work 3 times as fast. `[weapons] Speed`.
+- **Weapons** - weaponsmiths work 3 times as fast: ship weapons, cutlasses and the hand weapons for the town guard
+  (swords, bows, crossbows, carbines). `[weapons] Speed`.
 - **WeaponPlaces** - other weapon places per ship type and level, `[battle]`. A convoy's leader then needs gun
   power 40 instead of 67 (`ConvoyPower`).
 - **WeaponDamage** - weapons do 150 % damage. `[battle] DamagePercent`.
@@ -180,12 +181,15 @@ Towns, family and Hanse
 - **YearlyFair** - once a year one town of the Hanse holds the great fair, another one every year: for 14 days it
   uses twice as much of every ware (its citizens with their guests; the businesses use what they always do). A
   letter comes 30 days before. While the fair runs, the market hall's "Weekly consumption" counts the guests in the
-  citizens' column and says so in its title. `[fair]`.
+  citizens' column and says so in its title. The sea map marks the fair's town (blue, a tent): pale from the letter
+  on, full while it runs; the pointer over it tells when it opens or how many days are left (`MapMark`). `[fair]`.
 - **TownEvents** - a few towns at a time (1 to 5) live through a production crisis (their businesses yield 40-60 %)
   or a production boom (140-160 %) for 1 to 12 months - the town's businesses, yours and your rivals'. Your factor
   writes when it hits a town with your office; the tavern's informer tells of the others. On the sea map such a
   town carries a round mark right at its ring (red with an arrow down: crisis; green with an arrow up: boom), and the
-  panel of a business there reads "Production crisis (43%)" instead of "Production is running (43%)". After the mod
+  panel of a business there reads "Production crisis (43%)" instead of "Production is running (43%)". The town is
+  drawn evenly from the free towns, and after its event a town has a year of rest (`RestDays`). A well supplied, happy
+  town mostly gets booms (20 % crises), an annoyed one mostly crises (80 %) (`Mood`). After the mod
   [Real Events](https://github.com/Xapurri/P3---RealEvents) by Xapurri. Needs `Research=1` and `NoOverflow=1`.
   `[events]`.
 - **Language** - the game in another language: Danish, Estonian, Finnish, German, Italian, Latvian, Lithuanian,
@@ -340,6 +344,15 @@ Delete `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, the `p3mod` folder, the "k
 `images\module_stadtkarte` (also in its `FogMaps`) and `iso\let`. Saves stay loadable.
 
 ## Changes
+
+**2026.12.42**
+- The yearly fair's town gets a blue mark with a tent on the sea map (pale while announced, full while it runs), with
+  a box telling when it opens or how many days are left (`[fair] MapMark`).
+- Town events draw their town evenly from the free towns, and a town has a year of rest after its event
+  (`[events] RestDays`); before, a town behind a row of towns with events came up far more often.
+- Crisis or boom follows the town's satisfaction: 20 % crises in a very happy town, 60 % in a very satisfied one,
+  80 % in an annoyed one (`[events] Mood`).
+- The research Weaponsmiths (or `[weapons] Speed`) speeds up hand weapons (swords, bows, crossbows, carbines) too.
 
 **2026.12.41**
 - Fix: right after loading a save the canal was shut for a moment, and ships given a way then went round it; it is
